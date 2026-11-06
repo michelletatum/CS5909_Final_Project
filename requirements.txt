@@ -1,0 +1,14 @@
+aiohttp
+asyncio
+pandas
+numpy
+tqdm
+pyarrow
+spacy
+textstat
+bertopic
+sentence-transformers
+umap-learn
+hdbscan
+scikit-learn
+tenacity

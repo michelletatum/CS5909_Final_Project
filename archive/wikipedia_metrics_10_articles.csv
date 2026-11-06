@@ -1,0 +1,11 @@
+title,pageid,word_count,flesch_reading_ease,named_entity_count,unique_named_entities,total_pageviews_30d,unique_pageviews_30d,bertopic_topic,bertopic_probability
+Hassan Emami,54643171,230,37.8308695652174,41,34,342,0,-1,
+Herbert John Shaw,14356781,201,32.139333333333354,29,27,12,0,-1,
+La Géode,5109712,124,61.687365591397864,20,19,373,0,-1,
+"Good Morning, Miami",515680,150,48.96154362416112,27,22,1794,0,-1,
+Botkins High School,9545656,103,82.06202063106797,19,16,45,0,-1,
+Harpastum,3510191,216,65.45266666666669,19,14,1975,0,-1,
+Pelgulinn,24070070,125,58.76440000000002,17,16,52,0,-1,
+Leonard Baskin,2049026,138,36.217235401459874,21,20,798,0,-1,
+Robert Steward (MP),41419571,104,73.73012820512822,27,26,12,0,-1,
+Thomas Mildmay,27666914,124,65.26829749103943,30,27,53,0,-1,
