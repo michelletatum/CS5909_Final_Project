@@ -2,39 +2,98 @@ import aiohttp
 import asyncio
 from config import HEADERS
 
+#from collect_pageviews import get_total_views
+
+from urllib.parse import quote
+
 async def get_total_views(
     session,
     title
 ):
-    title = title.replace(" ", "_")
+
+    encoded_title = quote(
+        title.replace(" ", "_"),
+        safe=""
+    )
 
     url = (
-      "https://wikimedia.org/api/rest_v1/"
-      "metrics/pageviews/per-article/"
-      f"en.wikipedia/all-access/user/"
-      f"{title}/monthly/"
-      "20150701/20251231"
+        "https://wikimedia.org/api/rest_v1/"
+        "metrics/pageviews/per-article/"
+        f"en.wikipedia/all-access/user/"
+        f"{encoded_title}/monthly/"
+        "20150701/20251231"
     )
 
     try:
 
-        async with session.get(url) as r:
+        async with session.get(url, headers=HEADERS) as r:
+
+            if r.status == 429:
+
+                retry_after = int(
+                    r.headers.get(
+                        "Retry-After",
+                        "10"
+                    )
+                )
+
+                print(
+                    f"Rate limited pageviews: "
+                    f"{title}"
+                )
+
+                await asyncio.sleep(
+                    retry_after
+                )
+
+                return await get_total_views(
+                    session,
+                    title
+                )
+
+            if r.status != 200:
+
+                print(
+                    f"{title} "
+                    f"pageviews -> "
+                    f"{r.status}"
+                )
+
+                return None
 
             data = await r.json()
 
+            if "items" not in data:
+
+                print(
+                    f"No pageview data: "
+                    f"{title}"
+                )
+
+                return None
+
             return sum(
-                x["views"]
-                for x in data["items"]
+                item["views"]
+                for item in data["items"]
             )
 
-    except:
+    except Exception as e:
+
+        print(
+            f"Pageviews error "
+            f"for {title}: {e}"
+        )
 
         return None
     
+
+
+
+
 async def collect_pageviews(df):
 
     connector = aiohttp.TCPConnector(
-        limit=2
+        limit=1
     )
 
     async with aiohttp.ClientSession(
@@ -42,18 +101,49 @@ async def collect_pageviews(df):
         connector=connector
     ) as session:
 
-        tasks = [
-            get_total_views(
+        views = []
+
+        total_articles = len(df)
+
+        for i, title in enumerate(
+            df["title"],
+            start=1
+        ):
+
+            view_count = await get_total_views(
                 session,
                 title
             )
-            for title in df["title"]
-        ]
 
-        views = await asyncio.gather(
-            *tasks
-        )
+            views.append(
+                view_count
+            )
+
+            if i % 100 == 0:
+
+                print(
+                    f"Pageviews "
+                    f"{i:,}/{total_articles:,}"
+                )
+
+            await asyncio.sleep(0.1)
+
+    df = df.copy()
 
     df["total_views_2015_2025"] = views
+
+    print(
+        "Pageviews present:",
+        df["total_views_2015_2025"]
+        .notna()
+        .sum()
+    )
+
+    print(
+        "Pageviews missing:",
+        df["total_views_2015_2025"]
+        .isna()
+        .sum()
+    )
 
     return df

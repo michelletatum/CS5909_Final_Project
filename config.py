@@ -19,11 +19,11 @@ MEDIUM_MAX = 5000
 
 LONG_MIN = 5000
 
-SHORT_TARGET = 20
-MEDIUM_TARGET = 20
-LONG_TARGET = 20
+SHORT_TARGET = 3000
+MEDIUM_TARGET = 4000
+LONG_TARGET = 3000
 
-TOTAL_TARGET = 60
+TOTAL_TARGET = 10000
 
 START_DATE = "20150701"
 END_DATE = "20251231"
@@ -41,9 +41,9 @@ HEADERS = {
 
 def stratify_estimated(
     df,
-    short_target=30,
-    medium_target=40,
-    long_target=30,
+    short_target=4000,
+    medium_target=5000,
+    long_target=5000,
     random_state=42
 ):
     """
@@ -86,9 +86,9 @@ def stratify_estimated(
         df["estimated_words"] >= LONG_MIN
     ]
 
-    print(f"Short articles available: {len(short_df):,}")
-    print(f"Medium articles available: {len(medium_df):,}")
-    print(f"Long articles available: {len(long_df):,}")
+    # print(f"Short articles available: {len(short_df):,}")
+    # print(f"Medium articles available: {len(medium_df):,}")
+    # print(f"Long articles available: {len(long_df):,}")
 
     # Safety checks
     # if len(short_df) < SHORT_TARGET:
@@ -118,9 +118,9 @@ def stratify_estimated(
     long_n = min(long_target, len(long_df))
 
 
-    print(f"Sampling {short_n} short articles")
-    print(f"Sampling {medium_n} medium articles")
-    print(f"Sampling {long_n} long articles")
+    # print(f"Sampling {short_n} short articles")
+    # print(f"Sampling {medium_n} medium articles")
+    # print(f"Sampling {long_n} long articles")
 
     short_sample = short_df.sample(
         n=short_n,
@@ -191,17 +191,17 @@ def stratify_actual(
         df["word_count"] >= LONG_MIN
     ]
 
-    print(
-        f"Actual short articles: {len(short_df)}"
-    )
+    # print(
+    #     f"Actual short articles: {len(short_df)}"
+    # )
 
-    print(
-        f"Actual medium articles: {len(medium_df)}"
-    )
+    # print(
+    #     f"Actual medium articles: {len(medium_df)}"
+    # )
 
-    print(
-        f"Actual long articles: {len(long_df)}"
-    )
+    # print(
+    #     f"Actual long articles: {len(long_df)}"
+    # )
 
     short_n = min(
         short_target,

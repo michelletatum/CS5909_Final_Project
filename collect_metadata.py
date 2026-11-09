@@ -16,104 +16,48 @@ async def get_unique_contributors(
     pageid
 ):
 
-    contributors = set()
+    params = {
+        "action": "query",
+        "pageids": pageid,
+        "prop": "revisions",
+        "rvprop": "user",
+        "rvlimit": "max",
+        "format": "json"
+    }
 
-    rvcontinue = None
+    async with session.get(
+        ACTION_API,
+        params=params,
+        headers=HEADERS
+    ) as r:
 
-    MAX_BATCHES = 50
-    batch_count =0
-    while True:
-
-        batch_count += 1
-        
-        if batch_count > MAX_BATCHES:
+        if r.status != 200:
 
             print(
-                f"Reached revision cap for {pageid}"
+                f"Error {r.status} "
+                f"for page {pageid}"
             )
 
-            break
-        
-        params = {
-            "action": "query",
-            "pageids": pageid,
-            "prop": "revisions",
-            "rvprop": "user",
-            "rvlimit": "max",
-            "format": "json"
-        }
+            return None
 
-        if rvcontinue:
-            params["rvcontinue"] = rvcontinue
+        data = await r.json()
 
-        async with session.get(
-            ACTION_API,
-            params=params,
-            headers=HEADERS
-        ) as r:
-
-            if r.status == 429:
-
-                wait_time = int(
-                    r.headers.get(
-                        "Retry-After",
-                        "10"
-                    )
-                )
-
-                print(
-                    f"Rate limited on {pageid}, "
-                    f"waiting {wait_time}s"
-                )
-
-                await asyncio.sleep(
-                    wait_time
-                )
-
-                continue
-
-            if r.status != 200:
-
-                print(
-                    f"Error {r.status} "
-                    f"for page {pageid}"
-                )
-
-                break
-
-            data = await r.json()
-
-        page = next(
-            iter(
-                data["query"]["pages"].values()
-            )
+    page = next(
+        iter(
+            data["query"]["pages"].values()
         )
+    )
 
-        revisions = page.get(
-            "revisions",
-            []
-        )
+    revisions = page.get(
+        "revisions",
+        []
+    )
 
-        for rev in revisions:
-
-            user = rev.get("user")
-
-            if user:
-
-                contributors.add(user)
-
-        if "continue" not in data:
-
-            break
-
-        rvcontinue = (
-            data["continue"]
-            ["rvcontinue"]
-        )
-
-        await asyncio.sleep(
-            0.25
-        )
+    contributors = {
+        rev.get("user")
+        for rev in revisions
+        if rev.get("user")
+    }
 
     return len(contributors)
 
@@ -254,17 +198,26 @@ async def collect_metadata(df):
         connector=connector
     ) as session:
 
-        tasks = [
-            get_metadata(
+        metadata = []
+
+        for i, pageid in enumerate(
+            df["article_id"],
+            start=1
+        ):
+
+            item = await get_metadata(
                 session,
                 pageid
             )
-            for pageid in df["article_id"]
-        ]
 
-        metadata = await asyncio.gather(
-            *tasks
+            metadata.append(item)
+
+        print(
+            f"Metadata progress: "
+            f"{i}/{len(df)}"
         )
+        
+        await asyncio.sleep(1)
 
     metadata_df = pd.DataFrame(
         metadata

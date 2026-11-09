@@ -8,7 +8,7 @@ from sklearn.feature_extraction.text import CountVectorizer
 VECTORIZER_MODEL = CountVectorizer(
     stop_words="english",
     ngram_range=(1,2),
-    min_df=2
+    #min_df=2
 )
 
 
@@ -33,9 +33,9 @@ def run_bertopic(df):
 
     topic_model = BERTopic(
         vectorizer_model=VECTORIZER_MODEL,
-        min_topic_size=5,
+        min_topic_size=20,
         calculate_probabilities=True,
-        verbose=True
+        #verbose=True
     )
 
     documents = (

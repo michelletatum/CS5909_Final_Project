@@ -1,12 +1,14 @@
 import asyncio
 import pandas as pd
 from pathlib import Path
+import time
+from datetime import timedelta
 
 from collect_articles import (
     collect_candidates
 )
 
-from collect_pageviews import get_total_views, collect_pageviews
+from collect_pageviews import collect_pageviews
 
 from collect_text import (
     collect_text,
@@ -30,78 +32,114 @@ from bertopic_modeling import (
     run_bertopic
 )
 
+def elapsed(start_time):
+
+    seconds = time.perf_counter() - start_time
+
+    return str(
+        timedelta(
+            seconds=round(seconds)
+        )
+    )
+
 # TODO add progress for each of the async functions, so that we can see how many articles have been processed so far with NLP methods
 
 async def main():
-    
+    pipeline_start = time.perf_counter()
     Path("data").mkdir(exist_ok=True)
     Path("data/interim").mkdir(exist_ok=True)
     Path("data/raw").mkdir(exist_ok=True)
     Path("data/processed").mkdir(exist_ok=True)
 
-    print(
-        "Collecting candidates..."
-    )
+    print("Collecting candidates...")
+    start = time.perf_counter()
+    
     df = await collect_candidates(
-    limit=2000
+    limit=15000
     )
+    print(f"Candidate collection completed in "f"{elapsed(start)}")
+    
+    df.to_parquet(
+    "data/interim/candidates.parquet")
+    
 
     # change this to oversample so that we can stratify later
+    start = time.perf_counter()
+
     sample = stratify_estimated(
     df,
-    short_target=200,
-    medium_target=200,
+    short_target=2500,
+    medium_target=2500,
     # long target may need to be larger than the others, there are fewer long articles
-    long_target=1000
-)
+    long_target=3500)
+    print( f"Estimated stratification completed in "f"{elapsed(start)}")
 
-    # print(sample.head())
 
-    
     print("Downloading article text...")
-
+    start = time.perf_counter()
+    
+    # sample = await collect_text(sample)
     sample = await collect_text(sample)
+
     print(
-    "Re-stratifying using actual word counts..."
-    )
-
-    sample = stratify_actual(
-        sample,
-        short_target=20,
-        medium_target=20,
-        long_target=20
-    )
-    # print("\nArticle text diagnostics:")
-
-    # print("Rows:", len(sample))
+        f"Text collection completed in "
+        f"{elapsed(start)}"
+)
 
     # print(
     #     "Non-null article_text:",
-    #     sample["article_text"].notna().sum()
+    #     sample["article_text"]
+    #     .notna()
+    #     .sum()
     # )
 
     # print(
     #     "Null article_text:",
-    #     sample["article_text"].isna().sum()
+    #     sample["article_text"]
+    #     .isna()
+    #     .sum()
     # )
-
-#     print(
-#         sample["title"]
-#         .head(20)
-#         .tolist()
-# )
 
     # print(
-    #     sample[
-    #         ["title", "word_count"]
-    #     ].head()
+    #     sample["word_count"]
+    #     .describe()
     # )
 
-#     print(
-#     sample["article_text"]
-#     .head()
-#     .tolist()
-# )
+    
+    sample.to_parquet(
+    "data/interim/text_collected.parquet"
+)
+    
+    print(
+    "Re-stratifying using actual word counts..."
+    )
+
+    start = time.perf_counter()
+
+    sample = stratify_actual(
+        sample,
+        short_target=500,
+        medium_target=500,
+        long_target=500
+    )
+    print(
+        f"Actual stratification completed in "
+        f"{elapsed(start)}"
+    )
+    
+    print(
+    sample["word_count"]
+    .describe()
+)
+    print(
+        sample.groupby(
+            pd.cut(
+                sample["word_count"],
+                [300,1500,5000,float("inf")]
+            )
+        )
+        .size()
+    )
 
     sample = sample.dropna(
         subset=["article_text"]
@@ -116,17 +154,19 @@ async def main():
     sample["article_text"].str.len() > 0
     ]
    
-
     sample.to_parquet(
         "data/interim/"
         "stratified_sample.parquet"
     )
 
     # metadata collection
-    
+    start = time.perf_counter()
     sample = await collect_metadata(sample)
-
-
+    print(
+        f"Metadata collection completed in "
+        f"{elapsed(start)}"
+)
+    
     countries = []
     states = []
     counties = []
@@ -166,7 +206,12 @@ async def main():
     )
 )
     # pageviews collection
+    start = time.perf_counter()
     sample = await collect_pageviews(sample)
+    print(
+    f"Pageview collection completed in "
+    f"{elapsed(start)}"
+)
 
     sample["topic_text"] = (
         sample["article_text"]
@@ -253,12 +298,6 @@ async def main():
         .apply(len)
     )
 
-    sample["contributors_per_year"] = (
-        sample["unique_contributors"]
-        /
-        (sample["article_age_days"] / 365.25)
-)
-
 
     documents = (
         sample["topic_text"]
@@ -278,10 +317,16 @@ async def main():
         f"{len(documents)}"
     )
 
+    start = time.perf_counter()
 
     sample = run_bertopic(
         sample
     )
+    
+    print(
+    f"BERTopic completed in "
+    f"{elapsed(start)}"
+)
     
     # TODO move this somewhere else 
     
@@ -334,30 +379,27 @@ async def main():
 
         return value
 
-    sample = sample.map(
-        fix_mojibake
-    )
+    sample = sample.map(fix_mojibake)
 
+    # for col in sample.columns:
 
-    for col in sample.columns:
+    #     bad_rows = sample[
+    #         sample[col]
+    #         .astype(str)
+    #         .str.contains(
+    #             r"Ã|Â|Å",
+    #             regex=True,
+    #             na=False
+    #         )
+    #     ]
 
-        bad_rows = sample[
-            sample[col]
-            .astype(str)
-            .str.contains(
-                r"Ã|Â|Å",
-                regex=True,
-                na=False
-            )
-        ]
-
-        if len(bad_rows) > 0:
-            print(
-                f"Possible mojibake in {col}:"
-            )
-            print(
-                bad_rows[col].head()
-            )
+    #     # if len(bad_rows) > 0:
+    #     #     print(
+    #     #         f"Possible mojibake in {col}:"
+    #     #     )
+    #     #     print(
+    #     #         bad_rows[col].head()
+    #     #     )
 
 
     export_df = sample.drop(
@@ -382,6 +424,10 @@ async def main():
       index=False,
       encoding="utf-8-sig"
     )
+    print(
+    f"\nTOTAL PIPELINE TIME: "
+    f"{elapsed(pipeline_start)}"
+)
 
 if __name__ == "__main__":
 

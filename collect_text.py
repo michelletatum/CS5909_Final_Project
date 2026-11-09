@@ -38,9 +38,38 @@ async def fetch_text(session, title):
         headers=HEADERS
     ) as r:
 
-        if r.status != 200:
-            return None
+        if r.status == 429:
 
+            retry_after = int(
+                r.headers.get(
+                    "Retry-After",
+                    "10"
+                )
+            )
+
+            print(
+                f"Rate limited for {title}. "
+                f"Waiting {retry_after}s"
+            )
+
+            await asyncio.sleep(
+                retry_after
+            )
+
+            return await fetch_text(
+                session,
+                title
+            )
+
+
+        if r.status != 200:
+
+            print(
+                f"{title} -> {r.status}"
+            )
+
+            return None
+        
         data = await r.json()
 
         pages = data["query"]["pages"]
@@ -48,7 +77,17 @@ async def fetch_text(session, title):
         if not pages:
             return None
 
-        return pages[0].get("extract")
+        extract = pages[0].get("extract")
+
+        if not extract:
+
+            print(
+                f"No extract returned: {title}"
+            )
+
+            return None
+
+        return extract
 
 async def collect_text(df):
 
@@ -63,16 +102,54 @@ async def collect_text(df):
         connector=connector
     ) as session:
 
-        tasks = [
-            fetch_text(session, t)
-            for t in df["title"]
-        ]
+        texts = []
 
-        texts = await asyncio.gather(
-            *tasks
+        for i, title in enumerate(
+            df["title"],
+            start=1
+        ):
+
+            text = await fetch_text(
+                session,
+                title
+            )
+
+            texts.append(text)
+
+            if i % 100 == 0:
+
+                print(
+                    f"Downloaded "
+                    f"{i:,}/{len(df):,}"
+                )
+
+            await asyncio.sleep(0.1)
+        
+        successful = sum(
+            text is not None
+            and len(str(text).strip()) > 0
+            for text in texts
+        )
+
+        failed = len(texts) - successful
+
+        print(
+            f"Downloaded text for "
+            f"{successful:,} of {len(texts):,} articles"
+        )
+
+        print(
+            f"Failed downloads: "
+            f"{failed:,}"
         )
 
     df["article_text"] = texts
+
+#     print(
+#     df["article_text"]
+#     .isna()
+#     .value_counts()
+# )
 
     df["word_count"] = (
         df["article_text"]

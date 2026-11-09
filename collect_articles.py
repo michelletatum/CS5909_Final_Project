@@ -32,7 +32,7 @@ async def get_random_pages(session):
         return await r.json()
 
 
-async def collect_candidates(limit=1000):
+async def collect_candidates(limit=75000):
 
     pages = []
 
