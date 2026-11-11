@@ -6,6 +6,8 @@ import pandas as pd
 from datetime import datetime, timezone
 from config import HEADERS
 
+# uses action API to pull metadata and contributors
+
 ACTION_API = (
     "https://en.wikipedia.org/w/api.php"
 )
@@ -182,10 +184,7 @@ async def get_metadata(
                 
             "article_age_days":
                 article_age_days
-        }
-        
-
-
+        }       
 
 async def collect_metadata(df):
 

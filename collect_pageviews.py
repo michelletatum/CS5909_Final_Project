@@ -37,10 +37,10 @@ async def get_total_views(
                     )
                 )
 
-                print(
-                    f"Rate limited pageviews: "
-                    f"{title}"
-                )
+                # print(
+                #     f"Rate limited pageviews: "
+                #     f"{title}"
+                # )
 
                 await asyncio.sleep(
                     retry_after
@@ -53,11 +53,11 @@ async def get_total_views(
 
             if r.status != 200:
 
-                print(
-                    f"{title} "
-                    f"pageviews -> "
-                    f"{r.status}"
-                )
+                # print(
+                #     f"{title} "
+                #     f"pageviews -> "
+                #     f"{r.status}"
+                # )
 
                 return None
 
@@ -65,10 +65,10 @@ async def get_total_views(
 
             if "items" not in data:
 
-                print(
-                    f"No pageview data: "
-                    f"{title}"
-                )
+                # print(
+                #     f"No pageview data: "
+                #     f"{title}"
+                # )
 
                 return None
 
@@ -79,10 +79,10 @@ async def get_total_views(
 
     except Exception as e:
 
-        print(
-            f"Pageviews error "
-            f"for {title}: {e}"
-        )
+        # print(
+        #     f"Pageviews error "
+        #     f"for {title}: {e}"
+        # )
 
         return None
     
@@ -119,12 +119,12 @@ async def collect_pageviews(df):
                 view_count
             )
 
-            if i % 100 == 0:
+            # if i % 100 == 0:
 
-                print(
-                    f"Pageviews "
-                    f"{i:,}/{total_articles:,}"
-                )
+            #     print(
+            #         f"Pageviews "
+            #         f"{i:,}/{total_articles:,}"
+            #     )
 
             await asyncio.sleep(0.1)
 
@@ -132,18 +132,18 @@ async def collect_pageviews(df):
 
     df["total_views_2015_2025"] = views
 
-    print(
-        "Pageviews present:",
-        df["total_views_2015_2025"]
-        .notna()
-        .sum()
-    )
+    # print(
+    #     "Pageviews present:",
+    #     df["total_views_2015_2025"]
+    #     .notna()
+    #     .sum()
+    # )
 
-    print(
-        "Pageviews missing:",
-        df["total_views_2015_2025"]
-        .isna()
-        .sum()
-    )
+    # print(
+    #     "Pageviews missing:",
+    #     df["total_views_2015_2025"]
+    #     .isna()
+    #     .sum()
+    # )
 
     return df

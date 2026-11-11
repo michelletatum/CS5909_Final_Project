@@ -33,7 +33,7 @@ def run_bertopic(df):
 
     topic_model = BERTopic(
         vectorizer_model=VECTORIZER_MODEL,
-        min_topic_size=20,
+        min_topic_size=50,
         calculate_probabilities=True,
         #verbose=True
     )
