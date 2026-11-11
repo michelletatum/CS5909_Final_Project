@@ -1,11 +1,13 @@
 import aiohttp
 import asyncio
 import pandas as pd
-import json
-from config import ACTION_API, CANDIDATE_LIMIT, HEADERS, REST_BASE, OVERSAMPLE_FACTOR_LONG, SHORT_MIN, SHORT_MAX, MEDIUM_MIN, MEDIUM_MAX, LONG_MIN, SHORT_TARGET, MEDIUM_TARGET, LONG_TARGET, LONG_SIZE_THRESHOLD
-import json
-import pandas as pd
 import logging
+from config import (ACTION_API, CANDIDATE_LIMIT, 
+                    HEADERS, REST_BASE, OVERSAMPLE_FACTOR_LONG, 
+                    SHORT_MIN, SHORT_MAX, MEDIUM_MIN, MEDIUM_MAX, 
+                    LONG_MIN, SHORT_TARGET, MEDIUM_TARGET, 
+                    LONG_TARGET, LONG_SIZE_THRESHOLD)
+
 
 logger = logging.getLogger(__name__)
 

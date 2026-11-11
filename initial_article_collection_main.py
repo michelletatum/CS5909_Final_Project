@@ -5,8 +5,7 @@ import time
 from datetime import timedelta
 
 from collect_articles import (collect_candidates, stratify_estimated, stratify_actual, collect_text)
-from config import (
-        ACTION_API, HEADERS, 
+from config import ( 
         LONG_SIZE_THRESHOLD, OVERSAMPLE_FACTOR_LONG, SHORT_MIN, SHORT_MAX, MEDIUM_MIN, MEDIUM_MAX, 
         LONG_MIN, SHORT_TARGET, MEDIUM_TARGET, LONG_TARGET, OVERSAMPLE_FACTOR, CANDIDATE_LIMIT)
 from collect_pageviews import collect_pageviews
@@ -140,10 +139,6 @@ async def main():
     sample = await collect_metadata(sample)
     logger.info(f"Metadata collection completed in "f"{elapsed(start)}")
 
-    # countries = []
-    # states = []
-    # counties = []
-    # cities = []
     
     # geolocation stage
     location_map = {}
@@ -242,7 +237,6 @@ async def main():
     logger.info("Beginning NLP processing")
 
     start = time.perf_counter()
-
     readability_time = 0
 
     flesch = []
@@ -265,36 +259,23 @@ async def main():
 
     for i, text in enumerate(
         sample["article_text"],
-        start=1
-    ):
+        start=1):
 
         t0 = time.perf_counter()
-
         r = readability(text)
 
         readability_time += (
-            time.perf_counter() - t0
-        )
+            time.perf_counter() - t0)
 
         flesch.append(
-            r["flesch"]
-        )
+            r["flesch"])
 
         smog.append(
-            r["smog"]
-        )
+            r["smog"])
 
         lexical_scores.append(
-            lexical_diversity(text)
-        )
+            lexical_diversity(text))
 
-        if i % 10 == 0:
-
-            logger.info(
-                "Processed readability %s/%s articles",
-                i,
-                len(sample)
-            )
 
     # ------------------------------------
     # Batch NER
@@ -303,36 +284,28 @@ async def main():
     t0 = time.perf_counter()
 
     entities = extract_entities_batch(
-        ner_texts
-    )
+        ner_texts)
 
     entity_time = (
-        time.perf_counter() - t0
-    )
+        time.perf_counter() - t0)
 
     # ------------------------------------
-    # Unpack NER results
+    # NER results
     # ------------------------------------
 
     persons = [
         e["persons"]
-        for e in entities
-    ]
+        for e in entities]
 
     orgs = [
         e["organizations"]
-        for e in entities
-    ]
+        for e in entities]
 
     locations = [
         e["locations"]
         for e in entities
     ]
 
-    # products = [
-    #     e["products"]
-    #     for e in entities
-    # ]
 
     events = [
         e["events"]
@@ -350,7 +323,6 @@ async def main():
     sample["persons"] = persons
     sample["organizations"] = orgs
     sample["locations"] = locations
-    # sample["products"] = products
     sample["events"] = events
 
     sample["num_persons"] = (
@@ -368,15 +340,15 @@ async def main():
         .apply(len)
     )
 
-    # sample["num_products"] = (
-    #     sample["products"]
-    #     .apply(len)
-    # )
-
     sample["num_events"] = (
         sample["events"]
         .apply(len)
     )
+    sample["total_entities"] = (
+        sample["num_persons"]
+        + sample["num_organizations"]
+        + sample["num_locations"]
+        + sample["num_events"])
 
     # ------------------------------------
     # Topic text
@@ -387,10 +359,7 @@ async def main():
         .apply(
             lambda x:
             " ".join(
-                x.split()[:250]
-            )
-        )
-    )
+                x.split()[:250])))
 
     # ------------------------------------
     # Logging
