@@ -3,7 +3,7 @@ import textstat
 import pandas as pd
 
 nlp = spacy.load(
-    "en_core_web_trf"
+    "en_core_web_md"
 )
 
 def readability(text):
@@ -20,57 +20,60 @@ def readability(text):
             )
     }
     
-    
-def extract_entities(text):
 
-    doc = nlp(text)
+def extract_entities_batch(texts):
 
-    persons = []
-    orgs = []
-    locs = []
-    products = []
-    events = []
+    results = []
 
-    for ent in doc.ents:
+    for doc in nlp.pipe(
+        texts,
+        batch_size=16
+    ):
 
-        if ent.label_ == "PERSON":
-            persons.append(ent.text)
+        persons = set()
+        orgs = set()
+        locs = set()
+        # products = set()
+        events = set()
 
-        elif ent.label_ == "ORG":
-            orgs.append(ent.text)
+        for ent in doc.ents:
 
-        elif ent.label_ in [
-            "GPE",
-            "LOC"
-        ]:
-            locs.append(ent.text)
+            if ent.label_ == "PERSON":
+                persons.add(ent.text)
 
-        elif ent.label_ == "PRODUCT":
-            products.append(ent.text)
+            elif ent.label_ == "ORG":
+                orgs.add(ent.text)
 
-        elif ent.label_ == "EVENT":
-            events.append(ent.text)
+            elif ent.label_ in [
+                "GPE",
+                "LOC"
+            ]:
+                locs.add(ent.text)
 
-    return {
+            # elif ent.label_ == "PRODUCT":
+            #     products.add(ent.text)
 
-        "persons":
-            list(set(persons)),
+            elif ent.label_ == "EVENT":
+                events.add(ent.text)
 
-        "organizations":
-            list(set(orgs)),
+        results.append({
+            "persons": list(persons),
+            "organizations": list(orgs),
+            "locations": list(locs),
+            # "products": list(products),
+            "events": list(events)
+        })
 
-        "locations":
-            list(set(locs)),
+    return results
 
-        "products":
-            list(set(products)),
-
-        "events":
-            list(set(events))
-    }
-    
 def lexical_diversity(text):
 
     tokens = text.lower().split()
 
-    return len(set(tokens)) / len(tokens)
+    if not tokens:
+        return 0
+
+    return (
+        len(set(tokens))
+        / len(tokens)
+    )

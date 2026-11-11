@@ -11,9 +11,7 @@ from config import (
         LONG_MIN, SHORT_TARGET, MEDIUM_TARGET, LONG_TARGET, OVERSAMPLE_FACTOR, CANDIDATE_LIMIT)
 from collect_pageviews import collect_pageviews
 
-#from collect_text import (collect_text)
-
-from nlp_processing import (readability,extract_entities, lexical_diversity)
+from nlp_processing import (readability, lexical_diversity, extract_entities_batch)
 
 from collect_metadata import (collect_metadata)
 
@@ -140,19 +138,15 @@ async def main():
     sample = sample[sample["article_text"].str.len() > 0]
     
     sample = await collect_metadata(sample)
-    logger.info(
-        f"Metadata collection completed in "
-        f"{elapsed(start)}")
+    logger.info(f"Metadata collection completed in "f"{elapsed(start)}")
 
-    countries = []
-    states = []
-    counties = []
-    cities = []
+    # countries = []
+    # states = []
+    # counties = []
+    # cities = []
     
-
-
+    # geolocation stage
     location_map = {}
-
     unique_coords = (
         sample[
             ["latitude", "longitude"]
@@ -160,25 +154,7 @@ async def main():
         .dropna()
         .drop_duplicates()
     )
-
-    # get the location information
-
-    # Build lookup table of unique coordinates
-    location_map = {}
-
-    unique_coords = (
-        sample[
-            ["latitude", "longitude"]
-        ]
-        .dropna()
-        .drop_duplicates()
-    )
-
-    logger.info(
-        "Unique coordinates to geocode: %s",
-        len(unique_coords)
-    )
-
+    logger.info("Unique coordinates to geocode: %s",len(unique_coords))
     for _, row in unique_coords.iterrows():
 
         lat = row["latitude"]
@@ -193,8 +169,6 @@ async def main():
             lat,
             lon
         )
-
-
     def lookup_location(row):
 
         lat = row["latitude"]
@@ -234,7 +208,6 @@ async def main():
             "city": loc["city"]
         })
 
-
     sample[
         [
             "country",
@@ -251,9 +224,8 @@ async def main():
         sample["country"]
         .map(country_to_continent)
     )
-
     
-    # pageviews collection
+    # pageviews stage
     start = time.perf_counter()
     sample = await collect_pageviews(sample)
     logger.info(
@@ -261,75 +233,154 @@ async def main():
     f"{elapsed(start)}"
     )
     
-    
-   
-    
-    
-    # Start NLP stage 
-    flesch = []
-    smog = []
-    persons = []
-    orgs = []
-    locations = []
-    products = []
-    events = []
-    
-    start = time.perf_counter()
+
+    # NLP stage
+    # ------------------------------------
+    # NLP Stage
+    # ------------------------------------
+
     logger.info("Beginning NLP processing")
 
-    for text in sample["article_text"]:
+    start = time.perf_counter()
+
+    readability_time = 0
+
+    flesch = []
+    smog = []
+    lexical_scores = []
+
+    NER_WORD_LIMIT = 1500
+
+    # Prepare shortened texts for NER
+    ner_texts = [
+        " ".join(
+            text.split()[:NER_WORD_LIMIT]
+        )
+        for text in sample["article_text"]
+    ]
+
+    # ------------------------------------
+    # Readability + lexical diversity
+    # ------------------------------------
+
+    for i, text in enumerate(
+        sample["article_text"],
+        start=1
+    ):
+
+        t0 = time.perf_counter()
+
         r = readability(text)
-        e = extract_entities(text)
+
+        readability_time += (
+            time.perf_counter() - t0
+        )
+
         flesch.append(
             r["flesch"]
         )
+
         smog.append(
             r["smog"]
         )
-        persons.append(
-            e["persons"]
+
+        lexical_scores.append(
+            lexical_diversity(text)
         )
-        orgs.append(
-            e["organizations"]
-        )
-        locations.append(
-            e["locations"]
-        )
-        products.append(e["products"])
-        events.append(e["events"])
-    
+
+        if i % 10 == 0:
+
+            logger.info(
+                "Processed readability %s/%s articles",
+                i,
+                len(sample)
+            )
+
+    # ------------------------------------
+    # Batch NER
+    # ------------------------------------
+
+    t0 = time.perf_counter()
+
+    entities = extract_entities_batch(
+        ner_texts
+    )
+
+    entity_time = (
+        time.perf_counter() - t0
+    )
+
+    # ------------------------------------
+    # Unpack NER results
+    # ------------------------------------
+
+    persons = [
+        e["persons"]
+        for e in entities
+    ]
+
+    orgs = [
+        e["organizations"]
+        for e in entities
+    ]
+
+    locations = [
+        e["locations"]
+        for e in entities
+    ]
+
+    # products = [
+    #     e["products"]
+    #     for e in entities
+    # ]
+
+    events = [
+        e["events"]
+        for e in entities
+    ]
+
+    # ------------------------------------
+    # Store results
+    # ------------------------------------
+
     sample["flesch_score"] = flesch
     sample["smog_score"] = smog
-    sample["lexical_diversity"] = (
-        sample["article_text"]
-        .apply(lexical_diversity)
-    )
-    
+    sample["lexical_diversity"] = lexical_scores
+
     sample["persons"] = persons
     sample["organizations"] = orgs
     sample["locations"] = locations
-    sample["products"] = products
+    # sample["products"] = products
     sample["events"] = events
+
     sample["num_persons"] = (
         sample["persons"]
         .apply(len)
     )
+
     sample["num_organizations"] = (
         sample["organizations"]
         .apply(len)
     )
+
     sample["num_locations"] = (
         sample["locations"]
         .apply(len)
     )
-    sample["num_products"] = (
-        sample["products"]
-        .apply(len)
-    )
+
+    # sample["num_products"] = (
+    #     sample["products"]
+    #     .apply(len)
+    # )
+
     sample["num_events"] = (
         sample["events"]
         .apply(len)
     )
+
+    # ------------------------------------
+    # Topic text
+    # ------------------------------------
 
     sample["topic_text"] = (
         sample["article_text"]
@@ -339,18 +390,46 @@ async def main():
                 x.split()[:250]
             )
         )
-    )   
+    )
+
+    # ------------------------------------
+    # Logging
+    # ------------------------------------
+
     logger.info(
-        f"NLP tasks completed in "
-        f"{elapsed(start)}"
-        )
+        "Readability processing: %.2fs",
+        readability_time
+    )
+
+    logger.info(
+        "Entity extraction: %.2fs",
+        entity_time
+    )
+
+    logger.info(
+        "NLP loop total: %.2fs",
+        readability_time
+        + entity_time
+    )
+
+    logger.info(
+        "Average NLP time/article: %.2fs",
+        (readability_time + entity_time)
+        / len(sample)
+    )
+
+    logger.info(
+        "NLP tasks completed in %s",
+        elapsed(start)
+    )
+
     
     # final export dataframe
     final_df = sample.drop(
             columns=[
                 "article_text",
                 "article_size",
-                # "estimated_words",
+                "estimated_words",
             ],
             errors="ignore"
         )
@@ -416,3 +495,79 @@ if __name__ == "__main__":
 #     )
 #     )
     
+    
+    #     # NLP stage 
+    # flesch = []
+    # smog = []
+    # persons = []
+    # orgs = []
+    # locations = []
+    # products = []
+    # events = []
+    
+    # start = time.perf_counter()
+    # logger.info("Beginning NLP processing")
+
+    # for text in sample["article_text"]:
+    #     r = readability(text)
+    #     e = extract_entities(text)
+    #     flesch.append(
+    #         r["flesch"]
+    #     )
+    #     smog.append(
+    #         r["smog"]
+    #     )
+    #     persons.append(
+    #         e["persons"]
+    #     )
+    #     orgs.append(
+    #         e["organizations"]
+    #     )
+    #     locations.append(
+    #         e["locations"]
+    #     )
+    #     products.append(e["products"])
+    #     events.append(e["events"])
+    
+    # sample["flesch_score"] = flesch
+    # sample["smog_score"] = smog
+    # sample["lexical_diversity"] = (
+    #     sample["article_text"]
+    #     .apply(lexical_diversity)
+    # )
+    
+    # sample["persons"] = persons
+    # sample["organizations"] = orgs
+    # sample["locations"] = locations
+    # sample["products"] = products
+    # sample["events"] = events
+    # sample["num_persons"] = (
+    #     sample["persons"]
+    #     .apply(len)
+    # )
+    # sample["num_organizations"] = (
+    #     sample["organizations"]
+    #     .apply(len)
+    # )
+    # sample["num_locations"] = (
+    #     sample["locations"]
+    #     .apply(len)
+    # )
+    # sample["num_products"] = (
+    #     sample["products"]
+    #     .apply(len)
+    # )
+    # sample["num_events"] = (
+    #     sample["events"]
+    #     .apply(len)
+    # )
+
+    # sample["topic_text"] = (
+    #     sample["article_text"]
+    #     .apply(
+    #         lambda x:
+    #         " ".join(
+    #             x.split()[:250]
+    #         )
+    #     )
+    # )   

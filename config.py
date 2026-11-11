@@ -1,6 +1,5 @@
 # pip install -r requirements.txt
-# python -m spacy download en_core_web_trf
-
+# python -m spacy download en_core_web_md
 ACTION_API = "https://en.wikipedia.org/w/api.php"
 
 REST_BASE = (

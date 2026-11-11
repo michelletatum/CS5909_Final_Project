@@ -496,3 +496,441 @@ Accumulated pool summary
 2026-11-11 14:17:52,257 | INFO     | Columns: 29
 2026-11-11 14:17:52,257 | INFO     | Missing coordinates: 56
 2026-11-11 14:17:52,257 | INFO     | Articles with locations: 4
+2026-11-11 14:27:15,180 | INFO     | 
+=== Collection Pass 1/10 ===
+2026-11-11 14:27:15,181 | INFO     | Retry candidate limit: 1000
+2026-11-11 14:27:15,181 | INFO     | Collecting candidates...
+2026-11-11 14:27:37,026 | INFO     | Candidate collection completed in 0:00:22
+2026-11-11 14:27:37,029 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-11 14:27:37,029 | INFO     | Downloading article text...
+2026-11-11 14:28:13,176 | INFO     | Text collection completed in 0:00:36
+2026-11-11 14:28:13,177 | INFO     | Long precision: 11/25 (44.0%)
+2026-11-11 14:28:13,178 | INFO     | Actual long articles available: 11/20
+2026-11-11 14:28:13,178 | WARNING  | Need 9 more long articles. Retrying...
+2026-11-11 14:28:13,178 | INFO     | 
+=== Collection Pass 2/10 ===
+2026-11-11 14:28:13,178 | INFO     | Retry candidate limit: 900
+2026-11-11 14:28:13,178 | INFO     | Collecting candidates...
+2026-11-11 14:28:32,746 | INFO     | Candidate collection completed in 0:00:20
+2026-11-11 14:28:32,749 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-11 14:28:32,749 | INFO     | Downloading article text...
+2026-11-11 14:29:05,514 | INFO     | Text collection completed in 0:00:33
+2026-11-11 14:29:05,515 | INFO     | Long precision: 9/18 (50.0%)
+2026-11-11 14:29:05,516 | INFO     | Actual long articles available: 20/20
+2026-11-11 14:29:05,516 | INFO     | Long-article target reached.
+2026-11-11 14:29:05,516 | INFO     | 
+Re-stratifying using actual word counts...
+2026-11-11 14:29:05,516 | INFO     | 
+Accumulated pool summary
+2026-11-11 14:29:05,516 | INFO     | Total articles: 297
+2026-11-11 14:29:05,517 | INFO     | Short candidates: 148
+2026-11-11 14:29:05,517 | INFO     | Medium candidates: 32
+2026-11-11 14:29:05,518 | INFO     | Long candidates: 20
+2026-11-11 14:29:05,522 | INFO     | Actual stratification completed in 0:00:00
+2026-11-11 14:29:23,299 | INFO     | Metadata collection completed in 0:00:18
+2026-11-11 14:29:23,301 | INFO     | Unique coordinates to geocode: 3
+2026-11-11 14:30:02,089 | INFO     | Pageview collection completed in 0:00:38
+2026-11-11 14:30:02,089 | INFO     | Beginning NLP processing
+2026-11-11 14:30:25,892 | INFO     | Processed 10/60 articles
+2026-11-11 14:30:51,063 | INFO     | Processed 20/60 articles
+2026-11-11 14:31:08,108 | INFO     | Processed 30/60 articles
+2026-11-11 14:31:35,365 | INFO     | Processed 40/60 articles
+2026-11-11 14:31:53,593 | INFO     | Processed 50/60 articles
+2026-11-11 14:32:16,622 | INFO     | Processed 60/60 articles
+2026-11-11 14:32:16,622 | INFO     | Readability processing: 1.11s
+2026-11-11 14:32:16,622 | INFO     | Entity extraction: 133.42s
+2026-11-11 14:32:16,622 | INFO     | NLP loop total: 134.53s
+2026-11-11 14:32:16,623 | INFO     | NLP tasks completed in 0:02:15
+2026-11-11 14:32:56,090 | INFO     | 
+=== Collection Pass 1/10 ===
+2026-11-11 14:32:56,090 | INFO     | Retry candidate limit: 1000
+2026-11-11 14:32:56,091 | INFO     | Collecting candidates...
+2026-11-11 14:33:17,918 | INFO     | Candidate collection completed in 0:00:22
+2026-11-11 14:33:17,922 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-11 14:33:17,922 | INFO     | Downloading article text...
+2026-11-11 14:33:58,977 | INFO     | Text collection completed in 0:00:41
+2026-11-11 14:33:58,978 | INFO     | Long precision: 10/22 (45.5%)
+2026-11-11 14:33:58,978 | INFO     | Actual long articles available: 10/20
+2026-11-11 14:33:58,979 | WARNING  | Need 10 more long articles. Retrying...
+2026-11-11 14:33:58,979 | INFO     | 
+=== Collection Pass 2/10 ===
+2026-11-11 14:33:58,979 | INFO     | Retry candidate limit: 1000
+2026-11-11 14:33:58,979 | INFO     | Collecting candidates...
+2026-11-11 14:34:20,763 | INFO     | Candidate collection completed in 0:00:22
+2026-11-11 14:34:20,766 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-11 14:34:20,766 | INFO     | Downloading article text...
+2026-11-11 14:34:59,838 | INFO     | Text collection completed in 0:00:39
+2026-11-11 14:34:59,840 | INFO     | Long precision: 7/27 (25.9%)
+2026-11-11 14:34:59,841 | INFO     | Actual long articles available: 17/20
+2026-11-11 14:34:59,841 | WARNING  | Need 3 more long articles. Retrying...
+2026-11-11 14:34:59,841 | INFO     | 
+=== Collection Pass 3/10 ===
+2026-11-11 14:34:59,841 | INFO     | Retry candidate limit: 300
+2026-11-11 14:34:59,842 | INFO     | Collecting candidates...
+2026-11-11 14:35:06,383 | INFO     | Candidate collection completed in 0:00:07
+2026-11-11 14:35:06,386 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-11 14:35:06,386 | INFO     | Downloading article text...
+2026-11-11 14:35:36,197 | INFO     | Text collection completed in 0:00:30
+2026-11-11 14:35:36,199 | INFO     | Long precision: 3/6 (50.0%)
+2026-11-11 14:35:36,199 | INFO     | Actual long articles available: 20/20
+2026-11-11 14:35:36,199 | INFO     | Long-article target reached.
+2026-11-11 14:35:36,199 | INFO     | 
+Re-stratifying using actual word counts...
+2026-11-11 14:35:36,200 | INFO     | 
+Accumulated pool summary
+2026-11-11 14:35:36,200 | INFO     | Total articles: 432
+2026-11-11 14:35:36,200 | INFO     | Short candidates: 199
+2026-11-11 14:35:36,201 | INFO     | Medium candidates: 55
+2026-11-11 14:35:36,201 | INFO     | Long candidates: 20
+2026-11-11 14:35:36,206 | INFO     | Actual stratification completed in 0:00:00
+2026-11-11 14:36:08,378 | INFO     | Metadata collection completed in 0:00:32
+2026-11-11 14:36:08,380 | INFO     | Unique coordinates to geocode: 4
+2026-11-11 14:36:25,037 | INFO     | Pageview collection completed in 0:00:15
+2026-11-11 14:36:25,038 | INFO     | Beginning NLP processing
+2026-11-11 14:36:57,308 | INFO     | Processed 10/60 articles
+2026-11-11 14:37:25,430 | INFO     | Processed 20/60 articles
+2026-11-11 14:37:46,245 | INFO     | Processed 30/60 articles
+2026-11-11 14:38:07,211 | INFO     | Processed 40/60 articles
+2026-11-11 14:38:35,804 | INFO     | Processed 50/60 articles
+2026-11-11 14:38:57,069 | INFO     | Processed 60/60 articles
+2026-11-11 14:38:57,069 | INFO     | Readability processing: 1.21s
+2026-11-11 14:38:57,070 | INFO     | Entity extraction: 150.81s
+2026-11-11 14:38:57,070 | INFO     | NLP loop total: 152.02s
+2026-11-11 14:38:57,070 | INFO     | NLP tasks completed in 0:02:32
+2026-11-11 14:38:57,075 | INFO     | Initial Article Collection completed in 0:06:01
+2026-11-11 14:38:57,075 | INFO     | Export rows: 60
+2026-11-11 14:38:57,075 | INFO     | Columns: 15
+2026-11-11 14:38:57,076 | INFO     | Missing coordinates: 56
+2026-11-11 14:38:57,076 | INFO     | Articles with locations: 4
+2026-11-11 14:54:49,239 | INFO     | 
+=== Collection Pass 1/10 ===
+2026-11-11 14:54:49,239 | INFO     | Retry candidate limit: 1000
+2026-11-11 14:54:49,239 | INFO     | Collecting candidates...
+2026-11-11 14:55:11,339 | INFO     | Candidate collection completed in 0:00:22
+2026-11-11 14:55:11,342 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-11 14:55:11,342 | INFO     | Downloading article text...
+2026-11-11 14:55:49,306 | INFO     | Text collection completed in 0:00:38
+2026-11-11 14:55:49,307 | INFO     | Long precision: 7/23 (30.4%)
+2026-11-11 14:55:49,307 | INFO     | Actual long articles available: 7/20
+2026-11-11 14:55:49,307 | WARNING  | Need 13 more long articles. Retrying...
+2026-11-11 14:55:49,308 | INFO     | 
+=== Collection Pass 2/10 ===
+2026-11-11 14:55:49,308 | INFO     | Retry candidate limit: 1300
+2026-11-11 14:55:49,308 | INFO     | Collecting candidates...
+2026-11-11 14:56:17,597 | INFO     | Candidate collection completed in 0:00:28
+2026-11-11 14:56:17,600 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-11 14:56:17,601 | INFO     | Downloading article text...
+2026-11-11 14:56:57,877 | INFO     | Text collection completed in 0:00:40
+2026-11-11 14:56:57,878 | INFO     | Long precision: 13/31 (41.9%)
+2026-11-11 14:56:57,879 | INFO     | Actual long articles available: 20/20
+2026-11-11 14:56:57,879 | INFO     | Long-article target reached.
+2026-11-11 14:56:57,879 | INFO     | 
+Re-stratifying using actual word counts...
+2026-11-11 14:56:57,879 | INFO     | 
+Accumulated pool summary
+2026-11-11 14:56:57,880 | INFO     | Total articles: 314
+2026-11-11 14:56:57,880 | INFO     | Short candidates: 135
+2026-11-11 14:56:57,880 | INFO     | Medium candidates: 43
+2026-11-11 14:56:57,881 | INFO     | Long candidates: 20
+2026-11-11 14:56:57,884 | INFO     | Actual stratification completed in 0:00:00
+2026-11-11 14:57:15,941 | INFO     | Metadata collection completed in 0:00:18
+2026-11-11 14:57:15,943 | INFO     | Unique coordinates to geocode: 10
+2026-11-11 14:57:34,104 | INFO     | Pageview collection completed in 0:00:15
+2026-11-11 14:57:34,105 | INFO     | Beginning NLP processing
+2026-11-11 14:57:59,330 | INFO     | Processed 10/60 articles
+2026-11-11 14:58:17,893 | INFO     | Processed 20/60 articles
+2026-11-11 14:58:40,751 | INFO     | Processed 30/60 articles
+2026-11-11 14:59:02,560 | INFO     | Processed 40/60 articles
+2026-11-11 14:59:24,027 | INFO     | Processed 50/60 articles
+2026-11-11 14:59:46,148 | INFO     | Processed 60/60 articles
+2026-11-11 14:59:46,148 | INFO     | Readability processing: 1.13s
+2026-11-11 14:59:46,149 | INFO     | Entity extraction: 130.91s
+2026-11-11 14:59:46,149 | INFO     | NLP loop total: 132.04s
+2026-11-11 14:59:46,149 | INFO     | NLP tasks completed in 0:02:12
+2026-11-11 14:59:46,164 | INFO     | Initial Article Collection completed in 0:04:57
+2026-11-11 14:59:46,164 | INFO     | Export rows: 60
+2026-11-11 14:59:46,164 | INFO     | Columns: 16
+2026-11-11 14:59:46,165 | INFO     | Missing coordinates: 50
+2026-11-11 14:59:46,165 | INFO     | Articles with locations: 10
+2026-11-11 15:03:39,517 | INFO     | 
+=== Collection Pass 1/10 ===
+2026-11-11 15:03:39,517 | INFO     | Retry candidate limit: 1000
+2026-11-11 15:03:39,518 | INFO     | Collecting candidates...
+2026-11-11 15:04:01,412 | INFO     | Candidate collection completed in 0:00:22
+2026-11-11 15:04:01,415 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-11 15:04:01,415 | INFO     | Downloading article text...
+2026-11-11 15:04:37,629 | INFO     | Text collection completed in 0:00:36
+2026-11-11 15:04:37,631 | INFO     | Long precision: 9/18 (50.0%)
+2026-11-11 15:04:37,631 | INFO     | Actual long articles available: 9/20
+2026-11-11 15:04:37,631 | WARNING  | Need 11 more long articles. Retrying...
+2026-11-11 15:04:37,631 | INFO     | 
+=== Collection Pass 2/10 ===
+2026-11-11 15:04:37,632 | INFO     | Retry candidate limit: 1100
+2026-11-11 15:04:37,632 | INFO     | Collecting candidates...
+2026-11-11 15:05:01,542 | INFO     | Candidate collection completed in 0:00:24
+2026-11-11 15:05:01,545 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-11 15:05:01,545 | INFO     | Downloading article text...
+2026-11-11 15:05:39,406 | INFO     | Text collection completed in 0:00:38
+2026-11-11 15:05:39,408 | INFO     | Long precision: 7/23 (30.4%)
+2026-11-11 15:05:39,408 | INFO     | Actual long articles available: 16/20
+2026-11-11 15:05:39,408 | WARNING  | Need 4 more long articles. Retrying...
+2026-11-11 15:05:39,408 | INFO     | 
+=== Collection Pass 3/10 ===
+2026-11-11 15:05:39,408 | INFO     | Retry candidate limit: 400
+2026-11-11 15:05:39,408 | INFO     | Collecting candidates...
+2026-11-11 15:05:48,079 | INFO     | Candidate collection completed in 0:00:09
+2026-11-11 15:05:48,082 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-11 15:05:48,083 | INFO     | Downloading article text...
+2026-11-11 15:06:21,066 | INFO     | Text collection completed in 0:00:33
+2026-11-11 15:06:21,067 | INFO     | Long precision: 1/9 (11.1%)
+2026-11-11 15:06:21,067 | INFO     | Actual long articles available: 17/20
+2026-11-11 15:06:21,067 | WARNING  | Need 3 more long articles. Retrying...
+2026-11-11 15:06:21,067 | INFO     | 
+=== Collection Pass 4/10 ===
+2026-11-11 15:06:21,067 | INFO     | Retry candidate limit: 300
+2026-11-11 15:06:21,067 | INFO     | Collecting candidates...
+2026-11-11 15:06:27,623 | INFO     | Candidate collection completed in 0:00:07
+2026-11-11 15:06:27,627 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-11 15:06:27,627 | INFO     | Downloading article text...
+2026-11-11 15:07:05,970 | INFO     | Text collection completed in 0:00:38
+2026-11-11 15:07:05,971 | INFO     | Long precision: 2/7 (28.6%)
+2026-11-11 15:07:05,971 | INFO     | Actual long articles available: 19/20
+2026-11-11 15:07:05,971 | WARNING  | Need 1 more long articles. Retrying...
+2026-11-11 15:07:05,971 | INFO     | 
+=== Collection Pass 5/10 ===
+2026-11-11 15:07:05,971 | INFO     | Retry candidate limit: 100
+2026-11-11 15:07:05,971 | INFO     | Collecting candidates...
+2026-11-11 15:07:08,200 | INFO     | Candidate collection completed in 0:00:02
+2026-11-11 15:07:08,203 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-11 15:07:08,203 | INFO     | Downloading article text...
+2026-11-11 15:07:27,621 | INFO     | Text collection completed in 0:00:19
+2026-11-11 15:07:27,622 | INFO     | Long precision: 1/2 (50.0%)
+2026-11-11 15:07:27,622 | INFO     | Actual long articles available: 20/20
+2026-11-11 15:07:27,622 | INFO     | Long-article target reached.
+2026-11-11 15:07:27,622 | INFO     | 
+Re-stratifying using actual word counts...
+2026-11-11 15:07:27,623 | INFO     | 
+Accumulated pool summary
+2026-11-11 15:07:27,623 | INFO     | Total articles: 632
+2026-11-11 15:07:27,623 | INFO     | Short candidates: 305
+2026-11-11 15:07:27,623 | INFO     | Medium candidates: 71
+2026-11-11 15:07:27,623 | INFO     | Long candidates: 20
+2026-11-11 15:07:27,628 | INFO     | Actual stratification completed in 0:00:00
+2026-11-11 15:08:04,581 | INFO     | Metadata collection completed in 0:00:37
+2026-11-11 15:08:04,582 | INFO     | Unique coordinates to geocode: 8
+2026-11-11 15:08:22,427 | INFO     | Pageview collection completed in 0:00:14
+2026-11-11 15:08:22,427 | INFO     | Beginning NLP processing
+2026-11-11 15:10:10,360 | INFO     | Processed 10/60 articles
+2026-11-11 15:11:58,481 | INFO     | Processed 20/60 articles
+2026-11-11 15:13:46,725 | INFO     | Processed 30/60 articles
+2026-11-11 15:15:34,402 | INFO     | Processed 40/60 articles
+2026-11-11 15:17:22,120 | INFO     | Processed 50/60 articles
+2026-11-11 15:19:08,978 | INFO     | Processed 60/60 articles
+2026-11-11 15:19:08,979 | INFO     | Readability processing: 1.13s
+2026-11-11 15:19:08,979 | INFO     | Entity extraction: 645.41s
+2026-11-11 15:19:08,979 | INFO     | NLP loop total: 646.54s
+2026-11-11 15:19:08,980 | INFO     | NLP tasks completed in 0:10:47
+2026-11-11 15:19:08,996 | INFO     | Initial Article Collection completed in 0:15:29
+2026-11-11 15:19:08,996 | INFO     | Export rows: 60
+2026-11-11 15:19:08,997 | INFO     | Columns: 16
+2026-11-11 15:19:08,997 | INFO     | Missing coordinates: 52
+2026-11-11 15:19:08,997 | INFO     | Articles with locations: 7
+2026-11-11 15:25:55,041 | INFO     | 
+=== Collection Pass 1/10 ===
+2026-11-11 15:25:55,041 | INFO     | Retry candidate limit: 1000
+2026-11-11 15:25:55,041 | INFO     | Collecting candidates...
+2026-11-11 15:26:17,157 | INFO     | Candidate collection completed in 0:00:22
+2026-11-11 15:26:17,160 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-11 15:26:17,160 | INFO     | Downloading article text...
+2026-11-11 15:26:52,627 | INFO     | Text collection completed in 0:00:35
+2026-11-11 15:26:52,628 | INFO     | Long precision: 13/27 (48.1%)
+2026-11-11 15:26:52,629 | INFO     | Actual long articles available: 13/20
+2026-11-11 15:26:52,629 | WARNING  | Need 7 more long articles. Retrying...
+2026-11-11 15:26:52,629 | INFO     | 
+=== Collection Pass 2/10 ===
+2026-11-11 15:26:52,629 | INFO     | Retry candidate limit: 700
+2026-11-11 15:26:52,630 | INFO     | Collecting candidates...
+2026-11-11 15:27:07,906 | INFO     | Candidate collection completed in 0:00:15
+2026-11-11 15:27:07,909 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-11 15:27:07,909 | INFO     | Downloading article text...
+2026-11-11 15:27:36,998 | INFO     | Text collection completed in 0:00:29
+2026-11-11 15:27:36,999 | INFO     | Long precision: 5/12 (41.7%)
+2026-11-11 15:27:36,999 | INFO     | Actual long articles available: 18/20
+2026-11-11 15:27:36,999 | WARNING  | Need 2 more long articles. Retrying...
+2026-11-11 15:27:37,000 | INFO     | 
+=== Collection Pass 3/10 ===
+2026-11-11 15:27:37,000 | INFO     | Retry candidate limit: 200
+2026-11-11 15:27:37,000 | INFO     | Collecting candidates...
+2026-11-11 15:27:41,394 | INFO     | Candidate collection completed in 0:00:04
+2026-11-11 15:27:41,397 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-11 15:27:41,397 | INFO     | Downloading article text...
+2026-11-11 15:28:15,714 | INFO     | Text collection completed in 0:00:34
+2026-11-11 15:28:15,715 | INFO     | Long precision: 2/4 (50.0%)
+2026-11-11 15:28:15,715 | INFO     | Actual long articles available: 20/20
+2026-11-11 15:28:15,716 | INFO     | Long-article target reached.
+2026-11-11 15:28:15,716 | INFO     | 
+Re-stratifying using actual word counts...
+2026-11-11 15:28:15,716 | INFO     | 
+Accumulated pool summary
+2026-11-11 15:28:15,716 | INFO     | Total articles: 404
+2026-11-11 15:28:15,716 | INFO     | Short candidates: 187
+2026-11-11 15:28:15,717 | INFO     | Medium candidates: 49
+2026-11-11 15:28:15,717 | INFO     | Long candidates: 20
+2026-11-11 15:28:15,723 | INFO     | Actual stratification completed in 0:00:00
+2026-11-11 15:28:33,180 | INFO     | Metadata collection completed in 0:00:17
+2026-11-11 15:28:33,182 | INFO     | Unique coordinates to geocode: 7
+2026-11-11 15:29:09,824 | INFO     | Pageview collection completed in 0:00:34
+2026-11-11 15:29:09,825 | INFO     | Beginning NLP processing
+2026-11-11 15:29:10,340 | INFO     | Processed readability 10/60 articles
+2026-11-11 15:29:10,428 | INFO     | Processed readability 20/60 articles
+2026-11-11 15:29:10,683 | INFO     | Processed readability 30/60 articles
+2026-11-11 15:29:10,790 | INFO     | Processed readability 40/60 articles
+2026-11-11 15:29:10,927 | INFO     | Processed readability 50/60 articles
+2026-11-11 15:29:11,077 | INFO     | Processed readability 60/60 articles
+2026-11-11 15:29:22,787 | INFO     | Readability processing: 1.22s
+2026-11-11 15:29:22,787 | INFO     | Entity extraction: 11.70s
+2026-11-11 15:29:22,788 | INFO     | NLP loop total: 12.92s
+2026-11-11 15:29:22,788 | INFO     | Average NLP time/article: 0.22s
+2026-11-11 15:29:22,788 | INFO     | NLP tasks completed in 0:00:13
+2026-11-11 15:29:22,795 | INFO     | Initial Article Collection completed in 0:03:28
+2026-11-11 15:29:22,795 | INFO     | Export rows: 60
+2026-11-11 15:29:22,796 | INFO     | Columns: 29
+2026-11-11 15:29:22,796 | INFO     | Missing coordinates: 53
+2026-11-11 15:29:22,796 | INFO     | Articles with locations: 7
+2026-11-11 15:39:50,638 | INFO     | 
+=== Collection Pass 1/10 ===
+2026-11-11 15:39:50,639 | INFO     | Retry candidate limit: 1000
+2026-11-11 15:39:50,639 | INFO     | Collecting candidates...
+2026-11-11 15:40:12,466 | INFO     | Candidate collection completed in 0:00:22
+2026-11-11 15:40:12,468 | INFO     | Short articles available: 560
+2026-11-11 15:40:12,468 | INFO     | Medium articles available: 216
+2026-11-11 15:40:12,468 | INFO     | Long articles available: 21
+2026-11-11 15:40:12,468 | INFO     | Sampling 60 short articles
+2026-11-11 15:40:12,468 | INFO     | Sampling 60 medium articles
+2026-11-11 15:40:12,469 | INFO     | Sampling 21 long articles
+2026-11-11 15:40:12,470 | INFO     | Final sample size: 141
+2026-11-11 15:40:12,470 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-11 15:40:12,470 | INFO     | Downloading article text...
+2026-11-11 15:40:34,414 | INFO     | Downloaded 100/141
+2026-11-11 15:40:45,560 | INFO     | Downloaded text for 141 of 141 articles
+2026-11-11 15:40:45,561 | INFO     | Failed downloads: 0
+2026-11-11 15:40:45,572 | INFO     | Text collection completed in 0:00:33
+2026-11-11 15:40:45,573 | INFO     | Long precision: 7/21 (33.3%)
+2026-11-11 15:40:45,573 | INFO     | Actual long articles available: 7/20
+2026-11-11 15:40:45,574 | WARNING  | Need 13 more long articles. Retrying...
+2026-11-11 15:40:45,574 | INFO     | 
+=== Collection Pass 2/10 ===
+2026-11-11 15:40:45,574 | INFO     | Retry candidate limit: 1300
+2026-11-11 15:40:45,574 | INFO     | Collecting candidates...
+2026-11-11 15:41:13,765 | INFO     | Candidate collection completed in 0:00:28
+2026-11-11 15:41:13,767 | INFO     | Short articles available: 725
+2026-11-11 15:41:13,767 | INFO     | Medium articles available: 254
+2026-11-11 15:41:13,767 | INFO     | Long articles available: 27
+2026-11-11 15:41:13,767 | INFO     | Sampling 60 short articles
+2026-11-11 15:41:13,768 | INFO     | Sampling 60 medium articles
+2026-11-11 15:41:13,768 | INFO     | Sampling 27 long articles
+2026-11-11 15:41:13,769 | INFO     | Final sample size: 147
+2026-11-11 15:41:13,769 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-11 15:41:13,769 | INFO     | Downloading article text...
+2026-11-11 15:41:38,680 | INFO     | Downloaded 100/147
+2026-11-11 15:41:50,393 | INFO     | Downloaded text for 147 of 147 articles
+2026-11-11 15:41:50,393 | INFO     | Failed downloads: 0
+2026-11-11 15:41:50,404 | INFO     | Text collection completed in 0:00:37
+2026-11-11 15:41:50,405 | INFO     | Long precision: 10/27 (37.0%)
+2026-11-11 15:41:50,405 | INFO     | Actual long articles available: 17/20
+2026-11-11 15:41:50,406 | WARNING  | Need 3 more long articles. Retrying...
+2026-11-11 15:41:50,406 | INFO     | 
+=== Collection Pass 3/10 ===
+2026-11-11 15:41:50,406 | INFO     | Retry candidate limit: 300
+2026-11-11 15:41:50,406 | INFO     | Collecting candidates...
+2026-11-11 15:41:56,923 | INFO     | Candidate collection completed in 0:00:07
+2026-11-11 15:41:56,924 | INFO     | Short articles available: 184
+2026-11-11 15:41:56,924 | INFO     | Medium articles available: 60
+2026-11-11 15:41:56,924 | INFO     | Long articles available: 6
+2026-11-11 15:41:56,925 | INFO     | Sampling 60 short articles
+2026-11-11 15:41:56,925 | INFO     | Sampling 60 medium articles
+2026-11-11 15:41:56,925 | INFO     | Sampling 6 long articles
+2026-11-11 15:41:56,926 | INFO     | Final sample size: 126
+2026-11-11 15:41:56,926 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-11 15:41:56,927 | INFO     | Downloading article text...
+2026-11-11 15:42:21,507 | INFO     | Downloaded 100/126
+2026-11-11 15:42:26,589 | INFO     | Downloaded text for 126 of 126 articles
+2026-11-11 15:42:26,589 | INFO     | Failed downloads: 0
+2026-11-11 15:42:26,595 | INFO     | Text collection completed in 0:00:30
+2026-11-11 15:42:26,596 | INFO     | Long precision: 2/6 (33.3%)
+2026-11-11 15:42:26,596 | INFO     | Actual long articles available: 19/20
+2026-11-11 15:42:26,596 | WARNING  | Need 1 more long articles. Retrying...
+2026-11-11 15:42:26,597 | INFO     | 
+=== Collection Pass 4/10 ===
+2026-11-11 15:42:26,597 | INFO     | Retry candidate limit: 100
+2026-11-11 15:42:26,597 | INFO     | Collecting candidates...
+2026-11-11 15:42:28,837 | INFO     | Candidate collection completed in 0:00:02
+2026-11-11 15:42:28,838 | INFO     | Short articles available: 54
+2026-11-11 15:42:28,838 | INFO     | Medium articles available: 19
+2026-11-11 15:42:28,838 | INFO     | Long articles available: 5
+2026-11-11 15:42:28,838 | INFO     | Sampling 54 short articles
+2026-11-11 15:42:28,838 | INFO     | Sampling 19 medium articles
+2026-11-11 15:42:28,838 | INFO     | Sampling 5 long articles
+2026-11-11 15:42:28,840 | INFO     | Final sample size: 78
+2026-11-11 15:42:28,840 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-11 15:42:28,840 | INFO     | Downloading article text...
+2026-11-11 15:42:49,555 | INFO     | Downloaded text for 78 of 78 articles
+2026-11-11 15:42:49,555 | INFO     | Failed downloads: 0
+2026-11-11 15:42:49,559 | INFO     | Text collection completed in 0:00:21
+2026-11-11 15:42:49,559 | INFO     | Long precision: 0/5 (0.0%)
+2026-11-11 15:42:49,560 | INFO     | Actual long articles available: 19/20
+2026-11-11 15:42:49,560 | WARNING  | Need 1 more long articles. Retrying...
+2026-11-11 15:42:49,560 | INFO     | 
+=== Collection Pass 5/10 ===
+2026-11-11 15:42:49,560 | INFO     | Retry candidate limit: 100
+2026-11-11 15:42:49,560 | INFO     | Collecting candidates...
+2026-11-11 15:42:51,784 | INFO     | Candidate collection completed in 0:00:02
+2026-11-11 15:42:51,785 | INFO     | Short articles available: 55
+2026-11-11 15:42:51,785 | INFO     | Medium articles available: 28
+2026-11-11 15:42:51,785 | INFO     | Long articles available: 2
+2026-11-11 15:42:51,786 | INFO     | Sampling 55 short articles
+2026-11-11 15:42:51,786 | INFO     | Sampling 28 medium articles
+2026-11-11 15:42:51,786 | INFO     | Sampling 2 long articles
+2026-11-11 15:42:51,787 | INFO     | Final sample size: 85
+2026-11-11 15:42:51,787 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-11 15:42:51,787 | INFO     | Downloading article text...
+2026-11-11 15:42:53,337 | INFO     | Rate limited for Susmita Chatterjee. Waiting 7s
+2026-11-11 15:43:16,258 | INFO     | Downloaded text for 85 of 85 articles
+2026-11-11 15:43:16,259 | INFO     | Failed downloads: 0
+2026-11-11 15:43:16,262 | INFO     | Text collection completed in 0:00:24
+2026-11-11 15:43:16,263 | INFO     | Long precision: 1/2 (50.0%)
+2026-11-11 15:43:16,263 | INFO     | Actual long articles available: 20/20
+2026-11-11 15:43:16,263 | INFO     | Long-article target reached.
+2026-11-11 15:43:16,263 | INFO     | 
+Re-stratifying using actual word counts...
+2026-11-11 15:43:16,263 | INFO     | 
+Accumulated pool summary
+2026-11-11 15:43:16,263 | INFO     | Total articles: 577
+2026-11-11 15:43:16,264 | INFO     | Short candidates: 253
+2026-11-11 15:43:16,264 | INFO     | Medium candidates: 52
+2026-11-11 15:43:16,264 | INFO     | Long candidates: 20
+2026-11-11 15:43:16,267 | INFO     | Actual short articles: 253
+2026-11-11 15:43:16,267 | INFO     | Actual medium articles: 52
+2026-11-11 15:43:16,267 | INFO     | Actual long articles: 20
+2026-11-11 15:43:16,269 | INFO     | Final sample size: 60
+2026-11-11 15:43:16,269 | INFO     | Actual stratification completed in 0:00:00
+2026-11-11 15:43:33,755 | INFO     | Metadata collection completed in 0:00:17
+2026-11-11 15:43:33,757 | INFO     | Unique coordinates to geocode: 8
+2026-11-11 15:44:14,693 | INFO     | Pageview collection completed in 0:00:29
+2026-11-11 15:44:14,693 | INFO     | Beginning NLP processing
+2026-11-11 15:44:15,216 | INFO     | Processed readability 10/60 articles
+2026-11-11 15:44:15,314 | INFO     | Processed readability 20/60 articles
+2026-11-11 15:44:15,582 | INFO     | Processed readability 30/60 articles
+2026-11-11 15:44:15,667 | INFO     | Processed readability 40/60 articles
+2026-11-11 15:44:15,787 | INFO     | Processed readability 50/60 articles
+2026-11-11 15:44:15,884 | INFO     | Processed readability 60/60 articles
+2026-11-11 15:44:26,635 | INFO     | Readability processing: 1.16s
+2026-11-11 15:44:26,636 | INFO     | Entity extraction: 10.74s
+2026-11-11 15:44:26,636 | INFO     | NLP loop total: 11.90s
+2026-11-11 15:44:26,636 | INFO     | Average NLP time/article: 0.20s
+2026-11-11 15:44:26,636 | INFO     | NLP tasks completed in 0:00:12
+2026-11-11 15:44:26,641 | INFO     | Initial Article Collection completed in 0:04:36
+2026-11-11 15:44:26,642 | INFO     | Export rows: 60
+2026-11-11 15:44:26,642 | INFO     | Columns: 26
+2026-11-11 15:44:26,642 | INFO     | Missing coordinates: 52
+2026-11-11 15:44:26,642 | INFO     | Articles with locations: 7
