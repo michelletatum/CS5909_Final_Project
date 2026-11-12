@@ -44,9 +44,7 @@ async def main():
  
     # loop attempts to collect the correct amount of articles to ensure each bucket is filled
     for attempt in range(1, MAX_RETRIES + 1):
-        logger.info(f"\n=== Collection Pass "f"{attempt}/{MAX_RETRIES} ===")
-
-        
+        logger.info(f"\n=== Collection Pass "f"{attempt}/{MAX_RETRIES} ===")  
         if attempt == 1:
             candidate_limit = CANDIDATE_LIMIT
         else:
@@ -220,6 +218,8 @@ async def main():
         .map(country_to_continent)
     )
     
+    
+ 
     # pageviews stage
     start = time.perf_counter()
     sample = await collect_pageviews(sample)
@@ -227,6 +227,8 @@ async def main():
     f"Pageview collection completed in "
     f"{elapsed(start)}"
     )
+    
+    
     
 
     # NLP stage
@@ -256,7 +258,7 @@ async def main():
     # ------------------------------------
     # Readability + lexical diversity
     # ------------------------------------
-
+    # TODO - add kincaid and fog indicies
     for i, text in enumerate(
         sample["article_text"],
         start=1):
@@ -426,117 +428,3 @@ if __name__ == "__main__":
 
     asyncio.run(main())
     
-    
-    
-    
-
-# for _, row in sample.iterrows():
-    
-#         loc = get_location_info(
-#             row["latitude"],
-#             row["longitude"]
-#         )
-    
-#         countries.append(
-#             loc["country"]
-#         )
-    
-#         states.append(
-#             loc["state"]
-#         )
-    
-#         counties.append(
-#             loc["county"]
-#         )
-    
-#         cities.append(
-#             loc["city"]
-#             )
-    
-#     sample["country"] = countries
-#     sample["state"] = states
-#     sample["county"] = counties
-#     sample["city"] = cities
-#     sample["continent"] = (
-#     sample["country"]
-#     .apply(
-#         country_to_continent
-#     )
-#     )
-    
-    
-    #     # NLP stage 
-    # flesch = []
-    # smog = []
-    # persons = []
-    # orgs = []
-    # locations = []
-    # products = []
-    # events = []
-    
-    # start = time.perf_counter()
-    # logger.info("Beginning NLP processing")
-
-    # for text in sample["article_text"]:
-    #     r = readability(text)
-    #     e = extract_entities(text)
-    #     flesch.append(
-    #         r["flesch"]
-    #     )
-    #     smog.append(
-    #         r["smog"]
-    #     )
-    #     persons.append(
-    #         e["persons"]
-    #     )
-    #     orgs.append(
-    #         e["organizations"]
-    #     )
-    #     locations.append(
-    #         e["locations"]
-    #     )
-    #     products.append(e["products"])
-    #     events.append(e["events"])
-    
-    # sample["flesch_score"] = flesch
-    # sample["smog_score"] = smog
-    # sample["lexical_diversity"] = (
-    #     sample["article_text"]
-    #     .apply(lexical_diversity)
-    # )
-    
-    # sample["persons"] = persons
-    # sample["organizations"] = orgs
-    # sample["locations"] = locations
-    # sample["products"] = products
-    # sample["events"] = events
-    # sample["num_persons"] = (
-    #     sample["persons"]
-    #     .apply(len)
-    # )
-    # sample["num_organizations"] = (
-    #     sample["organizations"]
-    #     .apply(len)
-    # )
-    # sample["num_locations"] = (
-    #     sample["locations"]
-    #     .apply(len)
-    # )
-    # sample["num_products"] = (
-    #     sample["products"]
-    #     .apply(len)
-    # )
-    # sample["num_events"] = (
-    #     sample["events"]
-    #     .apply(len)
-    # )
-
-    # sample["topic_text"] = (
-    #     sample["article_text"]
-    #     .apply(
-    #         lambda x:
-    #         " ".join(
-    #             x.split()[:250]
-    #         )
-    #     )
-    # )   

@@ -934,3 +934,1113 @@ Accumulated pool summary
 2026-11-11 15:44:26,642 | INFO     | Columns: 26
 2026-11-11 15:44:26,642 | INFO     | Missing coordinates: 52
 2026-11-11 15:44:26,642 | INFO     | Articles with locations: 7
+2026-11-11 16:05:41,421 | INFO     | 
+=== Collection Pass 1/10 ===
+2026-11-11 16:05:41,421 | INFO     | Retry candidate limit: 10000
+2026-11-11 16:05:41,422 | INFO     | Collecting candidates...
+2026-11-11 16:09:19,419 | INFO     | Candidate collection completed in 0:03:38
+2026-11-11 16:09:19,421 | INFO     | Short articles available: 5,607
+2026-11-11 16:09:19,422 | INFO     | Medium articles available: 2,137
+2026-11-11 16:09:19,422 | INFO     | Long articles available: 168
+2026-11-11 16:09:19,422 | INFO     | Sampling 300 short articles
+2026-11-11 16:09:19,422 | INFO     | Sampling 300 medium articles
+2026-11-11 16:09:19,422 | INFO     | Sampling 168 long articles
+2026-11-11 16:09:19,424 | INFO     | Final sample size: 768
+2026-11-11 16:09:19,424 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-11 16:09:19,424 | INFO     | Downloading article text...
+2026-11-11 16:09:47,284 | INFO     | Downloaded 100/768
+2026-11-11 16:10:11,791 | INFO     | Downloaded 200/768
+2026-11-11 16:10:33,966 | INFO     | Downloaded 300/768
+2026-11-11 16:10:51,366 | INFO     | Rate limited for You Are the Reason Tour. Waiting 9s
+2026-11-11 16:11:09,433 | INFO     | Downloaded 400/768
+2026-11-11 16:11:43,197 | INFO     | Downloaded 500/768
+2026-11-11 16:11:55,285 | INFO     | Rate limited for HD 199942. Waiting 5s
+2026-11-11 16:12:14,074 | INFO     | Downloaded 600/768
+2026-11-11 16:12:40,534 | INFO     | Downloaded 700/768
+2026-11-11 16:12:53,945 | INFO     | Rate limited for 2013 Tour of Belgium. Waiting 7s
+2026-11-11 16:13:05,219 | INFO     | Downloaded text for 768 of 768 articles
+2026-11-11 16:13:05,219 | INFO     | Failed downloads: 0
+2026-11-11 16:13:05,291 | INFO     | Text collection completed in 0:03:46
+2026-11-11 16:13:05,292 | INFO     | Long precision: 60/168 (35.7%)
+2026-11-11 16:13:05,292 | INFO     | Actual long articles available: 60/100
+2026-11-11 16:13:05,292 | WARNING  | Need 40 more long articles. Retrying...
+2026-11-11 16:13:05,293 | INFO     | 
+=== Collection Pass 2/10 ===
+2026-11-11 16:13:05,293 | INFO     | Retry candidate limit: 4000
+2026-11-11 16:13:05,293 | INFO     | Collecting candidates...
+2026-11-11 16:14:32,572 | INFO     | Candidate collection completed in 0:01:27
+2026-11-11 16:14:32,573 | INFO     | Short articles available: 2,161
+2026-11-11 16:14:32,574 | INFO     | Medium articles available: 904
+2026-11-11 16:14:32,574 | INFO     | Long articles available: 72
+2026-11-11 16:14:32,574 | INFO     | Sampling 300 short articles
+2026-11-11 16:14:32,574 | INFO     | Sampling 300 medium articles
+2026-11-11 16:14:32,575 | INFO     | Sampling 72 long articles
+2026-11-11 16:14:32,576 | INFO     | Final sample size: 672
+2026-11-11 16:14:32,576 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-11 16:14:32,576 | INFO     | Downloading article text...
+2026-11-11 16:15:01,323 | INFO     | Downloaded 100/672
+2026-11-11 16:15:24,207 | INFO     | Downloaded 200/672
+2026-11-11 16:15:46,744 | INFO     | Rate limited for Hindu reform movements. Waiting 14s
+2026-11-11 16:16:01,790 | INFO     | Downloaded 300/672
+2026-11-11 16:16:23,371 | INFO     | Downloaded 400/672
+2026-11-11 16:16:46,510 | INFO     | Rate limited for Top Seed. Waiting 14s
+2026-11-11 16:17:01,399 | INFO     | Downloaded 500/672
+2026-11-11 16:17:25,547 | INFO     | Downloaded 600/672
+2026-11-11 16:17:44,434 | INFO     | Downloaded text for 672 of 672 articles
+2026-11-11 16:17:44,435 | INFO     | Failed downloads: 0
+2026-11-11 16:17:44,478 | INFO     | Text collection completed in 0:03:12
+2026-11-11 16:17:44,479 | INFO     | Long precision: 28/72 (38.9%)
+2026-11-11 16:17:44,479 | INFO     | Actual long articles available: 88/100
+2026-11-11 16:17:44,479 | WARNING  | Need 12 more long articles. Retrying...
+2026-11-11 16:17:44,479 | INFO     | 
+=== Collection Pass 3/10 ===
+2026-11-11 16:17:44,479 | INFO     | Retry candidate limit: 1200
+2026-11-11 16:17:44,480 | INFO     | Collecting candidates...
+2026-11-11 16:18:10,656 | INFO     | Candidate collection completed in 0:00:26
+2026-11-11 16:18:10,658 | INFO     | Short articles available: 643
+2026-11-11 16:18:10,658 | INFO     | Medium articles available: 266
+2026-11-11 16:18:10,658 | INFO     | Long articles available: 32
+2026-11-11 16:18:10,658 | INFO     | Sampling 300 short articles
+2026-11-11 16:18:10,658 | INFO     | Sampling 266 medium articles
+2026-11-11 16:18:10,658 | INFO     | Sampling 32 long articles
+2026-11-11 16:18:10,659 | INFO     | Final sample size: 598
+2026-11-11 16:18:10,659 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-11 16:18:10,659 | INFO     | Downloading article text...
+2026-11-11 16:18:33,708 | INFO     | Downloaded 100/598
+2026-11-11 16:18:55,752 | INFO     | Rate limited for USS LSM(R)-193. Waiting 5s
+2026-11-11 16:19:03,850 | INFO     | Downloaded 200/598
+2026-11-11 16:19:25,699 | INFO     | Downloaded 300/598
+2026-11-11 16:19:45,043 | INFO     | Rate limited for 2025–26 European Aquatics Women's Euro Cup. Waiting 15s
+2026-11-11 16:20:02,145 | INFO     | Downloaded 400/598
+2026-11-11 16:20:23,464 | INFO     | Downloaded 500/598
+2026-11-11 16:20:47,874 | INFO     | Rate limited for Jason Anavitarte. Waiting 13s
+2026-11-11 16:21:02,274 | INFO     | Downloaded text for 598 of 598 articles
+2026-11-11 16:21:02,274 | INFO     | Failed downloads: 0
+2026-11-11 16:21:02,308 | INFO     | Text collection completed in 0:02:52
+2026-11-11 16:21:02,309 | INFO     | Long precision: 10/32 (31.2%)
+2026-11-11 16:21:02,309 | INFO     | Actual long articles available: 98/100
+2026-11-11 16:21:02,309 | WARNING  | Need 2 more long articles. Retrying...
+2026-11-11 16:21:02,309 | INFO     | 
+=== Collection Pass 4/10 ===
+2026-11-11 16:21:02,309 | INFO     | Retry candidate limit: 200
+2026-11-11 16:21:02,309 | INFO     | Collecting candidates...
+2026-11-11 16:21:06,726 | INFO     | Candidate collection completed in 0:00:04
+2026-11-11 16:21:06,727 | INFO     | Short articles available: 104
+2026-11-11 16:21:06,727 | INFO     | Medium articles available: 39
+2026-11-11 16:21:06,727 | INFO     | Long articles available: 5
+2026-11-11 16:21:06,727 | INFO     | Sampling 104 short articles
+2026-11-11 16:21:06,727 | INFO     | Sampling 39 medium articles
+2026-11-11 16:21:06,727 | INFO     | Sampling 5 long articles
+2026-11-11 16:21:06,728 | INFO     | Final sample size: 148
+2026-11-11 16:21:06,729 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-11 16:21:06,729 | INFO     | Downloading article text...
+2026-11-11 16:21:28,010 | INFO     | Downloaded 100/148
+2026-11-11 16:21:38,851 | INFO     | Downloaded text for 148 of 148 articles
+2026-11-11 16:21:38,852 | INFO     | Failed downloads: 0
+2026-11-11 16:21:38,858 | INFO     | Text collection completed in 0:00:32
+2026-11-11 16:21:38,859 | INFO     | Long precision: 2/5 (40.0%)
+2026-11-11 16:21:38,859 | INFO     | Actual long articles available: 100/100
+2026-11-11 16:21:38,859 | INFO     | Long-article target reached.
+2026-11-11 16:21:38,859 | INFO     | 
+Re-stratifying using actual word counts...
+2026-11-11 16:21:38,859 | INFO     | 
+Accumulated pool summary
+2026-11-11 16:21:38,859 | INFO     | Total articles: 2,186
+2026-11-11 16:21:38,860 | INFO     | Short candidates: 1,023
+2026-11-11 16:21:38,860 | INFO     | Medium candidates: 210
+2026-11-11 16:21:38,860 | INFO     | Long candidates: 100
+2026-11-11 16:21:38,868 | INFO     | Actual short articles: 1023
+2026-11-11 16:21:38,868 | INFO     | Actual medium articles: 210
+2026-11-11 16:21:38,868 | INFO     | Actual long articles: 100
+2026-11-11 16:21:38,872 | INFO     | Final sample size: 300
+2026-11-11 16:21:38,872 | INFO     | Actual stratification completed in 0:00:00
+2026-11-11 16:24:22,595 | INFO     | Metadata collection completed in 0:02:44
+2026-11-11 16:24:22,597 | INFO     | Unique coordinates to geocode: 32
+2026-11-11 16:24:35,509 | WARNING  | Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=10)")': /reverse?lat=8.4919&lon=77.6574&format=json&accept-language=en&addressdetails=1
+2026-11-11 16:26:22,828 | INFO     | Pageview collection completed in 0:01:24
+2026-11-11 16:26:22,829 | INFO     | Beginning NLP processing
+2026-11-11 16:27:22,241 | INFO     | Readability processing: 3.76s
+2026-11-11 16:27:22,242 | INFO     | Entity extraction: 55.44s
+2026-11-11 16:27:22,242 | INFO     | NLP loop total: 59.19s
+2026-11-11 16:27:22,242 | INFO     | Average NLP time/article: 0.20s
+2026-11-11 16:27:22,242 | INFO     | NLP tasks completed in 0:00:59
+2026-11-11 16:27:22,259 | INFO     | Initial Article Collection completed in 0:21:41
+2026-11-11 16:27:22,260 | INFO     | Export rows: 300
+2026-11-11 16:27:22,260 | INFO     | Columns: 27
+2026-11-11 16:27:22,261 | INFO     | Missing coordinates: 268
+2026-11-11 16:27:22,261 | INFO     | Articles with locations: 31
+2026-11-11 16:57:57,571 | INFO     | 
+=== Collection Pass 1/10 ===
+2026-11-11 16:57:57,571 | INFO     | Retry candidate limit: 15000
+2026-11-11 16:57:57,572 | INFO     | Collecting candidates...
+2026-11-11 17:03:23,921 | INFO     | Candidate collection completed in 0:05:26
+2026-11-11 17:03:23,924 | INFO     | Short articles available: 8,280
+2026-11-11 17:03:23,924 | INFO     | Medium articles available: 3,231
+2026-11-11 17:03:23,924 | INFO     | Long articles available: 279
+2026-11-11 17:03:23,924 | INFO     | Sampling 1200 short articles
+2026-11-11 17:03:23,925 | INFO     | Sampling 1200 medium articles
+2026-11-11 17:03:23,925 | INFO     | Sampling 279 long articles
+2026-11-11 17:03:23,927 | INFO     | Final sample size: 2,679
+2026-11-11 17:03:23,927 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-11 17:03:23,927 | INFO     | Downloading article text...
+2026-11-11 17:03:48,276 | INFO     | Downloaded 100/2,679
+2026-11-11 17:04:13,634 | INFO     | Downloaded 200/2,679
+2026-11-11 17:04:38,092 | INFO     | Downloaded 300/2,679
+2026-11-11 17:04:50,445 | INFO     | Rate limited for Bringhurst Field. Waiting 10s
+2026-11-11 17:05:12,350 | INFO     | Downloaded 400/2,679
+2026-11-11 17:05:34,733 | INFO     | Downloaded 500/2,679
+2026-11-11 17:05:45,346 | INFO     | Rate limited for Franklin Central High School. Waiting 15s
+2026-11-11 17:06:12,881 | INFO     | Downloaded 600/2,679
+2026-11-11 17:06:35,471 | INFO     | Downloaded 700/2,679
+2026-11-11 17:06:49,048 | INFO     | Rate limited for Tony Burgess (author). Waiting 11s
+2026-11-11 17:07:11,570 | INFO     | Downloaded 800/2,679
+2026-11-11 17:07:37,021 | INFO     | Downloaded 900/2,679
+2026-11-11 17:07:47,628 | INFO     | Rate limited for Priscus (gladiator). Waiting 13s
+2026-11-11 17:08:15,533 | INFO     | Downloaded 1,000/2,679
+2026-11-11 17:08:39,836 | INFO     | Downloaded 1,100/2,679
+2026-11-11 17:08:52,312 | INFO     | Rate limited for Anneila Sargent. Waiting 8s
+2026-11-11 17:09:12,920 | INFO     | Downloaded 1,200/2,679
+2026-11-11 17:09:35,892 | INFO     | Downloaded 1,300/2,679
+2026-11-11 17:09:47,810 | INFO     | Rate limited for List of equipment of the Armed Forces of Ukraine. Waiting 13s
+2026-11-11 17:10:11,400 | INFO     | Downloaded 1,400/2,679
+2026-11-11 17:10:35,031 | INFO     | Downloaded 1,500/2,679
+2026-11-11 17:10:47,478 | INFO     | Rate limited for CHASE domain. Waiting 13s
+2026-11-11 17:11:12,206 | INFO     | Downloaded 1,600/2,679
+2026-11-11 17:11:35,692 | INFO     | Downloaded 1,700/2,679
+2026-11-11 17:11:47,583 | INFO     | Rate limited for New Zealand top 50 albums of 2014. Waiting 13s
+2026-11-11 17:12:13,209 | INFO     | Downloaded 1,800/2,679
+2026-11-11 17:12:37,011 | INFO     | Downloaded 1,900/2,679
+2026-11-11 17:12:49,151 | INFO     | Rate limited for Greatest Hits 1970–1978. Waiting 11s
+2026-11-11 17:13:10,722 | INFO     | Downloaded 2,000/2,679
+2026-11-11 17:13:34,600 | INFO     | Downloaded 2,100/2,679
+2026-11-11 17:13:45,894 | INFO     | Rate limited for Mariusz Maszkiewicz. Waiting 15s
+2026-11-11 17:14:12,308 | INFO     | Downloaded 2,200/2,679
+2026-11-11 17:14:35,684 | INFO     | Downloaded 2,300/2,679
+2026-11-11 17:14:47,400 | INFO     | Rate limited for Moshe Roth. Waiting 13s
+2026-11-11 17:15:12,763 | INFO     | Downloaded 2,400/2,679
+2026-11-11 17:15:35,520 | INFO     | Downloaded 2,500/2,679
+2026-11-11 17:15:47,223 | INFO     | Rate limited for Movement of 1977. Waiting 13s
+2026-11-11 17:16:11,739 | INFO     | Downloaded 2,600/2,679
+2026-11-11 17:16:31,153 | INFO     | Downloaded text for 2,679 of 2,679 articles
+2026-11-11 17:16:31,154 | INFO     | Failed downloads: 0
+2026-11-11 17:16:31,326 | INFO     | Text collection completed in 0:13:07
+2026-11-11 17:16:31,327 | INFO     | Long precision: 95/279 (34.1%)
+2026-11-11 17:16:31,328 | INFO     | Actual long articles available: 95/400
+2026-11-11 17:16:31,328 | WARNING  | Need 305 more long articles. Retrying...
+2026-11-11 17:16:31,328 | INFO     | 
+=== Collection Pass 2/10 ===
+2026-11-11 17:16:31,328 | INFO     | Retry candidate limit: 30500
+2026-11-11 17:16:31,328 | INFO     | Collecting candidates...
+2026-11-11 17:27:34,647 | INFO     | Candidate collection completed in 0:11:03
+2026-11-11 17:27:34,650 | INFO     | Short articles available: 16,683
+2026-11-11 17:27:34,650 | INFO     | Medium articles available: 6,771
+2026-11-11 17:27:34,650 | INFO     | Long articles available: 577
+2026-11-11 17:27:34,651 | INFO     | Sampling 1200 short articles
+2026-11-11 17:27:34,651 | INFO     | Sampling 1200 medium articles
+2026-11-11 17:27:34,651 | INFO     | Sampling 577 long articles
+2026-11-11 17:27:34,653 | INFO     | Final sample size: 2,977
+2026-11-11 17:27:34,653 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-11 17:27:34,654 | INFO     | Downloading article text...
+2026-11-11 17:27:58,348 | INFO     | Downloaded 100/2,977
+2026-11-11 17:28:22,028 | INFO     | Downloaded 200/2,977
+2026-11-11 17:28:43,856 | INFO     | Downloaded 300/2,977
+2026-11-11 17:28:45,799 | INFO     | Rate limited for Spill (book). Waiting 15s
+2026-11-11 17:29:21,525 | INFO     | Downloaded 400/2,977
+2026-11-11 17:29:46,856 | INFO     | Downloaded 500/2,977
+2026-11-11 17:29:48,842 | INFO     | Rate limited for Charles Robert Summerhayes. Waiting 12s
+2026-11-11 17:30:26,302 | INFO     | Downloaded 600/2,977
+2026-11-11 17:30:49,573 | INFO     | Downloaded 700/2,977
+2026-11-11 17:30:51,692 | INFO     | Rate limited for Spectacular Smith. Waiting 9s
+2026-11-11 17:31:23,983 | INFO     | Downloaded 800/2,977
+2026-11-11 17:31:45,739 | INFO     | Downloaded 900/2,977
+2026-11-11 17:31:47,721 | INFO     | Rate limited for Jacques Le Bossu. Waiting 13s
+2026-11-11 17:32:22,325 | INFO     | Downloaded 1,000/2,977
+2026-11-11 17:32:44,089 | INFO     | Downloaded 1,100/2,977
+2026-11-11 17:32:45,844 | INFO     | Rate limited for Fighting (2009 film). Waiting 15s
+2026-11-11 17:33:22,364 | INFO     | Downloaded 1,200/2,977
+2026-11-11 17:33:48,680 | INFO     | Downloaded 1,300/2,977
+2026-11-11 17:33:52,406 | INFO     | Rate limited for Shaukat Sultan. Waiting 8s
+2026-11-11 17:34:23,720 | INFO     | Downloaded 1,400/2,977
+2026-11-11 17:34:48,444 | INFO     | Downloaded 1,500/2,977
+2026-11-11 17:34:49,864 | INFO     | Rate limited for 2014 Belgian government formation. Waiting 11s
+2026-11-11 17:35:23,524 | INFO     | Downloaded 1,600/2,977
+2026-11-11 17:35:46,118 | INFO     | Downloaded 1,700/2,977
+2026-11-11 17:35:47,644 | INFO     | Rate limited for Cainguás Department. Waiting 13s
+2026-11-11 17:36:27,334 | INFO     | Downloaded 1,800/2,977
+2026-11-11 17:36:51,823 | INFO     | Downloaded 1,900/2,977
+2026-11-11 17:36:53,370 | INFO     | Rate limited for Tatsuhiro Sakamoto. Waiting 7s
+2026-11-11 17:37:23,007 | INFO     | Downloaded 2,000/2,977
+2026-11-11 17:37:45,341 | INFO     | Downloaded 2,100/2,977
+2026-11-11 17:37:46,785 | INFO     | Rate limited for Barton Swing Aqueduct. Waiting 14s
+2026-11-11 17:38:07,893 | INFO     | No extract returned: List of members of the Canadian House of Commons with military service (C)
+2026-11-11 17:38:20,400 | INFO     | Downloaded 2,200/2,977
+2026-11-11 17:38:44,481 | INFO     | Downloaded 2,300/2,977
+2026-11-11 17:38:46,100 | INFO     | Rate limited for 2023–24 Algerian Basketball Championship. Waiting 14s
+2026-11-11 17:39:24,397 | INFO     | Downloaded 2,400/2,977
+2026-11-11 17:39:50,282 | INFO     | Downloaded 2,500/2,977
+2026-11-11 17:39:51,983 | INFO     | Rate limited for DR2. Waiting 9s
+2026-11-11 17:40:23,674 | INFO     | Downloaded 2,600/2,977
+2026-11-11 17:40:53,368 | INFO     | Downloaded 2,700/2,977
+2026-11-11 17:40:54,874 | INFO     | Rate limited for Four Ancient Books of Wales. Waiting 6s
+2026-11-11 17:41:23,362 | INFO     | Downloaded 2,800/2,977
+2026-11-11 17:41:47,372 | INFO     | Downloaded 2,900/2,977
+2026-11-11 17:41:49,342 | INFO     | Rate limited for Riddim Warfare. Waiting 11s
+2026-11-11 17:42:20,486 | INFO     | Downloaded text for 2,976 of 2,977 articles
+2026-11-11 17:42:20,486 | INFO     | Failed downloads: 1
+2026-11-11 17:42:20,780 | INFO     | Text collection completed in 0:14:46
+2026-11-11 17:42:20,800 | INFO     | Removed 8 duplicates
+2026-11-11 17:42:20,800 | INFO     | Long precision: 211/577 (36.6%)
+2026-11-11 17:42:20,800 | INFO     | Actual long articles available: 304/400
+2026-11-11 17:42:20,800 | WARNING  | Need 96 more long articles. Retrying...
+2026-11-11 17:42:20,801 | INFO     | 
+=== Collection Pass 3/10 ===
+2026-11-11 17:42:20,801 | INFO     | Retry candidate limit: 9600
+2026-11-11 17:42:20,801 | INFO     | Collecting candidates...
+2026-11-11 17:45:50,549 | INFO     | Candidate collection completed in 0:03:30
+2026-11-11 17:45:50,551 | INFO     | Short articles available: 5,254
+2026-11-11 17:45:50,552 | INFO     | Medium articles available: 2,115
+2026-11-11 17:45:50,552 | INFO     | Long articles available: 184
+2026-11-11 17:45:50,552 | INFO     | Sampling 1200 short articles
+2026-11-11 17:45:50,552 | INFO     | Sampling 1200 medium articles
+2026-11-11 17:45:50,552 | INFO     | Sampling 184 long articles
+2026-11-11 17:45:50,554 | INFO     | Final sample size: 2,584
+2026-11-11 17:45:50,554 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-11 17:45:50,554 | INFO     | Downloading article text...
+2026-11-11 17:46:12,685 | INFO     | Downloaded 100/2,584
+2026-11-11 17:46:36,430 | INFO     | Downloaded 200/2,584
+2026-11-11 17:46:44,415 | INFO     | Rate limited for Mentuhotep IV. Waiting 16s
+2026-11-11 17:47:18,654 | INFO     | Downloaded 300/2,584
+2026-11-11 17:47:40,805 | INFO     | Downloaded 400/2,584
+2026-11-11 17:47:48,493 | INFO     | Rate limited for Jonathan Roufosse. Waiting 12s
+2026-11-11 17:48:15,555 | INFO     | Downloaded 500/2,584
+2026-11-11 17:48:38,380 | INFO     | Downloaded 600/2,584
+2026-11-11 17:48:47,537 | INFO     | Rate limited for Michalski. Waiting 13s
+2026-11-11 17:49:16,180 | INFO     | Downloaded 700/2,584
+2026-11-11 17:49:39,505 | INFO     | Downloaded 800/2,584
+2026-11-11 17:49:49,453 | INFO     | Rate limited for Lodhi Karim Hyder. Waiting 11s
+2026-11-11 17:50:18,515 | INFO     | Downloaded 900/2,584
+2026-11-11 17:50:41,235 | INFO     | Downloaded 1,000/2,584
+2026-11-11 17:50:49,400 | INFO     | Rate limited for Colectivo 92. Waiting 11s
+2026-11-11 17:51:14,771 | INFO     | Downloaded 1,100/2,584
+2026-11-11 17:51:36,954 | INFO     | Downloaded 1,200/2,584
+2026-11-11 17:51:47,712 | INFO     | Rate limited for Manoolal Dwivedi. Waiting 13s
+2026-11-11 17:52:14,630 | INFO     | Downloaded 1,300/2,584
+2026-11-11 17:52:36,486 | INFO     | Downloaded 1,400/2,584
+2026-11-11 17:52:45,096 | INFO     | Rate limited for Daudi Kintu Wasajja. Waiting 15s
+2026-11-11 17:53:12,522 | INFO     | Downloaded 1,500/2,584
+2026-11-11 17:53:39,243 | INFO     | Downloaded 1,600/2,584
+2026-11-11 17:53:47,697 | INFO     | Rate limited for Cleopatra (album). Waiting 13s
+2026-11-11 17:54:12,965 | INFO     | Downloaded 1,700/2,584
+2026-11-11 17:54:34,145 | INFO     | Downloaded 1,800/2,584
+2026-11-11 17:54:43,004 | INFO     | Rate limited for Bašť. Waiting 17s
+2026-11-11 17:55:13,307 | INFO     | Downloaded 1,900/2,584
+2026-11-11 17:55:37,420 | INFO     | Downloaded 2,000/2,584
+2026-11-11 17:55:45,849 | INFO     | Rate limited for Nabil Kanso. Waiting 15s
+2026-11-11 17:56:18,003 | INFO     | Downloaded 2,100/2,584
+2026-11-11 17:56:38,792 | INFO     | Downloaded 2,200/2,584
+2026-11-11 17:56:46,957 | INFO     | Rate limited for Richard Parsons (convict). Waiting 14s
+2026-11-11 17:57:15,455 | INFO     | Downloaded 2,300/2,584
+2026-11-11 17:57:41,209 | INFO     | Downloaded 2,400/2,584
+2026-11-11 17:57:50,113 | INFO     | Rate limited for Powell, Tennessee. Waiting 10s
+2026-11-11 17:58:14,110 | INFO     | Downloaded 2,500/2,584
+2026-11-11 17:58:30,251 | INFO     | Downloaded text for 2,584 of 2,584 articles
+2026-11-11 17:58:30,251 | INFO     | Failed downloads: 0
+2026-11-11 17:58:30,410 | INFO     | Text collection completed in 0:12:40
+2026-11-11 17:58:30,439 | INFO     | Removed 5 duplicates
+2026-11-11 17:58:30,440 | INFO     | Long precision: 72/184 (39.1%)
+2026-11-11 17:58:30,440 | INFO     | Actual long articles available: 376/400
+2026-11-11 17:58:30,440 | WARNING  | Need 24 more long articles. Retrying...
+2026-11-11 17:58:30,440 | INFO     | 
+=== Collection Pass 4/10 ===
+2026-11-11 17:58:30,440 | INFO     | Retry candidate limit: 2400
+2026-11-11 17:58:30,440 | INFO     | Collecting candidates...
+2026-11-11 17:59:22,918 | INFO     | Candidate collection completed in 0:00:52
+2026-11-11 17:59:22,920 | INFO     | Short articles available: 1,261
+2026-11-11 17:59:22,920 | INFO     | Medium articles available: 544
+2026-11-11 17:59:22,920 | INFO     | Long articles available: 53
+2026-11-11 17:59:22,920 | INFO     | Sampling 1200 short articles
+2026-11-11 17:59:22,920 | INFO     | Sampling 544 medium articles
+2026-11-11 17:59:22,921 | INFO     | Sampling 53 long articles
+2026-11-11 17:59:22,922 | INFO     | Final sample size: 1,797
+2026-11-11 17:59:22,922 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-11 17:59:22,922 | INFO     | Downloading article text...
+2026-11-11 17:59:44,185 | INFO     | Downloaded 100/1,797
+2026-11-11 18:00:08,940 | INFO     | Downloaded 200/1,797
+2026-11-11 18:00:32,196 | INFO     | Downloaded 300/1,797
+2026-11-11 18:00:48,341 | INFO     | Rate limited for Heygate Estate. Waiting 12s
+2026-11-11 18:01:08,557 | INFO     | Downloaded 400/1,797
+2026-11-11 18:01:36,015 | INFO     | Downloaded 500/1,797
+2026-11-11 18:01:51,800 | INFO     | Rate limited for Hamdiu & Shyhretja. Waiting 9s
+2026-11-11 18:02:09,254 | INFO     | Downloaded 600/1,797
+2026-11-11 18:02:31,254 | INFO     | Downloaded 700/1,797
+2026-11-11 18:02:45,473 | INFO     | Rate limited for Kawamata, Fukushima. Waiting 15s
+2026-11-11 18:03:07,412 | INFO     | Downloaded 800/1,797
+2026-11-11 18:03:30,073 | INFO     | Downloaded 900/1,797
+2026-11-11 18:03:42,658 | INFO     | Rate limited for Amy Speace. Waiting 18s
+2026-11-11 18:04:07,471 | INFO     | Downloaded 1,000/1,797
+2026-11-11 18:04:29,989 | INFO     | Downloaded 1,100/1,797
+2026-11-11 18:04:46,374 | INFO     | Rate limited for Aisha Manzil. Waiting 14s
+2026-11-11 18:05:08,298 | INFO     | Downloaded 1,200/1,797
+2026-11-11 18:05:29,214 | INFO     | Downloaded 1,300/1,797
+2026-11-11 18:05:44,491 | INFO     | Rate limited for Adiponitrile. Waiting 16s
+2026-11-11 18:06:08,248 | INFO     | Downloaded 1,400/1,797
+2026-11-11 18:06:30,430 | INFO     | Downloaded 1,500/1,797
+2026-11-11 18:06:44,993 | INFO     | Rate limited for Water polo at the 2010 Asian Games – Men's tournament. Waiting 16s
+2026-11-11 18:07:08,662 | INFO     | Downloaded 1,600/1,797
+2026-11-11 18:07:30,641 | INFO     | Downloaded 1,700/1,797
+2026-11-11 18:07:44,811 | INFO     | Rate limited for Klismaphilia. Waiting 16s
+2026-11-11 18:08:07,465 | INFO     | Downloaded text for 1,797 of 1,797 articles
+2026-11-11 18:08:07,465 | INFO     | Failed downloads: 0
+2026-11-11 18:08:07,540 | INFO     | Text collection completed in 0:08:45
+2026-11-11 18:08:07,569 | INFO     | Removed 7 duplicates
+2026-11-11 18:08:07,570 | INFO     | Long precision: 18/53 (34.0%)
+2026-11-11 18:08:07,570 | INFO     | Actual long articles available: 394/400
+2026-11-11 18:08:07,571 | WARNING  | Need 6 more long articles. Retrying...
+2026-11-11 18:08:07,571 | INFO     | 
+=== Collection Pass 5/10 ===
+2026-11-11 18:08:07,571 | INFO     | Retry candidate limit: 600
+2026-11-11 18:08:07,571 | INFO     | Collecting candidates...
+2026-11-11 18:08:20,722 | INFO     | Candidate collection completed in 0:00:13
+2026-11-11 18:08:20,734 | INFO     | Short articles available: 342
+2026-11-11 18:08:20,735 | INFO     | Medium articles available: 121
+2026-11-11 18:08:20,735 | INFO     | Long articles available: 9
+2026-11-11 18:08:20,735 | INFO     | Sampling 342 short articles
+2026-11-11 18:08:20,735 | INFO     | Sampling 121 medium articles
+2026-11-11 18:08:20,735 | INFO     | Sampling 9 long articles
+2026-11-11 18:08:20,736 | INFO     | Final sample size: 472
+2026-11-11 18:08:20,737 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-11 18:08:20,737 | INFO     | Downloading article text...
+2026-11-11 18:08:43,677 | INFO     | Downloaded 100/472
+2026-11-11 18:08:55,104 | INFO     | Rate limited for Charaxes etesipe. Waiting 5s
+2026-11-11 18:09:08,803 | INFO     | Downloaded 200/472
+2026-11-11 18:09:30,992 | INFO     | Downloaded 300/472
+2026-11-11 18:09:43,498 | INFO     | Rate limited for Morgan Fox (footballer). Waiting 17s
+2026-11-11 18:10:09,921 | INFO     | Downloaded 400/472
+2026-11-11 18:10:24,845 | INFO     | Downloaded text for 472 of 472 articles
+2026-11-11 18:10:24,846 | INFO     | Failed downloads: 0
+2026-11-11 18:10:24,859 | INFO     | Text collection completed in 0:02:04
+2026-11-11 18:10:24,860 | INFO     | Long precision: 2/9 (22.2%)
+2026-11-11 18:10:24,860 | INFO     | Actual long articles available: 396/400
+2026-11-11 18:10:24,860 | WARNING  | Need 4 more long articles. Retrying...
+2026-11-11 18:10:24,861 | INFO     | 
+=== Collection Pass 6/10 ===
+2026-11-11 18:10:24,861 | INFO     | Retry candidate limit: 400
+2026-11-11 18:10:24,861 | INFO     | Collecting candidates...
+2026-11-11 18:10:33,640 | INFO     | Candidate collection completed in 0:00:09
+2026-11-11 18:10:33,641 | INFO     | Short articles available: 209
+2026-11-11 18:10:33,641 | INFO     | Medium articles available: 103
+2026-11-11 18:10:33,641 | INFO     | Long articles available: 9
+2026-11-11 18:10:33,641 | INFO     | Sampling 209 short articles
+2026-11-11 18:10:33,641 | INFO     | Sampling 103 medium articles
+2026-11-11 18:10:33,641 | INFO     | Sampling 9 long articles
+2026-11-11 18:10:33,643 | INFO     | Final sample size: 321
+2026-11-11 18:10:33,643 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-11 18:10:33,643 | INFO     | Downloading article text...
+2026-11-11 18:10:51,321 | INFO     | Rate limited for Larix decidua. Waiting 9s
+2026-11-11 18:11:05,659 | INFO     | Downloaded 100/321
+2026-11-11 18:11:28,909 | INFO     | Downloaded 200/321
+2026-11-11 18:11:44,315 | INFO     | Rate limited for Shurabad-e Nur Mohammad. Waiting 16s
+2026-11-11 18:12:06,798 | INFO     | Downloaded 300/321
+2026-11-11 18:12:12,704 | INFO     | Downloaded text for 321 of 321 articles
+2026-11-11 18:12:12,704 | INFO     | Failed downloads: 0
+2026-11-11 18:12:12,714 | INFO     | Text collection completed in 0:01:39
+2026-11-11 18:12:12,716 | INFO     | Long precision: 4/9 (44.4%)
+2026-11-11 18:12:12,716 | INFO     | Actual long articles available: 400/400
+2026-11-11 18:12:12,716 | INFO     | Long-article target reached.
+2026-11-11 18:12:12,716 | INFO     | 
+Re-stratifying using actual word counts...
+2026-11-11 18:12:12,716 | INFO     | 
+Accumulated pool summary
+2026-11-11 18:12:12,716 | INFO     | Total articles: 10,810
+2026-11-11 18:12:12,717 | INFO     | Short candidates: 5,136
+2026-11-11 18:12:12,717 | INFO     | Medium candidates: 962
+2026-11-11 18:12:12,717 | INFO     | Long candidates: 400
+2026-11-11 18:12:12,752 | INFO     | Actual short articles: 5136
+2026-11-11 18:12:12,752 | INFO     | Actual medium articles: 962
+2026-11-11 18:12:12,752 | INFO     | Actual long articles: 400
+2026-11-11 18:12:12,761 | INFO     | Final sample size: 1200
+2026-11-11 18:12:12,761 | INFO     | Actual stratification completed in 0:00:00
+2026-11-11 18:24:07,219 | INFO     | Metadata collection completed in 0:11:54
+2026-11-11 18:24:07,221 | INFO     | Unique coordinates to geocode: 160
+2026-11-11 18:24:55,790 | INFO     | Received an HTTP error (429): 
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>429 Too many requests</title>
+  </head>
+  <body>
+    <h1>Error 429 Too many requests</h1>
+    <p>Too many requests</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-iad-kiad7000053-IAD 1794439494 3991276094</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
+
+2026-11-11 18:24:55,790 | WARNING  | Geocoding failed for (42.2947, -71.2911): Non-successful status code 429
+2026-11-11 18:25:00,951 | INFO     | Received an HTTP error (429): 
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>429 Too many requests</title>
+  </head>
+  <body>
+    <h1>Error 429 Too many requests</h1>
+    <p>Too many requests</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-chi-kigq8000074-CHI 1794439499 3125884960</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
+
+2026-11-11 18:25:00,951 | WARNING  | Geocoding failed for (44.5133, -88.0158): Non-successful status code 429
+2026-11-11 18:25:05,946 | INFO     | Received an HTTP error (429): 
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>429 Too many requests</title>
+  </head>
+  <body>
+    <h1>Error 429 Too many requests</h1>
+    <p>Too many requests</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-iad-kiad7000130-IAD 1794439504 1977733109</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
+
+2026-11-11 18:25:05,947 | WARNING  | Geocoding failed for (53.4506, -2.7483): Non-successful status code 429
+2026-11-11 18:25:09,808 | INFO     | Received an HTTP error (429): 
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>429 Too many requests</title>
+  </head>
+  <body>
+    <h1>Error 429 Too many requests</h1>
+    <p>Too many requests</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-iad-kiad7000087-IAD 1794439508 1589681028</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
+
+2026-11-11 18:25:09,809 | WARNING  | Geocoding failed for (68.5197, 168.0833): Non-successful status code 429
+2026-11-11 18:25:14,395 | INFO     | Received an HTTP error (429): 
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>429 Too many requests</title>
+  </head>
+  <body>
+    <h1>Error 429 Too many requests</h1>
+    <p>Too many requests</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-dfw-kdfw8210121-DFW 1794439513 2074552093</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
+
+2026-11-11 18:25:14,395 | WARNING  | Geocoding failed for (6.9481, 79.8644): Non-successful status code 429
+2026-11-11 18:25:18,517 | INFO     | Received an HTTP error (429): 
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>429 Too many requests</title>
+  </head>
+  <body>
+    <h1>Error 429 Too many requests</h1>
+    <p>Too many requests</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-chi-kigq8000066-CHI 1794439517 3083002361</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
+
+2026-11-11 18:25:18,517 | WARNING  | Geocoding failed for (0.36, 34.17): Non-successful status code 429
+2026-11-11 18:25:23,423 | INFO     | Received an HTTP error (429): 
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>429 Too many requests</title>
+  </head>
+  <body>
+    <h1>Error 429 Too many requests</h1>
+    <p>Too many requests</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-iad-kiad7000050-IAD 1794439522 2281457002</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
+
+2026-11-11 18:25:23,423 | WARNING  | Geocoding failed for (32.1886, 34.8878): Non-successful status code 429
+2026-11-11 18:25:28,345 | INFO     | Received an HTTP error (429): 
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>429 Too many requests</title>
+  </head>
+  <body>
+    <h1>Error 429 Too many requests</h1>
+    <p>Too many requests</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-iad-kiad7000205-IAD 1794439527 2574243112</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
+
+2026-11-11 18:25:28,345 | WARNING  | Geocoding failed for (52.51, 1.4): Non-successful status code 429
+2026-11-11 18:25:33,445 | INFO     | Received an HTTP error (429): 
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>429 Too many requests</title>
+  </head>
+  <body>
+    <h1>Error 429 Too many requests</h1>
+    <p>Too many requests</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-iad-kiad7000157-IAD 1794439532 743408821</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
+
+2026-11-11 18:25:33,445 | WARNING  | Geocoding failed for (41.5333, 13.15): Non-successful status code 429
+2026-11-11 18:25:39,193 | INFO     | Received an HTTP error (429): 
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>429 Too many requests</title>
+  </head>
+  <body>
+    <h1>Error 429 Too many requests</h1>
+    <p>Too many requests</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-dfw-kdfw8210057-DFW 1794439537 910083076</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
+
+2026-11-11 18:25:39,193 | WARNING  | Geocoding failed for (48.3333, -68.6667): Non-successful status code 429
+2026-11-11 18:25:43,785 | INFO     | Received an HTTP error (429): 
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>429 Too many requests</title>
+  </head>
+  <body>
+    <h1>Error 429 Too many requests</h1>
+    <p>Too many requests</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-iad-kiad7000139-IAD 1794439542 1587774068</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
+
+2026-11-11 18:25:43,785 | WARNING  | Geocoding failed for (33.4539, -80.1639): Non-successful status code 429
+2026-11-11 18:25:49,083 | INFO     | Received an HTTP error (429): 
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>429 Too many requests</title>
+  </head>
+  <body>
+    <h1>Error 429 Too many requests</h1>
+    <p>Too many requests</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-lga-kjfk8660037-LGA 1794439547 2514472406</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
+
+2026-11-11 18:25:49,083 | WARNING  | Geocoding failed for (30.5833, 71.65): Non-successful status code 429
+2026-11-11 18:25:53,838 | INFO     | Received an HTTP error (429): 
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>429 Too many requests</title>
+  </head>
+  <body>
+    <h1>Error 429 Too many requests</h1>
+    <p>Too many requests</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-dfw-kdfw8210027-DFW 1794439552 2286122280</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
+
+2026-11-11 18:25:53,839 | WARNING  | Geocoding failed for (-33.8743, 151.2134): Non-successful status code 429
+2026-11-11 18:25:59,472 | INFO     | Received an HTTP error (429): 
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>429 Too many requests</title>
+  </head>
+  <body>
+    <h1>Error 429 Too many requests</h1>
+    <p>Too many requests</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-iad-kiad7000093-IAD 1794439558 2783052405</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
+
+2026-11-11 18:25:59,472 | WARNING  | Geocoding failed for (49.0636, 25.3936): Non-successful status code 429
+2026-11-11 18:26:03,412 | INFO     | Received an HTTP error (429): 
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>429 Too many requests</title>
+  </head>
+  <body>
+    <h1>Error 429 Too many requests</h1>
+    <p>Too many requests</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-msp11879-MSP 1794439562 1466026313</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
+
+2026-11-11 18:26:03,412 | WARNING  | Geocoding failed for (39.0536, -106.7998): Non-successful status code 429
+2026-11-11 18:26:18,802 | INFO     | Received an HTTP error (429): 
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>429 Too many requests</title>
+  </head>
+  <body>
+    <h1>Error 429 Too many requests</h1>
+    <p>Too many requests</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-iad-kiad7000073-IAD 1794439577 2142225153</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
+
+2026-11-11 18:26:18,802 | WARNING  | Geocoding failed for (11.0833, 76.5833): Non-successful status code 429
+2026-11-11 18:26:23,424 | INFO     | Received an HTTP error (429): 
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>429 Too many requests</title>
+  </head>
+  <body>
+    <h1>Error 429 Too many requests</h1>
+    <p>Too many requests</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-iad-kiad7000215-IAD 1794439582 1707020247</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
+
+2026-11-11 18:26:23,425 | WARNING  | Geocoding failed for (31.1945, 121.4379): Non-successful status code 429
+2026-11-11 18:26:27,878 | INFO     | Received an HTTP error (429): 
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>429 Too many requests</title>
+  </head>
+  <body>
+    <h1>Error 429 Too many requests</h1>
+    <p>Too many requests</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-iad-kiad7000088-IAD 1794439586 3462672243</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
+
+2026-11-11 18:26:27,878 | WARNING  | Geocoding failed for (36.0648, -82.8665): Non-successful status code 429
+2026-11-11 18:26:32,663 | INFO     | Received an HTTP error (429): 
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>429 Too many requests</title>
+  </head>
+  <body>
+    <h1>Error 429 Too many requests</h1>
+    <p>Too many requests</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-iad-kiad7000066-IAD 1794439591 2894823865</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
+
+2026-11-11 18:26:32,663 | WARNING  | Geocoding failed for (45.9764, 7.6586): Non-successful status code 429
+2026-11-11 18:26:37,745 | INFO     | Received an HTTP error (429): 
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>429 Too many requests</title>
+  </head>
+  <body>
+    <h1>Error 429 Too many requests</h1>
+    <p>Too many requests</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-iad-kiad7000179-IAD 1794439596 998771321</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
+
+2026-11-11 18:26:37,746 | WARNING  | Geocoding failed for (53.3308, -6.2856): Non-successful status code 429
+2026-11-11 18:32:34,735 | INFO     | Pageview collection completed in 0:05:48
+2026-11-11 18:32:34,735 | INFO     | Beginning NLP processing
+2026-11-11 18:36:21,471 | INFO     | Readability processing: 12.92s
+2026-11-11 18:36:21,471 | INFO     | Entity extraction: 213.00s
+2026-11-11 18:36:21,472 | INFO     | NLP loop total: 225.91s
+2026-11-11 18:36:21,472 | INFO     | Average NLP time/article: 0.19s
+2026-11-11 18:36:21,472 | INFO     | NLP tasks completed in 0:03:47
+2026-11-11 18:36:21,528 | INFO     | Initial Article Collection completed in 1:38:24
+2026-11-11 18:36:21,528 | INFO     | Export rows: 1200
+2026-11-11 18:36:21,528 | INFO     | Columns: 27
+2026-11-11 18:36:21,529 | INFO     | Missing coordinates: 1040
+2026-11-11 18:36:21,530 | INFO     | Articles with locations: 136
+2026-11-11 19:03:55,548 | INFO     | 
+=== Collection Pass 1/10 ===
+2026-11-11 19:03:55,549 | INFO     | Retry candidate limit: 15000
+2026-11-11 19:03:55,549 | INFO     | Collecting candidates...
+2026-11-11 19:09:21,880 | INFO     | Candidate collection completed in 0:05:26
+2026-11-11 19:09:21,885 | INFO     | Short articles available: 8,227
+2026-11-11 19:09:21,885 | INFO     | Medium articles available: 3,292
+2026-11-11 19:09:21,886 | INFO     | Long articles available: 273
+2026-11-11 19:09:21,886 | INFO     | Sampling 1200 short articles
+2026-11-11 19:09:21,886 | INFO     | Sampling 1200 medium articles
+2026-11-11 19:09:21,887 | INFO     | Sampling 273 long articles
+2026-11-11 19:09:21,890 | INFO     | Final sample size: 2,673
+2026-11-11 19:09:21,891 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-11 19:09:21,891 | INFO     | Downloading article text...
+2026-11-11 19:09:48,045 | INFO     | Downloaded 100/2,673
+2026-11-11 19:10:12,378 | INFO     | Downloaded 200/2,673
+2026-11-11 19:10:37,036 | INFO     | Downloaded 300/2,673
+2026-11-11 19:10:49,424 | INFO     | Rate limited for Yuri Pimenov (painter). Waiting 11s
+2026-11-11 19:11:13,142 | INFO     | Downloaded 400/2,673
+2026-11-11 19:11:48,326 | INFO     | Downloaded 500/2,673
+2026-11-11 19:12:13,751 | INFO     | Downloaded 600/2,673
+2026-11-11 19:12:43,867 | INFO     | Downloaded 700/2,673
+2026-11-11 19:12:57,371 | INFO     | Rate limited for 1935–36 SK Rapid Wien season. Waiting 3s
+2026-11-11 19:13:12,354 | INFO     | Downloaded 800/2,673
+2026-11-11 19:13:41,160 | INFO     | Downloaded 900/2,673
+2026-11-11 19:13:52,511 | INFO     | Rate limited for HMS Seringapatam (1819). Waiting 8s
+2026-11-11 19:14:13,923 | INFO     | Downloaded 1,000/2,673
+2026-11-11 19:14:41,442 | INFO     | Downloaded 1,100/2,673
+2026-11-11 19:14:52,593 | INFO     | Rate limited for El nudo. Waiting 8s
+2026-11-11 19:15:12,181 | INFO     | Downloaded 1,200/2,673
+2026-11-11 19:15:38,202 | INFO     | Downloaded 1,300/2,673
+2026-11-11 19:15:51,444 | INFO     | Rate limited for Roof. Waiting 9s
+2026-11-11 19:16:14,518 | INFO     | Downloaded 1,400/2,673
+2026-11-11 19:16:45,830 | INFO     | Downloaded 1,500/2,673
+2026-11-11 19:16:59,381 | INFO     | Rate limited for Boerenkaas. Waiting 1s
+2026-11-11 19:17:20,246 | INFO     | Downloaded 1,600/2,673
+2026-11-11 19:17:51,199 | INFO     | Downloaded 1,700/2,673
+2026-11-11 19:18:15,908 | INFO     | Downloaded 1,800/2,673
+2026-11-11 19:18:42,923 | INFO     | Downloaded 1,900/2,673
+2026-11-11 19:18:53,413 | INFO     | Rate limited for Henágio. Waiting 7s
+2026-11-11 19:19:21,831 | INFO     | Downloaded 2,000/2,673
+2026-11-11 19:19:52,511 | INFO     | Downloaded 2,100/2,673
+2026-11-11 19:20:20,565 | INFO     | Downloaded 2,200/2,673
+2026-11-11 19:20:49,125 | INFO     | Downloaded 2,300/2,673
+2026-11-11 19:20:56,189 | INFO     | Rate limited for Ready for Whatever (T.I. song). Waiting 4s
+2026-11-11 19:21:23,927 | INFO     | Downloaded 2,400/2,673
+2026-11-11 19:21:54,864 | INFO     | Downloaded 2,500/2,673
+2026-11-11 19:22:18,929 | INFO     | Downloaded 2,600/2,673
+2026-11-11 19:22:40,214 | INFO     | Downloaded text for 2,673 of 2,673 articles
+2026-11-11 19:22:40,215 | INFO     | Failed downloads: 0
+2026-11-11 19:22:40,467 | INFO     | Text collection completed in 0:13:19
+2026-11-11 19:22:40,468 | INFO     | Long precision: 98/273 (35.9%)
+2026-11-11 19:22:40,469 | INFO     | Actual long articles available: 98/400
+2026-11-11 19:22:40,469 | WARNING  | Need 302 more long articles. Retrying...
+2026-11-11 19:22:40,469 | INFO     | 
+=== Collection Pass 2/10 ===
+2026-11-11 19:22:40,469 | INFO     | Retry candidate limit: 30200
+2026-11-11 19:22:40,469 | INFO     | Collecting candidates...
+2026-11-11 19:33:37,467 | INFO     | Candidate collection completed in 0:10:57
+2026-11-11 19:33:37,472 | INFO     | Short articles available: 16,437
+2026-11-11 19:33:37,472 | INFO     | Medium articles available: 6,674
+2026-11-11 19:33:37,472 | INFO     | Long articles available: 587
+2026-11-11 19:33:37,472 | INFO     | Sampling 1200 short articles
+2026-11-11 19:33:37,472 | INFO     | Sampling 1200 medium articles
+2026-11-11 19:33:37,473 | INFO     | Sampling 587 long articles
+2026-11-11 19:33:37,476 | INFO     | Final sample size: 2,987
+2026-11-11 19:33:37,476 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-11 19:33:37,477 | INFO     | Downloading article text...
+2026-11-11 19:34:16,039 | INFO     | Downloaded 100/2,987
+2026-11-11 19:34:51,857 | INFO     | Downloaded 200/2,987
+2026-11-11 19:35:25,204 | INFO     | Downloaded 300/2,987
+2026-11-11 19:35:52,558 | INFO     | Downloaded 400/2,987
+2026-11-11 19:36:26,719 | INFO     | Downloaded 500/2,987
+2026-11-11 19:37:00,613 | INFO     | Downloaded 600/2,987
+2026-11-11 19:37:29,381 | INFO     | Downloaded 700/2,987
+2026-11-11 19:38:01,125 | INFO     | Downloaded 800/2,987
+2026-11-11 19:38:28,086 | INFO     | Downloaded 900/2,987
+2026-11-11 19:39:10,990 | INFO     | Downloaded 1,000/2,987
+2026-11-11 19:39:47,925 | INFO     | Downloaded 1,100/2,987
+2026-11-11 19:40:22,798 | INFO     | Downloaded 1,200/2,987
+2026-11-11 19:40:52,395 | INFO     | Downloaded 1,300/2,987
+2026-11-11 19:41:24,754 | INFO     | Downloaded 1,400/2,987
+2026-11-11 19:41:58,729 | INFO     | Downloaded 1,500/2,987
+2026-11-11 19:42:37,195 | INFO     | Downloaded 1,600/2,987
+2026-11-11 19:43:10,443 | INFO     | Downloaded 1,700/2,987
+2026-11-11 19:43:43,457 | INFO     | Downloaded 1,800/2,987
+2026-11-11 19:44:16,818 | INFO     | Downloaded 1,900/2,987
+2026-11-11 19:44:48,377 | INFO     | Downloaded 2,000/2,987
+2026-11-11 19:45:24,344 | INFO     | Downloaded 2,100/2,987
+2026-11-11 19:45:56,681 | INFO     | Downloaded 2,200/2,987
+2026-11-11 19:46:27,653 | INFO     | Downloaded 2,300/2,987
+2026-11-11 19:47:06,562 | INFO     | Downloaded 2,400/2,987
+2026-11-11 19:47:40,054 | INFO     | Downloaded 2,500/2,987
+2026-11-11 19:48:15,437 | INFO     | Downloaded 2,600/2,987
+2026-11-11 19:48:54,347 | INFO     | Downloaded 2,700/2,987
+2026-11-11 19:49:39,026 | INFO     | Downloaded 2,800/2,987
+2026-11-11 19:50:24,821 | INFO     | Downloaded 2,900/2,987
+2026-11-11 19:50:57,489 | INFO     | Downloaded text for 2,987 of 2,987 articles
+2026-11-11 19:50:57,489 | INFO     | Failed downloads: 0
+2026-11-11 19:50:57,851 | INFO     | Text collection completed in 0:17:20
+2026-11-11 19:50:57,874 | INFO     | Removed 1 duplicates
+2026-11-11 19:50:57,874 | INFO     | Long precision: 203/587 (34.6%)
+2026-11-11 19:50:57,874 | INFO     | Actual long articles available: 301/400
+2026-11-11 19:50:57,874 | WARNING  | Need 99 more long articles. Retrying...
+2026-11-11 19:50:57,875 | INFO     | 
+=== Collection Pass 3/10 ===
+2026-11-11 19:50:57,875 | INFO     | Retry candidate limit: 9900
+2026-11-11 19:50:57,875 | INFO     | Collecting candidates...
+2026-11-11 19:54:33,193 | INFO     | Candidate collection completed in 0:03:35
+2026-11-11 19:54:33,195 | INFO     | Short articles available: 5,363
+2026-11-11 19:54:33,195 | INFO     | Medium articles available: 2,240
+2026-11-11 19:54:33,195 | INFO     | Long articles available: 210
+2026-11-11 19:54:33,195 | INFO     | Sampling 1200 short articles
+2026-11-11 19:54:33,195 | INFO     | Sampling 1200 medium articles
+2026-11-11 19:54:33,196 | INFO     | Sampling 210 long articles
+2026-11-11 19:54:33,197 | INFO     | Final sample size: 2,610
+2026-11-11 19:54:33,198 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-11 19:54:33,198 | INFO     | Downloading article text...
+2026-11-11 19:55:12,052 | INFO     | Downloaded 100/2,610
+2026-11-11 19:55:44,429 | INFO     | Downloaded 200/2,610
+2026-11-11 19:56:24,410 | INFO     | Downloaded 300/2,610
+2026-11-11 19:57:06,906 | INFO     | Downloaded 400/2,610
+2026-11-11 19:57:46,190 | INFO     | Downloaded 500/2,610
+2026-11-11 19:58:19,859 | INFO     | Downloaded 600/2,610
+2026-11-11 19:58:54,155 | INFO     | Downloaded 700/2,610
+2026-11-11 19:59:34,055 | INFO     | Downloaded 800/2,610
+2026-11-11 20:00:04,660 | INFO     | Downloaded 900/2,610
+2026-11-11 20:00:50,335 | INFO     | Downloaded 1,000/2,610
+2026-11-11 20:01:24,499 | INFO     | Downloaded 1,100/2,610
+2026-11-11 20:02:01,501 | INFO     | Downloaded 1,200/2,610
+2026-11-11 20:02:38,176 | INFO     | Downloaded 1,300/2,610
+2026-11-11 20:03:21,503 | INFO     | Downloaded 1,400/2,610
+2026-11-11 20:03:58,184 | INFO     | Downloaded 1,500/2,610
+2026-11-11 20:04:36,386 | INFO     | Downloaded 1,600/2,610
+2026-11-11 20:05:10,696 | INFO     | Downloaded 1,700/2,610
+2026-11-11 20:05:46,632 | INFO     | Downloaded 1,800/2,610
+2026-11-11 20:06:22,289 | INFO     | Downloaded 1,900/2,610
+2026-11-11 20:07:01,038 | INFO     | Downloaded 2,000/2,610
+2026-11-11 20:07:34,237 | INFO     | Downloaded 2,100/2,610
+2026-11-11 20:08:21,166 | INFO     | Downloaded 2,200/2,610
+2026-11-11 20:09:00,572 | INFO     | Downloaded 2,300/2,610
+2026-11-11 20:09:38,151 | INFO     | Downloaded 2,400/2,610
+2026-11-11 20:10:14,877 | INFO     | Downloaded 2,500/2,610
+2026-11-11 20:10:45,694 | INFO     | Downloaded 2,600/2,610
+2026-11-11 20:10:49,441 | INFO     | Downloaded text for 2,610 of 2,610 articles
+2026-11-11 20:10:49,442 | INFO     | Failed downloads: 0
+2026-11-11 20:10:49,699 | INFO     | Text collection completed in 0:16:16
+2026-11-11 20:10:49,742 | INFO     | Removed 5 duplicates
+2026-11-11 20:10:49,743 | INFO     | Long precision: 75/210 (35.7%)
+2026-11-11 20:10:49,743 | INFO     | Actual long articles available: 376/400
+2026-11-11 20:10:49,743 | WARNING  | Need 24 more long articles. Retrying...
+2026-11-11 20:10:49,743 | INFO     | 
+=== Collection Pass 4/10 ===
+2026-11-11 20:10:49,743 | INFO     | Retry candidate limit: 2400
+2026-11-11 20:10:49,743 | INFO     | Collecting candidates...
+2026-11-11 20:11:41,953 | INFO     | Candidate collection completed in 0:00:52
+2026-11-11 20:11:41,956 | INFO     | Short articles available: 1,325
+2026-11-11 20:11:41,956 | INFO     | Medium articles available: 549
+2026-11-11 20:11:41,956 | INFO     | Long articles available: 40
+2026-11-11 20:11:41,956 | INFO     | Sampling 1200 short articles
+2026-11-11 20:11:41,956 | INFO     | Sampling 549 medium articles
+2026-11-11 20:11:41,956 | INFO     | Sampling 40 long articles
+2026-11-11 20:11:41,958 | INFO     | Final sample size: 1,789
+2026-11-11 20:11:41,959 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-11 20:11:41,959 | INFO     | Downloading article text...
+2026-11-11 20:12:18,567 | INFO     | Downloaded 100/1,789
+2026-11-11 20:12:50,618 | INFO     | Downloaded 200/1,789
+2026-11-11 20:13:26,436 | INFO     | Downloaded 300/1,789
+2026-11-11 20:14:00,566 | INFO     | Downloaded 400/1,789
+2026-11-11 20:14:30,440 | INFO     | Downloaded 500/1,789
+2026-11-11 20:15:05,185 | INFO     | Downloaded 600/1,789
+2026-11-11 20:15:39,444 | INFO     | Downloaded 700/1,789
+2026-11-11 20:16:19,468 | INFO     | Downloaded 800/1,789
+2026-11-11 20:16:57,427 | INFO     | Downloaded 900/1,789
+2026-11-11 20:17:30,247 | INFO     | Downloaded 1,000/1,789
+2026-11-11 20:18:03,979 | INFO     | Downloaded 1,100/1,789
+2026-11-11 20:18:42,939 | INFO     | Downloaded 1,200/1,789
+2026-11-11 20:19:17,717 | INFO     | Downloaded 1,300/1,789
+2026-11-11 20:19:50,482 | INFO     | Downloaded 1,400/1,789
+2026-11-11 20:20:26,162 | INFO     | Downloaded 1,500/1,789
+2026-11-11 20:21:05,327 | INFO     | Downloaded 1,600/1,789
+2026-11-11 20:21:43,627 | INFO     | Downloaded 1,700/1,789
+2026-11-11 20:22:11,082 | INFO     | Downloaded text for 1,789 of 1,789 articles
+2026-11-11 20:22:11,083 | INFO     | Failed downloads: 0
+2026-11-11 20:22:11,176 | INFO     | Text collection completed in 0:10:29
+2026-11-11 20:22:11,178 | INFO     | Long precision: 11/40 (27.5%)
+2026-11-11 20:22:11,178 | INFO     | Actual long articles available: 387/400
+2026-11-11 20:22:11,178 | WARNING  | Need 13 more long articles. Retrying...
+2026-11-11 20:22:11,178 | INFO     | 
+=== Collection Pass 5/10 ===
+2026-11-11 20:22:11,178 | INFO     | Retry candidate limit: 1300
+2026-11-11 20:22:11,178 | INFO     | Collecting candidates...
+2026-11-11 20:22:39,607 | INFO     | Candidate collection completed in 0:00:28
+2026-11-11 20:22:39,610 | INFO     | Short articles available: 717
+2026-11-11 20:22:39,610 | INFO     | Medium articles available: 266
+2026-11-11 20:22:39,610 | INFO     | Long articles available: 21
+2026-11-11 20:22:39,610 | INFO     | Sampling 717 short articles
+2026-11-11 20:22:39,610 | INFO     | Sampling 266 medium articles
+2026-11-11 20:22:39,610 | INFO     | Sampling 21 long articles
+2026-11-11 20:22:39,613 | INFO     | Final sample size: 1,004
+2026-11-11 20:22:39,613 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-11 20:22:39,613 | INFO     | Downloading article text...
+2026-11-11 20:23:17,022 | INFO     | Downloaded 100/1,004
+2026-11-11 20:23:47,954 | INFO     | Downloaded 200/1,004
+2026-11-11 20:24:18,395 | INFO     | Downloaded 300/1,004
+2026-11-11 20:24:53,983 | INFO     | Downloaded 400/1,004
+2026-11-11 20:25:23,330 | INFO     | Downloaded 500/1,004
+2026-11-11 20:25:55,256 | INFO     | Downloaded 600/1,004
+2026-11-11 20:26:27,280 | INFO     | Downloaded 700/1,004
+2026-11-11 20:27:05,080 | INFO     | Downloaded 800/1,004
+2026-11-11 20:27:39,033 | INFO     | Downloaded 900/1,004
+2026-11-11 20:28:14,946 | INFO     | Downloaded 1,000/1,004
+2026-11-11 20:28:16,052 | INFO     | Downloaded text for 1,004 of 1,004 articles
+2026-11-11 20:28:16,053 | INFO     | Failed downloads: 0
+2026-11-11 20:28:16,100 | INFO     | Text collection completed in 0:05:36
+2026-11-11 20:28:16,102 | INFO     | Long precision: 6/21 (28.6%)
+2026-11-11 20:28:16,102 | INFO     | Actual long articles available: 393/400
+2026-11-11 20:28:16,102 | WARNING  | Need 7 more long articles. Retrying...
+2026-11-11 20:28:16,102 | INFO     | 
+=== Collection Pass 6/10 ===
+2026-11-11 20:28:16,102 | INFO     | Retry candidate limit: 700
+2026-11-11 20:28:16,103 | INFO     | Collecting candidates...
+2026-11-11 20:28:31,505 | INFO     | Candidate collection completed in 0:00:15
+2026-11-11 20:28:31,508 | INFO     | Short articles available: 379
+2026-11-11 20:28:31,508 | INFO     | Medium articles available: 144
+2026-11-11 20:28:31,508 | INFO     | Long articles available: 16
+2026-11-11 20:28:31,508 | INFO     | Sampling 379 short articles
+2026-11-11 20:28:31,508 | INFO     | Sampling 144 medium articles
+2026-11-11 20:28:31,509 | INFO     | Sampling 16 long articles
+2026-11-11 20:28:31,511 | INFO     | Final sample size: 539
+2026-11-11 20:28:31,511 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-11 20:28:31,511 | INFO     | Downloading article text...
+2026-11-11 20:29:07,447 | INFO     | Downloaded 100/539
+2026-11-11 20:29:35,422 | INFO     | Downloaded 200/539
+2026-11-11 20:30:09,868 | INFO     | Downloaded 300/539
+2026-11-11 20:30:46,286 | INFO     | Downloaded 400/539
+2026-11-11 20:31:22,494 | INFO     | Downloaded 500/539
+2026-11-11 20:31:35,166 | INFO     | Downloaded text for 539 of 539 articles
+2026-11-11 20:31:35,166 | INFO     | Failed downloads: 0
+2026-11-11 20:31:35,196 | INFO     | Text collection completed in 0:03:04
+2026-11-11 20:31:35,197 | INFO     | Long precision: 6/16 (37.5%)
+2026-11-11 20:31:35,198 | INFO     | Actual long articles available: 399/400
+2026-11-11 20:31:35,198 | WARNING  | Need 1 more long articles. Retrying...
+2026-11-11 20:31:35,198 | INFO     | 
+=== Collection Pass 7/10 ===
+2026-11-11 20:31:35,198 | INFO     | Retry candidate limit: 100
+2026-11-11 20:31:35,198 | INFO     | Collecting candidates...
+2026-11-11 20:31:37,411 | INFO     | Candidate collection completed in 0:00:02
+2026-11-11 20:31:37,412 | INFO     | Short articles available: 45
+2026-11-11 20:31:37,413 | INFO     | Medium articles available: 27
+2026-11-11 20:31:37,413 | INFO     | Long articles available: 2
+2026-11-11 20:31:37,413 | INFO     | Sampling 45 short articles
+2026-11-11 20:31:37,413 | INFO     | Sampling 27 medium articles
+2026-11-11 20:31:37,413 | INFO     | Sampling 2 long articles
+2026-11-11 20:31:37,414 | INFO     | Final sample size: 74
+2026-11-11 20:31:37,415 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-11 20:31:37,415 | INFO     | Downloading article text...
+2026-11-11 20:32:01,497 | INFO     | Downloaded text for 74 of 74 articles
+2026-11-11 20:32:01,497 | INFO     | Failed downloads: 0
+2026-11-11 20:32:01,504 | INFO     | Text collection completed in 0:00:24
+2026-11-11 20:32:01,506 | INFO     | Long precision: 2/2 (100.0%)
+2026-11-11 20:32:01,506 | INFO     | Actual long articles available: 401/400
+2026-11-11 20:32:01,506 | INFO     | Long-article target reached.
+2026-11-11 20:32:01,506 | INFO     | 
+Re-stratifying using actual word counts...
+2026-11-11 20:32:01,506 | INFO     | 
+Accumulated pool summary
+2026-11-11 20:32:01,507 | INFO     | Total articles: 11,670
+2026-11-11 20:32:01,507 | INFO     | Short candidates: 5,457
+2026-11-11 20:32:01,508 | INFO     | Medium candidates: 988
+2026-11-11 20:32:01,508 | INFO     | Long candidates: 401
+2026-11-11 20:32:01,562 | INFO     | Actual short articles: 5457
+2026-11-11 20:32:01,562 | INFO     | Actual medium articles: 988
+2026-11-11 20:32:01,563 | INFO     | Actual long articles: 401
+2026-11-11 20:32:01,585 | INFO     | Final sample size: 1200
+2026-11-11 20:32:01,585 | INFO     | Actual stratification completed in 0:00:00
+2026-11-11 20:44:01,583 | INFO     | Metadata collection completed in 0:12:00
+2026-11-11 20:44:01,589 | INFO     | Unique coordinates to geocode: 148
+2026-11-11 20:54:42,909 | INFO     | Pageview collection completed in 0:05:49
+2026-11-11 20:54:42,910 | INFO     | Beginning NLP processing
+2026-11-11 20:59:43,691 | INFO     | Readability processing: 23.35s
+2026-11-11 20:59:43,692 | INFO     | Entity extraction: 275.97s
+2026-11-11 20:59:43,692 | INFO     | NLP loop total: 299.32s
+2026-11-11 20:59:43,692 | INFO     | Average NLP time/article: 0.25s
+2026-11-11 20:59:43,693 | INFO     | NLP tasks completed in 0:05:01
+2026-11-11 20:59:43,770 | INFO     | Initial Article Collection completed in 1:55:48
+2026-11-11 20:59:43,770 | INFO     | Export rows: 1200
+2026-11-11 20:59:43,770 | INFO     | Columns: 27
+2026-11-11 20:59:43,771 | INFO     | Missing coordinates: 1052
+2026-11-11 20:59:43,771 | INFO     | Articles with locations: 147

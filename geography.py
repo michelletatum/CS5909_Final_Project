@@ -8,7 +8,17 @@ from geopy.exc import (
     GeocoderServiceError
 )
 import pandas as pd
+from geopy.extra.rate_limiter import RateLimiter
 
+geolocator = Nominatim(
+    user_agent="cs5909_wikipedia_project",
+    timeout=10)
+
+reverse = RateLimiter(
+    geolocator.reverse,
+    min_delay_seconds=2,
+    swallow_exceptions=False
+)
 
 logger = logging.getLogger(__name__)
 
@@ -19,11 +29,11 @@ CACHE_DIR.mkdir(
 )
 
 DB_PATH = CACHE_DIR / "geocache.db"
+CONTINENT_CACHE = {}
+CACHE_HITS = 0
+CACHE_MISSES = 0
 
 
-geolocator = Nominatim(
-    user_agent="cs5909_wikipedia_project",
-    timeout=10)
 
 
 
@@ -55,9 +65,10 @@ def get_location_info(
     if cached:
         return cached
     try:
-        location = geolocator.reverse(
+        location = reverse(
             (latitude, longitude),
-            language="en")
+            language="en"
+)
 
         if location is None:
             result = {
@@ -112,7 +123,7 @@ def get_location_info(
             "city": None}
 
 def country_to_continent(country_name):
-    CONTINENT_CACHE = {}
+    
     if not country_name:
         return None
 
