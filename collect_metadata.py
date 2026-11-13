@@ -4,14 +4,9 @@ import aiohttp
 import asyncio
 import pandas as pd
 from datetime import datetime, timezone
-from config import HEADERS
-
-# uses action API to pull metadata and contributors
-
-ACTION_API = (
-    "https://en.wikipedia.org/w/api.php"
-)
-
+from config import HEADERS, ACTION_API
+import logging
+logger = logging.getLogger(__name__)
 
 async def get_unique_contributors(
     session,
@@ -35,7 +30,7 @@ async def get_unique_contributors(
 
         if r.status != 200:
 
-            print(
+            logger.info(
                 f"Error {r.status} "
                 f"for page {pageid}"
             )
@@ -95,7 +90,7 @@ async def get_metadata(
 
             wait_time = int(retry_after)
 
-            print(
+            logger.info(
                 f"Rate limited. Sleeping {wait_time}s"
             )
 
@@ -108,7 +103,7 @@ async def get_metadata(
 
         if r.status != 200:
 
-            print(
+            logger.info(
                 f"Metadata error {r.status}"
             )
 
@@ -211,7 +206,7 @@ async def collect_metadata(df):
 
             metadata.append(item)
 
-        print(
+        logger.info(
             f"Metadata progress: "
             f"{i}/{len(df)}"
         )

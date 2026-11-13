@@ -3,10 +3,7 @@ import logging
 import pycountry_convert as pc
 from pathlib import Path
 from geopy.geocoders import Nominatim
-from geopy.exc import (
-    GeocoderTimedOut,
-    GeocoderServiceError
-)
+from geopy.exc import (GeocoderTimedOut,GeocoderServiceError)
 import pandas as pd
 from geopy.extra.rate_limiter import RateLimiter
 
@@ -17,25 +14,19 @@ geolocator = Nominatim(
 reverse = RateLimiter(
     geolocator.reverse,
     min_delay_seconds=2,
-    swallow_exceptions=False
-)
+    swallow_exceptions=False)
 
 logger = logging.getLogger(__name__)
 
 CACHE_DIR = Path("data/cache")
 CACHE_DIR.mkdir(
     parents=True,
-    exist_ok=True
-)
+    exist_ok=True)
 
 DB_PATH = CACHE_DIR / "geocache.db"
 CONTINENT_CACHE = {}
 CACHE_HITS = 0
 CACHE_MISSES = 0
-
-
-
-
 
 def get_location_info(
     latitude,
@@ -67,8 +58,7 @@ def get_location_info(
     try:
         location = reverse(
             (latitude, longitude),
-            language="en"
-)
+            language="en")
 
         if location is None:
             result = {
@@ -229,8 +219,6 @@ def save_cached_location(
             location_data["country"],
             location_data["state"],
             location_data["county"],
-            location_data["city"]
-        )
-    )
+            location_data["city"]))
     conn.commit()
     conn.close()

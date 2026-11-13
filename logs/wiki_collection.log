@@ -2044,3 +2044,414 @@ Accumulated pool summary
 2026-11-11 20:59:43,770 | INFO     | Columns: 27
 2026-11-11 20:59:43,771 | INFO     | Missing coordinates: 1052
 2026-11-11 20:59:43,771 | INFO     | Articles with locations: 147
+2026-11-12 19:08:37,247 | INFO     | 
+=== Collection Pass 1/10 ===
+2026-11-12 19:08:37,248 | INFO     | Retry candidate limit: 30000
+2026-11-12 19:08:37,248 | INFO     | Collecting candidates...
+2026-11-12 19:19:29,972 | INFO     | Candidate collection completed in 0:10:53
+2026-11-12 19:19:29,977 | INFO     | Short articles available: 16,145
+2026-11-12 19:19:29,978 | INFO     | Medium articles available: 6,728
+2026-11-12 19:19:29,978 | INFO     | Long articles available: 589
+2026-11-12 19:19:29,978 | INFO     | Sampling 3000 short articles
+2026-11-12 19:19:29,978 | INFO     | Sampling 3000 medium articles
+2026-11-12 19:19:29,979 | INFO     | Sampling 589 long articles
+2026-11-12 19:19:29,983 | INFO     | Final sample size: 6,589
+2026-11-12 19:19:29,983 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-12 19:19:29,984 | INFO     | Downloading article text...
+2026-11-12 19:19:59,524 | INFO     | Downloaded 100/6,589
+2026-11-12 19:20:25,221 | INFO     | Downloaded 200/6,589
+2026-11-12 19:20:58,530 | INFO     | Downloaded 300/6,589
+2026-11-12 19:20:59,248 | INFO     | Rate limited for Mile of Cars. Waiting 1s
+2026-11-12 19:21:34,526 | INFO     | Downloaded 400/6,589
+2026-11-12 19:22:02,940 | INFO     | Downloaded 500/6,589
+2026-11-12 19:22:30,795 | INFO     | Downloaded 600/6,589
+2026-11-12 19:23:04,106 | INFO     | Downloaded 700/6,589
+2026-11-12 19:23:46,139 | INFO     | Downloaded 800/6,589
+2026-11-12 19:24:17,566 | INFO     | Downloaded 900/6,589
+2026-11-12 19:24:50,494 | INFO     | Downloaded 1,000/6,589
+2026-11-12 19:25:21,444 | INFO     | Downloaded 1,100/6,589
+2026-11-12 19:25:56,037 | INFO     | Downloaded 1,200/6,589
+2026-11-12 19:26:31,093 | INFO     | Downloaded 1,300/6,589
+2026-11-12 19:27:05,884 | INFO     | Downloaded 1,400/6,589
+2026-11-12 19:27:41,035 | INFO     | Downloaded 1,500/6,589
+2026-11-12 19:28:16,976 | INFO     | Downloaded 1,600/6,589
+2026-11-12 19:28:50,418 | INFO     | Downloaded 1,700/6,589
+2026-11-12 19:29:23,282 | INFO     | Downloaded 1,800/6,589
+2026-11-12 19:29:55,633 | INFO     | Downloaded 1,900/6,589
+2026-11-12 19:30:24,679 | INFO     | Downloaded 2,000/6,589
+2026-11-12 19:30:54,381 | INFO     | Downloaded 2,100/6,589
+2026-11-12 19:31:28,024 | INFO     | Downloaded 2,200/6,589
+2026-11-12 19:32:01,152 | INFO     | Downloaded 2,300/6,589
+2026-11-12 19:32:32,446 | INFO     | Downloaded 2,400/6,589
+2026-11-12 19:33:02,862 | INFO     | Downloaded 2,500/6,589
+2026-11-12 19:33:33,137 | INFO     | Downloaded 2,600/6,589
+2026-11-12 19:34:06,677 | INFO     | Downloaded 2,700/6,589
+2026-11-12 19:34:40,956 | INFO     | Downloaded 2,800/6,589
+2026-11-12 19:35:13,905 | INFO     | Downloaded 2,900/6,589
+2026-11-12 19:35:48,049 | INFO     | Downloaded 3,000/6,589
+2026-11-12 19:36:23,699 | INFO     | Downloaded 3,100/6,589
+2026-11-12 19:36:52,318 | INFO     | Downloaded 3,200/6,589
+2026-11-12 19:37:28,765 | INFO     | Downloaded 3,300/6,589
+2026-11-12 19:38:01,278 | INFO     | Downloaded 3,400/6,589
+2026-11-12 19:38:37,699 | INFO     | Downloaded 3,500/6,589
+2026-11-12 19:39:16,491 | INFO     | Downloaded 3,600/6,589
+2026-11-12 19:39:49,478 | INFO     | Downloaded 3,700/6,589
+2026-11-12 19:40:21,007 | INFO     | Downloaded 3,800/6,589
+2026-11-12 19:40:51,029 | INFO     | Downloaded 3,900/6,589
+2026-11-12 19:41:28,319 | INFO     | Downloaded 4,000/6,589
+2026-11-12 19:42:02,938 | INFO     | Downloaded 4,100/6,589
+2026-11-12 19:42:34,158 | INFO     | Downloaded 4,200/6,589
+2026-11-12 19:42:56,866 | INFO     | Rate limited for Spiders (film). Waiting 4s
+2026-11-12 19:43:03,012 | INFO     | Downloaded 4,300/6,589
+2026-11-12 19:43:36,358 | INFO     | Downloaded 4,400/6,589
+2026-11-12 19:44:10,541 | INFO     | Downloaded 4,500/6,589
+2026-11-12 19:44:50,588 | INFO     | Downloaded 4,600/6,589
+2026-11-12 19:45:27,906 | INFO     | Downloaded 4,700/6,589
+2026-11-12 19:46:03,850 | INFO     | Downloaded 4,800/6,589
+2026-11-12 19:46:36,611 | INFO     | Downloaded 4,900/6,589
+2026-11-12 19:47:11,597 | INFO     | Downloaded 5,000/6,589
+2026-11-12 19:47:45,204 | INFO     | Downloaded 5,100/6,589
+2026-11-12 19:48:21,409 | INFO     | Downloaded 5,200/6,589
+2026-11-12 19:48:57,380 | INFO     | Downloaded 5,300/6,589
+2026-11-12 19:49:32,232 | INFO     | Downloaded 5,400/6,589
+2026-11-12 19:50:14,338 | INFO     | Downloaded 5,500/6,589
+2026-11-12 19:50:44,332 | INFO     | Downloaded 5,600/6,589
+2026-11-12 19:51:24,965 | INFO     | Downloaded 5,700/6,589
+2026-11-12 19:52:05,367 | INFO     | Downloaded 5,800/6,589
+2026-11-12 19:52:34,953 | INFO     | Downloaded 5,900/6,589
+2026-11-12 19:53:11,006 | INFO     | Downloaded 6,000/6,589
+2026-11-12 19:53:50,664 | INFO     | Downloaded 6,100/6,589
+2026-11-12 19:54:27,195 | INFO     | Downloaded 6,200/6,589
+2026-11-12 19:55:07,384 | INFO     | Downloaded 6,300/6,589
+2026-11-12 19:55:43,005 | INFO     | Downloaded 6,400/6,589
+2026-11-12 19:56:12,612 | INFO     | Downloaded 6,500/6,589
+2026-11-12 19:56:46,020 | INFO     | Downloaded text for 6,589 of 6,589 articles
+2026-11-12 19:56:46,020 | INFO     | Failed downloads: 0
+2026-11-12 19:56:46,482 | INFO     | Text collection completed in 0:37:16
+2026-11-12 19:56:46,499 | INFO     | Removed 4 duplicates
+2026-11-12 19:56:46,500 | INFO     | Long precision: 218/589 (37.0%)
+2026-11-12 19:56:46,500 | INFO     | Actual long articles available: 218/1000
+2026-11-12 19:56:46,500 | WARNING  | Need 782 more long articles. Retrying...
+2026-11-12 19:56:46,500 | INFO     | 
+=== Collection Pass 2/10 ===
+2026-11-12 19:56:46,500 | INFO     | Retry candidate limit: 78200
+2026-11-12 19:56:46,500 | INFO     | Collecting candidates...
+2026-11-12 20:25:09,421 | INFO     | Candidate collection completed in 0:28:23
+2026-11-12 20:25:09,426 | INFO     | Short articles available: 42,768
+2026-11-12 20:25:09,426 | INFO     | Medium articles available: 17,368
+2026-11-12 20:25:09,426 | INFO     | Long articles available: 1,521
+2026-11-12 20:25:09,426 | INFO     | Sampling 3000 short articles
+2026-11-12 20:25:09,427 | INFO     | Sampling 3000 medium articles
+2026-11-12 20:25:09,427 | INFO     | Sampling 1521 long articles
+2026-11-12 20:25:09,431 | INFO     | Final sample size: 7,521
+2026-11-12 20:25:09,431 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-12 20:25:09,432 | INFO     | Downloading article text...
+2026-11-12 20:25:50,145 | INFO     | Downloaded 100/7,521
+2026-11-12 20:26:28,307 | INFO     | Downloaded 200/7,521
+2026-11-12 20:27:09,590 | INFO     | Downloaded 300/7,521
+2026-11-12 20:27:46,863 | INFO     | Downloaded 400/7,521
+2026-11-12 20:28:28,917 | INFO     | Downloaded 500/7,521
+2026-11-12 20:29:11,520 | INFO     | Downloaded 600/7,521
+2026-11-12 20:29:50,372 | INFO     | Downloaded 700/7,521
+2026-11-12 20:30:23,866 | INFO     | Downloaded 800/7,521
+2026-11-12 20:31:04,430 | INFO     | Downloaded 900/7,521
+2026-11-12 20:31:43,004 | INFO     | Downloaded 1,000/7,521
+2026-11-12 20:32:21,930 | INFO     | Downloaded 1,100/7,521
+2026-11-12 20:32:53,665 | INFO     | Downloaded 1,200/7,521
+2026-11-12 20:33:26,140 | INFO     | Downloaded 1,300/7,521
+2026-11-12 20:34:05,880 | INFO     | Downloaded 1,400/7,521
+2026-11-12 20:34:42,992 | INFO     | Downloaded 1,500/7,521
+2026-11-12 20:35:18,988 | INFO     | Downloaded 1,600/7,521
+2026-11-12 20:35:58,158 | INFO     | Downloaded 1,700/7,521
+2026-11-12 20:36:35,121 | INFO     | Downloaded 1,800/7,521
+2026-11-12 20:37:06,408 | INFO     | Downloaded 1,900/7,521
+2026-11-12 20:37:36,495 | INFO     | Downloaded 2,000/7,521
+2026-11-12 20:38:23,314 | INFO     | Downloaded 2,100/7,521
+2026-11-12 20:39:00,408 | INFO     | Downloaded 2,200/7,521
+2026-11-12 20:39:43,252 | INFO     | Downloaded 2,300/7,521
+2026-11-12 20:40:15,347 | INFO     | Downloaded 2,400/7,521
+2026-11-12 20:40:47,369 | INFO     | Downloaded 2,500/7,521
+2026-11-12 20:41:28,922 | INFO     | Downloaded 2,600/7,521
+2026-11-12 20:42:14,836 | INFO     | Downloaded 2,700/7,521
+2026-11-12 20:42:48,302 | INFO     | Downloaded 2,800/7,521
+2026-11-12 20:43:26,584 | INFO     | Downloaded 2,900/7,521
+2026-11-12 20:44:11,355 | INFO     | Downloaded 3,000/7,521
+2026-11-12 20:44:50,248 | INFO     | Downloaded 3,100/7,521
+2026-11-12 20:45:25,868 | INFO     | Downloaded 3,200/7,521
+2026-11-12 20:46:05,384 | INFO     | Downloaded 3,300/7,521
+2026-11-12 20:46:39,399 | INFO     | Downloaded 3,400/7,521
+2026-11-12 20:47:21,726 | INFO     | Downloaded 3,500/7,521
+2026-11-12 20:47:57,073 | INFO     | Downloaded 3,600/7,521
+2026-11-12 20:48:33,326 | INFO     | Downloaded 3,700/7,521
+2026-11-12 20:49:12,216 | INFO     | Downloaded 3,800/7,521
+2026-11-12 20:49:41,887 | INFO     | Downloaded 3,900/7,521
+2026-11-12 20:50:17,584 | INFO     | Downloaded 4,000/7,521
+2026-11-12 20:50:55,316 | INFO     | Downloaded 4,100/7,521
+2026-11-12 20:51:37,329 | INFO     | Downloaded 4,200/7,521
+2026-11-12 20:52:10,676 | INFO     | Downloaded 4,300/7,521
+2026-11-12 20:52:44,972 | INFO     | Downloaded 4,400/7,521
+2026-11-12 20:53:25,544 | INFO     | Downloaded 4,500/7,521
+2026-11-12 20:54:02,617 | INFO     | Downloaded 4,600/7,521
+2026-11-12 20:54:41,983 | INFO     | Downloaded 4,700/7,521
+2026-11-12 20:55:18,982 | INFO     | Downloaded 4,800/7,521
+2026-11-12 20:55:58,144 | INFO     | Downloaded 4,900/7,521
+2026-11-12 20:56:32,585 | INFO     | Downloaded 5,000/7,521
+2026-11-12 20:57:07,945 | INFO     | Downloaded 5,100/7,521
+2026-11-12 20:57:36,772 | INFO     | Downloaded 5,200/7,521
+2026-11-12 20:58:15,943 | INFO     | Downloaded 5,300/7,521
+2026-11-12 20:58:52,634 | INFO     | Downloaded 5,400/7,521
+2026-11-12 20:59:37,001 | INFO     | Downloaded 5,500/7,521
+2026-11-12 21:00:12,891 | INFO     | Downloaded 5,600/7,521
+2026-11-12 21:00:50,316 | INFO     | Downloaded 5,700/7,521
+2026-11-12 21:01:23,436 | INFO     | Downloaded 5,800/7,521
+2026-11-12 21:01:59,724 | INFO     | Downloaded 5,900/7,521
+2026-11-12 21:02:45,706 | INFO     | Downloaded 6,000/7,521
+2026-11-12 21:03:31,830 | INFO     | Downloaded 6,100/7,521
+2026-11-12 21:04:10,948 | INFO     | Downloaded 6,200/7,521
+2026-11-12 21:04:48,103 | INFO     | Downloaded 6,300/7,521
+2026-11-12 21:05:29,162 | INFO     | Downloaded 6,400/7,521
+2026-11-12 21:06:04,480 | INFO     | Downloaded 6,500/7,521
+2026-11-12 21:06:34,979 | INFO     | Downloaded 6,600/7,521
+2026-11-12 21:07:11,927 | INFO     | Downloaded 6,700/7,521
+2026-11-12 21:07:45,946 | INFO     | Downloaded 6,800/7,521
+2026-11-12 21:08:25,921 | INFO     | Downloaded 6,900/7,521
+2026-11-12 21:08:52,728 | INFO     | Downloaded 7,000/7,521
+2026-11-12 21:09:30,740 | INFO     | Downloaded 7,100/7,521
+2026-11-12 21:10:08,952 | INFO     | Downloaded 7,200/7,521
+2026-11-12 21:10:40,807 | INFO     | Downloaded 7,300/7,521
+2026-11-12 21:11:21,042 | INFO     | Downloaded 7,400/7,521
+2026-11-12 21:11:54,321 | INFO     | Downloaded 7,500/7,521
+2026-11-12 21:12:01,087 | INFO     | Downloaded text for 7,521 of 7,521 articles
+2026-11-12 21:12:01,088 | INFO     | Failed downloads: 0
+2026-11-12 21:12:01,844 | INFO     | Text collection completed in 0:46:52
+2026-11-12 21:12:01,899 | INFO     | Removed 22 duplicates
+2026-11-12 21:12:01,902 | INFO     | Long precision: 575/1521 (37.8%)
+2026-11-12 21:12:01,902 | INFO     | Actual long articles available: 790/1000
+2026-11-12 21:12:01,902 | WARNING  | Need 210 more long articles. Retrying...
+2026-11-12 21:12:01,903 | INFO     | 
+=== Collection Pass 3/10 ===
+2026-11-12 21:12:01,903 | INFO     | Retry candidate limit: 21000
+2026-11-12 21:12:01,903 | INFO     | Collecting candidates...
+2026-11-12 21:19:39,353 | INFO     | Candidate collection completed in 0:07:37
+2026-11-12 21:19:39,356 | INFO     | Short articles available: 11,485
+2026-11-12 21:19:39,356 | INFO     | Medium articles available: 4,613
+2026-11-12 21:19:39,357 | INFO     | Long articles available: 412
+2026-11-12 21:19:39,357 | INFO     | Sampling 3000 short articles
+2026-11-12 21:19:39,357 | INFO     | Sampling 3000 medium articles
+2026-11-12 21:19:39,357 | INFO     | Sampling 412 long articles
+2026-11-12 21:19:39,360 | INFO     | Final sample size: 6,412
+2026-11-12 21:19:39,361 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-12 21:19:39,361 | INFO     | Downloading article text...
+2026-11-12 21:20:15,615 | INFO     | Downloaded 100/6,412
+2026-11-12 21:20:49,481 | INFO     | Downloaded 200/6,412
+2026-11-12 21:21:21,411 | INFO     | Downloaded 300/6,412
+2026-11-12 21:21:55,032 | INFO     | Downloaded 400/6,412
+2026-11-12 21:22:29,887 | INFO     | Downloaded 500/6,412
+2026-11-12 21:23:06,750 | INFO     | Downloaded 600/6,412
+2026-11-12 21:23:40,341 | INFO     | Downloaded 700/6,412
+2026-11-12 21:24:21,353 | INFO     | Downloaded 800/6,412
+2026-11-12 21:24:52,556 | INFO     | Downloaded 900/6,412
+2026-11-12 21:25:27,197 | INFO     | Downloaded 1,000/6,412
+2026-11-12 21:26:05,062 | INFO     | Downloaded 1,100/6,412
+2026-11-12 21:26:36,937 | INFO     | Downloaded 1,200/6,412
+2026-11-12 21:27:11,691 | INFO     | Downloaded 1,300/6,412
+2026-11-12 21:27:46,564 | INFO     | Downloaded 1,400/6,412
+2026-11-12 21:28:16,325 | INFO     | Downloaded 1,500/6,412
+2026-11-12 21:28:53,470 | INFO     | Downloaded 1,600/6,412
+2026-11-12 21:29:24,450 | INFO     | Downloaded 1,700/6,412
+2026-11-12 21:29:55,462 | INFO     | Downloaded 1,800/6,412
+2026-11-12 21:30:25,121 | INFO     | Downloaded 1,900/6,412
+2026-11-12 21:30:53,046 | INFO     | Downloaded 2,000/6,412
+2026-11-12 21:30:58,832 | INFO     | Rate limited for Venice Biennale of Architecture. Waiting 2s
+2026-11-12 21:31:25,271 | INFO     | Downloaded 2,100/6,412
+2026-11-12 21:31:58,009 | INFO     | Downloaded 2,200/6,412
+2026-11-12 21:32:31,308 | INFO     | Downloaded 2,300/6,412
+2026-11-12 21:33:01,892 | INFO     | Downloaded 2,400/6,412
+2026-11-12 21:33:34,062 | INFO     | Downloaded 2,500/6,412
+2026-11-12 21:34:12,110 | INFO     | Downloaded 2,600/6,412
+2026-11-12 21:34:52,854 | INFO     | Downloaded 2,700/6,412
+2026-11-12 21:35:28,622 | INFO     | Downloaded 2,800/6,412
+2026-11-12 21:36:05,102 | INFO     | Downloaded 2,900/6,412
+2026-11-12 21:36:37,465 | INFO     | Downloaded 3,000/6,412
+2026-11-12 21:37:15,624 | INFO     | Downloaded 3,100/6,412
+2026-11-12 21:37:49,671 | INFO     | Downloaded 3,200/6,412
+2026-11-12 21:38:24,664 | INFO     | Downloaded 3,300/6,412
+2026-11-12 21:39:01,683 | INFO     | Downloaded 3,400/6,412
+2026-11-12 21:39:38,740 | INFO     | Downloaded 3,500/6,412
+2026-11-12 21:40:11,848 | INFO     | Downloaded 3,600/6,412
+2026-11-12 21:40:38,680 | INFO     | Downloaded 3,700/6,412
+2026-11-12 21:40:57,809 | INFO     | Rate limited for Respect for the Aged Day. Waiting 3s
+2026-11-12 21:41:11,683 | INFO     | Downloaded 3,800/6,412
+2026-11-12 21:41:41,638 | INFO     | Downloaded 3,900/6,412
+2026-11-12 21:42:23,837 | INFO     | Downloaded 4,000/6,412
+2026-11-12 21:42:56,471 | INFO     | Downloaded 4,100/6,412
+2026-11-12 21:43:32,581 | INFO     | Downloaded 4,200/6,412
+2026-11-12 21:44:09,211 | INFO     | Downloaded 4,300/6,412
+2026-11-12 21:44:44,762 | INFO     | Downloaded 4,400/6,412
+2026-11-12 21:45:19,195 | INFO     | Downloaded 4,500/6,412
+2026-11-12 21:45:44,058 | INFO     | Downloaded 4,600/6,412
+2026-11-12 21:45:58,611 | INFO     | Rate limited for Arthur Allardt. Waiting 2s
+2026-11-12 21:46:19,349 | INFO     | Downloaded 4,700/6,412
+2026-11-12 21:46:50,584 | INFO     | Downloaded 4,800/6,412
+2026-11-12 21:47:19,159 | INFO     | Downloaded 4,900/6,412
+2026-11-12 21:47:55,862 | INFO     | Downloaded 5,000/6,412
+2026-11-12 21:48:26,002 | INFO     | Downloaded 5,100/6,412
+2026-11-12 21:48:56,363 | INFO     | Downloaded 5,200/6,412
+2026-11-12 21:49:30,868 | INFO     | Downloaded 5,300/6,412
+2026-11-12 21:50:07,370 | INFO     | Downloaded 5,400/6,412
+2026-11-12 21:50:45,581 | INFO     | Downloaded 5,500/6,412
+2026-11-12 21:51:25,678 | INFO     | Downloaded 5,600/6,412
+2026-11-12 21:52:02,565 | INFO     | Downloaded 5,700/6,412
+2026-11-12 21:52:36,355 | INFO     | Downloaded 5,800/6,412
+2026-11-12 21:53:08,141 | INFO     | Downloaded 5,900/6,412
+2026-11-12 21:53:38,862 | INFO     | Downloaded 6,000/6,412
+2026-11-12 21:53:59,728 | INFO     | Rate limited for Battle of the Metaurus. Waiting 1s
+2026-11-12 21:54:11,348 | INFO     | Downloaded 6,100/6,412
+2026-11-12 21:54:42,866 | INFO     | Downloaded 6,200/6,412
+2026-11-12 21:55:17,679 | INFO     | Downloaded 6,300/6,412
+2026-11-12 21:55:50,172 | INFO     | Downloaded 6,400/6,412
+2026-11-12 21:55:54,923 | INFO     | Downloaded text for 6,412 of 6,412 articles
+2026-11-12 21:55:54,923 | INFO     | Failed downloads: 0
+2026-11-12 21:55:55,313 | INFO     | Text collection completed in 0:36:16
+2026-11-12 21:55:55,359 | INFO     | Removed 19 duplicates
+2026-11-12 21:55:55,359 | INFO     | Long precision: 181/412 (43.9%)
+2026-11-12 21:55:55,360 | INFO     | Actual long articles available: 967/1000
+2026-11-12 21:55:55,360 | WARNING  | Need 33 more long articles. Retrying...
+2026-11-12 21:55:55,360 | INFO     | 
+=== Collection Pass 4/10 ===
+2026-11-12 21:55:55,360 | INFO     | Retry candidate limit: 3300
+2026-11-12 21:55:55,360 | INFO     | Collecting candidates...
+2026-11-12 21:57:07,227 | INFO     | Candidate collection completed in 0:01:12
+2026-11-12 21:57:07,228 | INFO     | Short articles available: 1,784
+2026-11-12 21:57:07,228 | INFO     | Medium articles available: 761
+2026-11-12 21:57:07,229 | INFO     | Long articles available: 53
+2026-11-12 21:57:07,229 | INFO     | Sampling 1784 short articles
+2026-11-12 21:57:07,229 | INFO     | Sampling 761 medium articles
+2026-11-12 21:57:07,229 | INFO     | Sampling 53 long articles
+2026-11-12 21:57:07,230 | INFO     | Final sample size: 2,598
+2026-11-12 21:57:07,231 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-12 21:57:07,231 | INFO     | Downloading article text...
+2026-11-12 21:57:44,278 | INFO     | Downloaded 100/2,598
+2026-11-12 21:58:21,905 | INFO     | Downloaded 200/2,598
+2026-11-12 21:58:54,943 | INFO     | Downloaded 300/2,598
+2026-11-12 21:59:33,406 | INFO     | Downloaded 400/2,598
+2026-11-12 22:00:07,958 | INFO     | Downloaded 500/2,598
+2026-11-12 22:00:35,006 | INFO     | Downloaded 600/2,598
+2026-11-12 22:00:59,217 | INFO     | Rate limited for Carl Schwaner. Waiting 1s
+2026-11-12 22:01:06,763 | INFO     | Downloaded 700/2,598
+2026-11-12 22:01:41,611 | INFO     | Downloaded 800/2,598
+2026-11-12 22:02:20,228 | INFO     | Downloaded 900/2,598
+2026-11-12 22:02:49,979 | INFO     | Downloaded 1,000/2,598
+2026-11-12 22:03:26,427 | INFO     | Downloaded 1,100/2,598
+2026-11-12 22:03:56,856 | INFO     | Downloaded 1,200/2,598
+2026-11-12 22:04:29,668 | INFO     | Downloaded 1,300/2,598
+2026-11-12 22:05:00,224 | INFO     | Downloaded 1,400/2,598
+2026-11-12 22:05:37,199 | INFO     | Downloaded 1,500/2,598
+2026-11-12 22:06:07,560 | INFO     | Downloaded 1,600/2,598
+2026-11-12 22:06:41,835 | INFO     | Downloaded 1,700/2,598
+2026-11-12 22:07:19,311 | INFO     | Downloaded 1,800/2,598
+2026-11-12 22:07:50,408 | INFO     | Downloaded 1,900/2,598
+2026-11-12 22:08:19,673 | INFO     | Downloaded 2,000/2,598
+2026-11-12 22:08:52,757 | INFO     | Downloaded 2,100/2,598
+2026-11-12 22:09:24,338 | INFO     | Downloaded 2,200/2,598
+2026-11-12 22:09:56,203 | INFO     | Downloaded 2,300/2,598
+2026-11-12 22:10:32,067 | INFO     | Downloaded 2,400/2,598
+2026-11-12 22:11:01,761 | INFO     | Downloaded 2,500/2,598
+2026-11-12 22:11:36,211 | INFO     | Downloaded text for 2,598 of 2,598 articles
+2026-11-12 22:11:36,211 | INFO     | Failed downloads: 0
+2026-11-12 22:11:36,308 | INFO     | Text collection completed in 0:14:29
+2026-11-12 22:11:36,310 | INFO     | Long precision: 16/53 (30.2%)
+2026-11-12 22:11:36,310 | INFO     | Actual long articles available: 983/1000
+2026-11-12 22:11:36,310 | WARNING  | Need 17 more long articles. Retrying...
+2026-11-12 22:11:36,310 | INFO     | 
+=== Collection Pass 5/10 ===
+2026-11-12 22:11:36,310 | INFO     | Retry candidate limit: 1700
+2026-11-12 22:11:36,310 | INFO     | Collecting candidates...
+2026-11-12 22:12:13,319 | INFO     | Candidate collection completed in 0:00:37
+2026-11-12 22:12:13,321 | INFO     | Short articles available: 945
+2026-11-12 22:12:13,321 | INFO     | Medium articles available: 357
+2026-11-12 22:12:13,321 | INFO     | Long articles available: 37
+2026-11-12 22:12:13,322 | INFO     | Sampling 945 short articles
+2026-11-12 22:12:13,322 | INFO     | Sampling 357 medium articles
+2026-11-12 22:12:13,322 | INFO     | Sampling 37 long articles
+2026-11-12 22:12:13,323 | INFO     | Final sample size: 1,339
+2026-11-12 22:12:13,323 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-12 22:12:13,323 | INFO     | Downloading article text...
+2026-11-12 22:12:48,173 | INFO     | Downloaded 100/1,339
+2026-11-12 22:13:24,384 | INFO     | Downloaded 200/1,339
+2026-11-12 22:13:59,880 | INFO     | Downloaded 300/1,339
+2026-11-12 22:14:34,527 | INFO     | Downloaded 400/1,339
+2026-11-12 22:15:10,138 | INFO     | Downloaded 500/1,339
+2026-11-12 22:15:43,665 | INFO     | Downloaded 600/1,339
+2026-11-12 22:16:15,405 | INFO     | Downloaded 700/1,339
+2026-11-12 22:16:49,599 | INFO     | Downloaded 800/1,339
+2026-11-12 22:17:21,173 | INFO     | Downloaded 900/1,339
+2026-11-12 22:17:52,278 | INFO     | Downloaded 1,000/1,339
+2026-11-12 22:18:25,861 | INFO     | Downloaded 1,100/1,339
+2026-11-12 22:18:59,692 | INFO     | Downloaded 1,200/1,339
+2026-11-12 22:19:30,311 | INFO     | Downloaded 1,300/1,339
+2026-11-12 22:19:44,031 | INFO     | Downloaded text for 1,339 of 1,339 articles
+2026-11-12 22:19:44,031 | INFO     | Failed downloads: 0
+2026-11-12 22:19:44,084 | INFO     | Text collection completed in 0:07:31
+2026-11-12 22:19:44,165 | INFO     | Removed 2 duplicates
+2026-11-12 22:19:44,166 | INFO     | Long precision: 17/37 (45.9%)
+2026-11-12 22:19:44,166 | INFO     | Actual long articles available: 1000/1000
+2026-11-12 22:19:44,166 | INFO     | Long-article target reached.
+2026-11-12 22:19:44,166 | INFO     | 
+Re-stratifying using actual word counts...
+2026-11-12 22:19:44,166 | INFO     | 
+Accumulated pool summary
+2026-11-12 22:19:44,166 | INFO     | Total articles: 24,412
+2026-11-12 22:19:44,166 | INFO     | Short candidates: 11,588
+2026-11-12 22:19:44,167 | INFO     | Medium candidates: 2,124
+2026-11-12 22:19:44,167 | INFO     | Long candidates: 1,000
+2026-11-12 22:19:44,201 | INFO     | Actual short articles: 11588
+2026-11-12 22:19:44,201 | INFO     | Actual medium articles: 2124
+2026-11-12 22:19:44,201 | INFO     | Actual long articles: 1000
+2026-11-12 22:19:44,226 | INFO     | Final sample size: 3000
+2026-11-12 22:19:44,226 | INFO     | Actual stratification completed in 0:00:00
+2026-11-12 22:19:52,976 | INFO     | Rate limited. Sleeping 8s
+2026-11-12 22:20:27,237 | INFO     | Rate limited. Sleeping 33s
+2026-11-12 22:21:28,243 | INFO     | Rate limited. Sleeping 32s
+2026-11-12 22:22:27,165 | INFO     | Rate limited. Sleeping 33s
+2026-11-12 22:23:26,913 | INFO     | Rate limited. Sleeping 34s
+2026-11-12 22:24:29,120 | INFO     | Rate limited. Sleeping 31s
+2026-11-12 22:25:26,955 | INFO     | Rate limited. Sleeping 34s
+2026-11-12 22:26:30,659 | INFO     | Rate limited. Sleeping 30s
+2026-11-12 22:27:27,146 | INFO     | Rate limited. Sleeping 33s
+2026-11-12 22:28:26,930 | INFO     | Rate limited. Sleeping 34s
+2026-11-12 22:29:28,082 | INFO     | Rate limited. Sleeping 32s
+2026-11-12 22:30:28,575 | INFO     | Rate limited. Sleeping 32s
+2026-11-12 22:31:27,189 | INFO     | Rate limited. Sleeping 33s
+2026-11-12 22:32:27,924 | INFO     | Rate limited. Sleeping 33s
+2026-11-12 22:33:28,436 | INFO     | Rate limited. Sleeping 32s
+2026-11-12 22:34:29,456 | INFO     | Rate limited. Sleeping 31s
+2026-11-12 22:35:26,820 | INFO     | Rate limited. Sleeping 34s
+2026-11-12 22:36:30,380 | INFO     | Rate limited. Sleeping 30s
+2026-11-12 22:37:27,641 | INFO     | Rate limited. Sleeping 33s
+2026-11-12 22:38:27,614 | INFO     | Rate limited. Sleeping 33s
+2026-11-12 22:39:29,558 | INFO     | Rate limited. Sleeping 31s
+2026-11-12 22:40:28,534 | INFO     | Rate limited. Sleeping 32s
+2026-11-12 22:41:27,444 | INFO     | Rate limited. Sleeping 33s
+2026-11-12 22:42:27,392 | INFO     | Rate limited. Sleeping 33s
+2026-11-12 22:43:27,609 | INFO     | Rate limited. Sleeping 33s
+2026-11-12 22:44:28,832 | INFO     | Rate limited. Sleeping 32s
+2026-11-12 22:45:27,150 | INFO     | Rate limited. Sleeping 33s
+2026-11-12 22:46:27,193 | INFO     | Rate limited. Sleeping 33s
+2026-11-12 22:47:30,515 | INFO     | Rate limited. Sleeping 30s
+2026-11-12 22:48:36,257 | INFO     | Rate limited. Sleeping 24s
+2026-11-12 22:49:23,262 | INFO     | Metadata progress: 3000/3000
+2026-11-12 22:49:24,303 | INFO     | Metadata collection completed in 0:29:40
+2026-11-12 22:49:24,310 | INFO     | Unique coordinates to geocode: 352
+2026-11-12 23:15:50,551 | INFO     | Pageview collection completed in 0:14:49
+2026-11-12 23:15:50,551 | INFO     | Beginning NLP processing
+2026-11-12 23:25:57,172 | INFO     | Readability processing: 35.04s
+2026-11-12 23:25:57,173 | INFO     | Entity extraction: 569.20s
+2026-11-12 23:25:57,173 | INFO     | NLP loop total: 604.24s
+2026-11-12 23:25:57,173 | INFO     | Average NLP time/article: 0.20s
+2026-11-12 23:25:57,174 | INFO     | NLP tasks completed in 0:10:07
+2026-11-12 23:25:57,310 | INFO     | Initial Article Collection completed in 4:17:20
+2026-11-12 23:25:57,310 | INFO     | Export rows: 3000
+2026-11-12 23:25:57,310 | INFO     | Columns: 27
+2026-11-12 23:25:57,311 | INFO     | Missing coordinates: 2646
+2026-11-12 23:25:57,312 | INFO     | Articles with locations: 349

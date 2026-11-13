@@ -7,12 +7,10 @@ from config import (ACTION_API, CANDIDATE_LIMIT,
                     SHORT_MIN, SHORT_MAX, MEDIUM_MIN, MEDIUM_MAX, 
                     LONG_MIN, SHORT_TARGET, MEDIUM_TARGET, 
                     LONG_TARGET, LONG_SIZE_THRESHOLD)
-
+from config import HEADERS
 
 logger = logging.getLogger(__name__)
 
-
-# uses ACTION API to get random pages
 async def get_random_pages(session):
     params = {
         "action": "query",
@@ -35,13 +33,10 @@ async def get_random_pages(session):
 
 async def collect_candidates(limit=CANDIDATE_LIMIT):
     pages = []
-    headers = {
-        "User-Agent":
-        "CS5909-WikipediaResearch/1.0 "
-        "(michelle.tatum@uvm.edu)"}
-
+    # headers = HEADERS
+    
     async with aiohttp.ClientSession(
-        headers=headers
+        headers=HEADERS
     ) as session:
 
         while len(pages) < limit:

@@ -3,17 +3,13 @@ import pandas as pd
 from pathlib import Path
 import time
 from datetime import timedelta
-
 from collect_articles import (collect_candidates, stratify_estimated, stratify_actual, collect_text)
 from config import ( 
         LONG_SIZE_THRESHOLD, OVERSAMPLE_FACTOR_LONG, SHORT_MIN, SHORT_MAX, MEDIUM_MIN, MEDIUM_MAX, 
         LONG_MIN, SHORT_TARGET, MEDIUM_TARGET, LONG_TARGET, OVERSAMPLE_FACTOR, CANDIDATE_LIMIT)
 from collect_pageviews import collect_pageviews
-
 from nlp_processing import (readability, lexical_diversity, extract_entities_batch)
-
 from collect_metadata import (collect_metadata)
-
 from geography import(get_location_info, country_to_continent)
 import logging
 from pathlib import Path
@@ -91,6 +87,8 @@ async def main():
         estimated_long = (sample["article_size"] >= LONG_SIZE_THRESHOLD).sum()
         actual_long = (sample["word_count"] >= LONG_MIN).sum()
         
+        # TODO - avoid redownloading articles if short and medium article amounts are met
+        
         logger.info(f"Long precision: "f"{actual_long}/{estimated_long} "f"({actual_long / estimated_long:.1%})")
         logger.info(f"Actual long articles available: "f"{actual_long_count}/{LONG_TARGET}")
 
@@ -98,6 +96,8 @@ async def main():
         if actual_long_count >= LONG_TARGET:
             logger.info("Long-article target reached.")
             break
+
+        
 
         # Failure condition
         if attempt >= MAX_RETRIES:
