@@ -1,0 +1,7 @@
+{
+  "num_documents": 1200,
+  "num_topics": 45,
+  "outliers": 263,
+  "outlier_pct": 21.92,
+  "topic_diversity": 0.884
+}

@@ -3,8 +3,12 @@ import asyncio
 from pathlib import Path
 import time
 from datetime import timedelta
-from bertopic_modeling import (run_bertopic)
+from bert_modeling_test import (run_bertopic)
 
+
+# run once
+# manually label topic_review.csv
+# run again
 
 def elapsed(start_time):
     seconds = time.perf_counter() - start_time
@@ -43,13 +47,29 @@ async def main():
         sample
     )
     
-#     print(
-#     f"BERTopic completed in "
-#     f"{elapsed(start)}"
-# )
+
+   
     
 
+    sample.to_csv(
+      "data/processed/"
+      "wikipedia_BERT.csv",
+      index=False,
+      encoding="utf-8-sig"
+    )
+    print(
+    f"\nTOTAL BERT TIME: "
+    f"{elapsed(bert_start)}"
+)
     
+if __name__ == "__main__":
+
+    asyncio.run(main())
+
+
+
+
+ 
     # def fix_mojibake(value):
 
     #     if not isinstance(value, str):
@@ -102,27 +122,3 @@ async def main():
     # sample = sample.map(fix_mojibake)
 
  
-
-
-    export_df = sample
-
-#     export_df.to_parquet(
-#       "data/processed/"
-#       "wikipedia_analytics.parquet"
-#     )
-    
-
-    export_df.to_csv(
-      "data/processed/"
-      "wikipedia_BERT.csv",
-      index=False,
-      encoding="utf-8-sig"
-    )
-    print(
-    f"\nTOTAL BERT TIME: "
-    f"{elapsed(bert_start)}"
-)
-    
-if __name__ == "__main__":
-
-    asyncio.run(main())

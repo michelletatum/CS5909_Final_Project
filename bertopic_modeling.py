@@ -160,32 +160,76 @@ def run_bertopic(df):
     ]
 
     topic_info = topic_model.get_topic_info()
+    topic_review = []
 
-    labels = {}
-    topic_labels = []
+    # for topic_id in topic_info.Topic:
 
-    for topic_id in topic_info.Topic:
+    #     if topic_id == -1:
+    #         continue
 
-        if topic_id == -1:
-            continue
+    #     keywords = [
+    #         word
+    #         for word, _
+    #         in topic_model.get_topic(topic_id)[:15]
+    #     ]
 
-        keywords = [
-            word
-            for word, _
-            in topic_model.get_topic(topic_id)[:15]
-        ]
+    #     count = int(
+    #         topic_info.loc[
+    #             topic_info["Topic"] == topic_id,
+    #             "Count"
+    #         ].iloc[0]
+    #     )
 
-        topic_labels.append({
-            "topic_id": topic_id,
-            "keywords": ", ".join(keywords)
-        })
+    #     try:
+    #         rep_doc = (
+    #             topic_model
+    #             .get_representative_docs(topic_id)[0]
+    #         )
 
-    labels_df = pd.DataFrame(topic_labels)
+    #         rep_doc = rep_doc[:300]
 
-    labels_df.to_csv(
-        "topic_keywords.csv",
-        index=False
-    )
+    #     except Exception:
+    #         rep_doc = ""
+
+    #     topic_review.append({
+    #         "topic_id": topic_id,
+    #         "document_count": count,
+    #         "keywords": ", ".join(keywords),
+    #         "representative_doc": rep_doc,
+    #         "label": ""
+    #     })
+
+    # review_df = pd.DataFrame(topic_review)
+
+    # review_df.to_csv(
+    #     "topic_review.csv",
+    #     index=False
+    # )
+    # labels = {}
+    # topic_labels = []
+
+    # for topic_id in topic_info.Topic:
+
+    #     if topic_id == -1:
+    #         continue
+
+    #     keywords = [
+    #         word
+    #         for word, _
+    #         in topic_model.get_topic(topic_id)[:15]
+    #     ]
+
+    #     topic_labels.append({
+    #         "topic_id": topic_id,
+    #         "keywords": ", ".join(keywords)
+    #     })
+
+    # labels_df = pd.DataFrame(topic_labels)
+
+    # labels_df.to_csv(
+    #     "topic_keywords.csv",
+    #     index=False
+    # )
 
     with open("label_map.json", "r", encoding="utf-8") as f:
         label_map = json.load(f)
