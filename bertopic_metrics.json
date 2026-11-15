@@ -1,7 +1,7 @@
 {
-  "num_documents": 1200,
-  "num_topics": 45,
-  "outliers": 263,
-  "outlier_pct": 21.92,
-  "topic_diversity": 0.884
+  "num_documents": 15400,
+  "num_topics": 95,
+  "outliers": 5436,
+  "outlier_pct": 35.3,
+  "topic_diversity": 0.899
 }

@@ -7,7 +7,7 @@ from sklearn.feature_extraction.text import CountVectorizer
 
 from bertopic import BERTopic
 from bertopic.representation import KeyBERTInspired
-
+from sklearn.feature_extraction import text
 from umap import UMAP
 from hdbscan import HDBSCAN
 
@@ -15,31 +15,53 @@ from hdbscan import HDBSCAN
 # =====================================================
 # MODEL CONFIGURATION
 # =====================================================
-
+custom_stopwords = (
+    list(text.ENGLISH_STOP_WORDS)
+    + [
+        "city",
+        "county",
+        "district",
+        "area",
+        "located",
+        "language",
+        "people",
+        "state",
+        "country",
+        "known"
+    ]
+)
 embedding_model = SentenceTransformer(
     "all-mpnet-base-v2"
 )
 
 vectorizer_model = CountVectorizer(
-    stop_words="english",
+    stop_words=custom_stopwords + ["english"],
     ngram_range=(1, 3),
     min_df=5,
     max_df=0.60
 )
 
+
 umap_model = UMAP(
-    n_neighbors=15,
-    n_components=5,
+    n_neighbors=50,
+    n_components=10,
     min_dist=0.0,
     metric="cosine",
+    low_memory=True, # might remove this
     random_state=42
 )
 
+# for 10k articles, use 30 min cluster size and min samples=10
 hdbscan_model = HDBSCAN(
-    min_cluster_size=10,
-    min_samples=3,
+    min_cluster_size=30,
+    min_samples=5,
     prediction_data=True
 )
+# hdbscan_model = HDBSCAN(
+#     min_cluster_size=30,
+#     min_samples=10,
+#     prediction_data=True
+# )
 
 topic_model = BERTopic(
     embedding_model=embedding_model,
@@ -47,7 +69,8 @@ topic_model = BERTopic(
     representation_model=KeyBERTInspired(),
     umap_model=umap_model,
     hdbscan_model=hdbscan_model,
-    min_topic_size=10,
+    # make topic size 30 or 50 for 10k articles
+    min_topic_size=50,
     calculate_probabilities=True,
     verbose=True
 )
@@ -383,3 +406,5 @@ def run_bertopic(df):
     print(metrics)
 
     return df
+
+

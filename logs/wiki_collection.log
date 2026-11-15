@@ -2455,3 +2455,1250 @@ Accumulated pool summary
 2026-11-12 23:25:57,310 | INFO     | Columns: 27
 2026-11-12 23:25:57,311 | INFO     | Missing coordinates: 2646
 2026-11-12 23:25:57,312 | INFO     | Articles with locations: 349
+2026-11-13 18:09:04,758 | INFO     | 
+=== Collection Pass 1/10 ===
+2026-11-13 18:09:04,758 | INFO     | Retry candidate limit: 30000
+2026-11-13 18:09:04,759 | INFO     | Collecting candidates...
+2026-11-13 18:19:55,475 | INFO     | Candidate collection completed in 0:10:51
+2026-11-13 18:19:55,478 | INFO     | Short articles available: 16,272
+2026-11-13 18:19:55,479 | INFO     | Medium articles available: 6,629
+2026-11-13 18:19:55,479 | INFO     | Long articles available: 619
+2026-11-13 18:19:55,480 | INFO     | Sampling 9000 short articles
+2026-11-13 18:19:55,480 | INFO     | Sampling 6629 medium articles
+2026-11-13 18:19:55,481 | INFO     | Sampling 619 long articles
+2026-11-13 18:19:55,491 | INFO     | Final sample size: 16,248
+2026-11-13 18:19:55,491 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-13 18:19:55,492 | INFO     | Downloading article text...
+2026-11-13 18:20:26,540 | INFO     | Downloaded 100/16,248
+2026-11-13 18:21:00,775 | INFO     | Downloaded 200/16,248
+2026-11-13 18:21:28,118 | INFO     | Downloaded 300/16,248
+2026-11-13 18:21:56,168 | INFO     | Rate limited for Miss Soweto. Waiting 4s
+2026-11-13 18:22:00,840 | INFO     | Downloaded 400/16,248
+2026-11-13 18:22:34,271 | INFO     | Downloaded 500/16,248
+2026-11-13 18:23:06,902 | INFO     | Downloaded 600/16,248
+2026-11-13 18:23:32,313 | INFO     | Downloaded 700/16,248
+2026-11-13 18:23:57,593 | INFO     | Rate limited for VCU Rams men's basketball, 1968–1979. Waiting 3s
+2026-11-13 18:24:12,218 | INFO     | Downloaded 800/16,248
+2026-11-13 18:24:40,403 | INFO     | Downloaded 900/16,248
+2026-11-13 18:25:06,730 | INFO     | Downloaded 1,000/16,248
+2026-11-13 18:25:32,423 | INFO     | Downloaded 1,100/16,248
+2026-11-13 18:25:50,880 | INFO     | Rate limited for Re Maldonado. Waiting 10s
+2026-11-13 18:26:08,138 | INFO     | Downloaded 1,200/16,248
+2026-11-13 18:26:40,478 | INFO     | Downloaded 1,300/16,248
+2026-11-13 18:26:59,217 | INFO     | Rate limited for Almy, Wyoming. Waiting 1s
+2026-11-13 18:27:07,314 | INFO     | Downloaded 1,400/16,248
+2026-11-13 18:27:34,663 | INFO     | Downloaded 1,500/16,248
+2026-11-13 18:27:56,116 | INFO     | Rate limited for Good Thinking Society. Waiting 4s
+2026-11-13 18:28:07,448 | INFO     | Downloaded 1,600/16,248
+2026-11-13 18:28:40,309 | INFO     | Downloaded 1,700/16,248
+2026-11-13 18:28:56,729 | INFO     | Rate limited for Fred R. Shapiro. Waiting 4s
+2026-11-13 18:29:11,852 | INFO     | Downloaded 1,800/16,248
+2026-11-13 18:29:43,390 | INFO     | Downloaded 1,900/16,248
+2026-11-13 18:30:08,408 | INFO     | Downloaded 2,000/16,248
+2026-11-13 18:30:42,675 | INFO     | Downloaded 2,100/16,248
+2026-11-13 18:31:10,635 | INFO     | Downloaded 2,200/16,248
+2026-11-13 18:31:45,675 | INFO     | Downloaded 2,300/16,248
+2026-11-13 18:32:18,091 | INFO     | Downloaded 2,400/16,248
+2026-11-13 18:32:45,566 | INFO     | Downloaded 2,500/16,248
+2026-11-13 18:33:15,421 | INFO     | Downloaded 2,600/16,248
+2026-11-13 18:33:45,196 | INFO     | Downloaded 2,700/16,248
+2026-11-13 18:33:58,737 | INFO     | Rate limited for J. P. Souzalin. Waiting 2s
+2026-11-13 18:34:14,560 | INFO     | Downloaded 2,800/16,248
+2026-11-13 18:34:41,223 | INFO     | Downloaded 2,900/16,248
+2026-11-13 18:34:53,577 | INFO     | Rate limited for 2006 World Junior Championships in Athletics – Men's 200 metres. Waiting 7s
+2026-11-13 18:35:16,845 | INFO     | Downloaded 3,000/16,248
+2026-11-13 18:35:46,631 | INFO     | Downloaded 3,100/16,248
+2026-11-13 18:35:57,361 | INFO     | Rate limited for Dayr al-Hawa. Waiting 3s
+2026-11-13 18:36:16,777 | INFO     | Downloaded 3,200/16,248
+2026-11-13 18:36:48,536 | INFO     | Downloaded 3,300/16,248
+2026-11-13 18:36:58,897 | INFO     | Rate limited for August Maturo. Waiting 2s
+2026-11-13 18:37:19,393 | INFO     | Downloaded 3,400/16,248
+2026-11-13 18:37:51,848 | INFO     | Downloaded 3,500/16,248
+2026-11-13 18:38:22,034 | INFO     | Downloaded 3,600/16,248
+2026-11-13 18:38:52,790 | INFO     | Downloaded 3,700/16,248
+2026-11-13 18:39:20,846 | INFO     | Downloaded 3,800/16,248
+2026-11-13 18:39:47,492 | INFO     | Downloaded 3,900/16,248
+2026-11-13 18:39:55,278 | INFO     | Rate limited for UEFA Euro 2028 final. Waiting 5s
+2026-11-13 18:40:23,395 | INFO     | Downloaded 4,000/16,248
+2026-11-13 18:40:52,567 | INFO     | Downloaded 4,100/16,248
+2026-11-13 18:40:59,383 | INFO     | Rate limited for Blue Guitar (Celeste Buckingham song). Waiting 1s
+2026-11-13 18:41:21,696 | INFO     | Downloaded 4,200/16,248
+2026-11-13 18:41:54,908 | INFO     | Downloaded 4,300/16,248
+2026-11-13 18:42:27,151 | INFO     | Downloaded 4,400/16,248
+2026-11-13 18:42:56,420 | INFO     | Downloaded 4,500/16,248
+2026-11-13 18:42:58,991 | INFO     | Rate limited for Hyboserica sipeki. Waiting 1s
+2026-11-13 18:43:24,686 | INFO     | Downloaded 4,600/16,248
+2026-11-13 18:43:54,986 | INFO     | Downloaded 4,700/16,248
+2026-11-13 18:43:57,516 | INFO     | Rate limited for Demidovo, Sheksninsky District, Vologda Oblast. Waiting 3s
+2026-11-13 18:44:28,928 | INFO     | Downloaded 4,800/16,248
+2026-11-13 18:44:58,068 | INFO     | Downloaded 4,900/16,248
+2026-11-13 18:45:24,150 | INFO     | Downloaded 5,000/16,248
+2026-11-13 18:45:56,744 | INFO     | Downloaded 5,100/16,248
+2026-11-13 18:45:57,949 | INFO     | Rate limited for Glen Campbell videography. Waiting 3s
+2026-11-13 18:46:28,960 | INFO     | Downloaded 5,200/16,248
+2026-11-13 18:47:01,108 | INFO     | Downloaded 5,300/16,248
+2026-11-13 18:47:30,879 | INFO     | Downloaded 5,400/16,248
+2026-11-13 18:47:59,022 | INFO     | Rate limited for Kenichi Horie. Waiting 1s
+2026-11-13 18:48:00,885 | INFO     | Downloaded 5,500/16,248
+2026-11-13 18:48:33,677 | INFO     | Downloaded 5,600/16,248
+2026-11-13 18:49:02,389 | INFO     | Downloaded 5,700/16,248
+2026-11-13 18:49:31,044 | INFO     | Downloaded 5,800/16,248
+2026-11-13 18:49:57,865 | INFO     | Rate limited for Kalinga Navada. Waiting 3s
+2026-11-13 18:50:04,552 | INFO     | Downloaded 5,900/16,248
+2026-11-13 18:50:34,764 | INFO     | Downloaded 6,000/16,248
+2026-11-13 18:50:57,712 | INFO     | Rate limited for Andrew Thompson (priest). Waiting 3s
+2026-11-13 18:51:04,468 | INFO     | Downloaded 6,100/16,248
+2026-11-13 18:51:34,529 | INFO     | Downloaded 6,200/16,248
+2026-11-13 18:51:56,910 | INFO     | Rate limited for Permanent System radar stations. Waiting 4s
+2026-11-13 18:52:03,815 | INFO     | Downloaded 6,300/16,248
+2026-11-13 18:52:35,631 | INFO     | Downloaded 6,400/16,248
+2026-11-13 18:53:03,820 | INFO     | Downloaded 6,500/16,248
+2026-11-13 18:53:31,094 | INFO     | Downloaded 6,600/16,248
+2026-11-13 18:53:56,005 | INFO     | Rate limited for Volodymyr Temnytsky. Waiting 4s
+2026-11-13 18:54:07,980 | INFO     | Downloaded 6,700/16,248
+2026-11-13 18:54:33,142 | INFO     | Downloaded 6,800/16,248
+2026-11-13 18:54:55,578 | INFO     | Rate limited for Burgh Castle. Waiting 5s
+2026-11-13 18:55:04,798 | INFO     | Downloaded 6,900/16,248
+2026-11-13 18:55:32,177 | INFO     | Downloaded 7,000/16,248
+2026-11-13 18:55:56,985 | INFO     | Rate limited for Abdullah bin Rashid Al Mualla. Waiting 4s
+2026-11-13 18:56:06,918 | INFO     | Downloaded 7,100/16,248
+2026-11-13 18:56:33,107 | INFO     | Downloaded 7,200/16,248
+2026-11-13 18:56:54,704 | INFO     | Rate limited for Shorty Sherock. Waiting 6s
+2026-11-13 18:57:05,977 | INFO     | Downloaded 7,300/16,248
+2026-11-13 18:57:36,469 | INFO     | Downloaded 7,400/16,248
+2026-11-13 18:58:08,435 | INFO     | Downloaded 7,500/16,248
+2026-11-13 18:58:32,343 | INFO     | Downloaded 7,600/16,248
+2026-11-13 18:58:55,114 | INFO     | Rate limited for Solarplicity. Waiting 5s
+2026-11-13 18:59:08,473 | INFO     | Downloaded 7,700/16,248
+2026-11-13 18:59:35,933 | INFO     | Downloaded 7,800/16,248
+2026-11-13 18:59:56,841 | INFO     | Rate limited for Squirrel Seeks Chipmunk. Waiting 4s
+2026-11-13 19:00:07,918 | INFO     | Downloaded 7,900/16,248
+2026-11-13 19:00:44,281 | INFO     | Downloaded 8,000/16,248
+2026-11-13 19:01:18,750 | INFO     | Downloaded 8,100/16,248
+2026-11-13 19:01:51,406 | INFO     | Downloaded 8,200/16,248
+2026-11-13 19:02:22,158 | INFO     | Downloaded 8,300/16,248
+2026-11-13 19:02:52,417 | INFO     | Downloaded 8,400/16,248
+2026-11-13 19:02:58,893 | INFO     | Rate limited for Regis Toomey. Waiting 2s
+2026-11-13 19:03:22,134 | INFO     | Downloaded 8,500/16,248
+2026-11-13 19:03:54,569 | INFO     | Downloaded 8,600/16,248
+2026-11-13 19:04:26,046 | INFO     | Downloaded 8,700/16,248
+2026-11-13 19:04:55,877 | INFO     | Downloaded 8,800/16,248
+2026-11-13 19:04:59,236 | INFO     | Rate limited for Chrysler Airflow (2027). Waiting 1s
+2026-11-13 19:05:31,403 | INFO     | Downloaded 8,900/16,248
+2026-11-13 19:06:00,134 | INFO     | Downloaded 9,000/16,248
+2026-11-13 19:06:31,101 | INFO     | Downloaded 9,100/16,248
+2026-11-13 19:07:06,431 | INFO     | Downloaded 9,200/16,248
+2026-11-13 19:07:36,995 | INFO     | Downloaded 9,300/16,248
+2026-11-13 19:08:09,096 | INFO     | Downloaded 9,400/16,248
+2026-11-13 19:08:37,254 | INFO     | Downloaded 9,500/16,248
+2026-11-13 19:09:11,349 | INFO     | Downloaded 9,600/16,248
+2026-11-13 19:09:47,718 | INFO     | Downloaded 9,700/16,248
+2026-11-13 19:10:22,388 | INFO     | Downloaded 9,800/16,248
+2026-11-13 19:11:01,055 | INFO     | Downloaded 9,900/16,248
+2026-11-13 19:11:35,284 | INFO     | Downloaded 10,000/16,248
+2026-11-13 19:12:07,625 | INFO     | Downloaded 10,100/16,248
+2026-11-13 19:12:37,045 | INFO     | Downloaded 10,200/16,248
+2026-11-13 19:13:10,878 | INFO     | Downloaded 10,300/16,248
+2026-11-13 19:13:38,119 | INFO     | Downloaded 10,400/16,248
+2026-11-13 19:13:57,638 | INFO     | Rate limited for Rami Jarrah. Waiting 3s
+2026-11-13 19:14:10,842 | INFO     | Downloaded 10,500/16,248
+2026-11-13 19:14:51,494 | INFO     | Downloaded 10,600/16,248
+2026-11-13 19:15:28,201 | INFO     | Downloaded 10,700/16,248
+2026-11-13 19:16:00,776 | INFO     | Downloaded 10,800/16,248
+2026-11-13 19:16:31,262 | INFO     | Downloaded 10,900/16,248
+2026-11-13 19:17:02,818 | INFO     | Downloaded 11,000/16,248
+2026-11-13 19:17:41,557 | INFO     | Downloaded 11,100/16,248
+2026-11-13 19:18:16,916 | INFO     | Downloaded 11,200/16,248
+2026-11-13 19:18:47,565 | INFO     | Downloaded 11,300/16,248
+2026-11-13 19:19:17,028 | INFO     | Downloaded 11,400/16,248
+2026-11-13 19:19:51,570 | INFO     | Downloaded 11,500/16,248
+2026-11-13 19:20:22,832 | INFO     | Downloaded 11,600/16,248
+2026-11-13 19:20:56,374 | INFO     | Downloaded 11,700/16,248
+2026-11-13 19:21:28,931 | INFO     | Downloaded 11,800/16,248
+2026-11-13 19:22:00,181 | INFO     | Downloaded 11,900/16,248
+2026-11-13 19:22:38,279 | INFO     | Downloaded 12,000/16,248
+2026-11-13 19:23:12,905 | INFO     | Downloaded 12,100/16,248
+2026-11-13 19:23:48,088 | INFO     | Downloaded 12,200/16,248
+2026-11-13 19:24:21,871 | INFO     | Downloaded 12,300/16,248
+2026-11-13 19:24:55,438 | INFO     | Downloaded 12,400/16,248
+2026-11-13 19:25:33,330 | INFO     | Downloaded 12,500/16,248
+2026-11-13 19:26:03,743 | INFO     | Downloaded 12,600/16,248
+2026-11-13 19:26:37,593 | INFO     | Downloaded 12,700/16,248
+2026-11-13 19:27:14,461 | INFO     | Downloaded 12,800/16,248
+2026-11-13 19:27:52,086 | INFO     | Downloaded 12,900/16,248
+2026-11-13 19:28:26,510 | INFO     | Downloaded 13,000/16,248
+2026-11-13 19:28:59,736 | INFO     | Downloaded 13,100/16,248
+2026-11-13 19:29:32,863 | INFO     | Downloaded 13,200/16,248
+2026-11-13 19:30:03,666 | INFO     | Downloaded 13,300/16,248
+2026-11-13 19:30:32,958 | INFO     | Downloaded 13,400/16,248
+2026-11-13 19:31:09,503 | INFO     | Downloaded 13,500/16,248
+2026-11-13 19:31:43,336 | INFO     | Downloaded 13,600/16,248
+2026-11-13 19:32:16,006 | INFO     | Downloaded 13,700/16,248
+2026-11-13 19:32:53,948 | INFO     | Downloaded 13,800/16,248
+2026-11-13 19:33:28,681 | INFO     | Downloaded 13,900/16,248
+2026-11-13 19:34:02,581 | INFO     | Downloaded 14,000/16,248
+2026-11-13 19:34:38,120 | INFO     | Downloaded 14,100/16,248
+2026-11-13 19:35:11,589 | INFO     | Downloaded 14,200/16,248
+2026-11-13 19:35:47,794 | INFO     | Downloaded 14,300/16,248
+2026-11-13 19:36:22,619 | INFO     | Downloaded 14,400/16,248
+2026-11-13 19:36:59,509 | INFO     | Downloaded 14,500/16,248
+2026-11-13 19:37:34,820 | INFO     | Downloaded 14,600/16,248
+2026-11-13 19:38:13,558 | INFO     | Downloaded 14,700/16,248
+2026-11-13 19:38:49,069 | INFO     | Downloaded 14,800/16,248
+2026-11-13 19:39:24,693 | INFO     | Downloaded 14,900/16,248
+2026-11-13 19:40:01,909 | INFO     | Downloaded 15,000/16,248
+2026-11-13 19:40:30,245 | INFO     | Downloaded 15,100/16,248
+2026-11-13 19:41:08,240 | INFO     | Downloaded 15,200/16,248
+2026-11-13 19:41:45,523 | INFO     | Downloaded 15,300/16,248
+2026-11-13 19:42:22,003 | INFO     | Downloaded 15,400/16,248
+2026-11-13 19:43:05,297 | INFO     | Downloaded 15,500/16,248
+2026-11-13 19:43:41,591 | INFO     | Downloaded 15,600/16,248
+2026-11-13 19:44:21,006 | INFO     | Downloaded 15,700/16,248
+2026-11-13 19:44:53,111 | INFO     | Downloaded 15,800/16,248
+2026-11-13 19:45:32,302 | INFO     | Downloaded 15,900/16,248
+2026-11-13 19:46:05,793 | INFO     | Downloaded 16,000/16,248
+2026-11-13 19:46:42,610 | INFO     | Downloaded 16,100/16,248
+2026-11-13 19:47:20,463 | INFO     | Downloaded 16,200/16,248
+2026-11-13 19:47:35,205 | INFO     | Downloaded text for 16,248 of 16,248 articles
+2026-11-13 19:47:35,206 | INFO     | Failed downloads: 0
+2026-11-13 19:47:36,270 | INFO     | Text collection completed in 1:27:41
+2026-11-13 19:47:36,293 | INFO     | Removed 80 duplicates
+2026-11-13 19:47:36,294 | INFO     | Long precision: 219/619 (35.4%)
+2026-11-13 19:47:36,294 | INFO     | Actual long articles available: 218/3000
+2026-11-13 19:47:36,294 | WARNING  | Need 2782 more long articles. Retrying...
+2026-11-13 19:47:36,295 | INFO     | 
+=== Collection Pass 2/10 ===
+2026-11-13 19:47:36,295 | INFO     | Retry candidate limit: 278200
+2026-11-13 19:47:36,295 | INFO     | Collecting candidates...
+2026-11-13 21:28:10,286 | INFO     | Candidate collection completed in 1:40:34
+2026-11-13 21:28:10,303 | INFO     | Short articles available: 151,805
+2026-11-13 21:28:10,303 | INFO     | Medium articles available: 61,638
+2026-11-13 21:28:10,303 | INFO     | Long articles available: 5,361
+2026-11-13 21:28:10,304 | INFO     | Sampling 9000 short articles
+2026-11-13 21:28:10,304 | INFO     | Sampling 12000 medium articles
+2026-11-13 21:28:10,304 | INFO     | Sampling 5361 long articles
+2026-11-13 21:28:10,322 | INFO     | Final sample size: 26,361
+2026-11-13 21:28:10,323 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-13 21:28:10,323 | INFO     | Downloading article text...
+2026-11-13 21:28:48,585 | INFO     | Downloaded 100/26,361
+2026-11-13 21:29:26,404 | INFO     | Downloaded 200/26,361
+2026-11-13 21:30:07,590 | INFO     | Downloaded 300/26,361
+2026-11-13 21:30:45,587 | INFO     | Downloaded 400/26,361
+2026-11-13 21:31:21,618 | INFO     | Downloaded 500/26,361
+2026-11-13 21:32:02,443 | INFO     | Downloaded 600/26,361
+2026-11-13 21:32:40,433 | INFO     | Downloaded 700/26,361
+2026-11-13 21:33:19,849 | INFO     | Downloaded 800/26,361
+2026-11-13 21:34:00,537 | INFO     | Downloaded 900/26,361
+2026-11-13 21:34:50,471 | INFO     | Downloaded 1,000/26,361
+2026-11-13 21:35:28,666 | INFO     | Downloaded 1,100/26,361
+2026-11-13 21:36:10,923 | INFO     | Downloaded 1,200/26,361
+2026-11-13 21:36:51,152 | INFO     | Downloaded 1,300/26,361
+2026-11-13 21:37:31,646 | INFO     | Downloaded 1,400/26,361
+2026-11-13 21:38:11,508 | INFO     | Downloaded 1,500/26,361
+2026-11-13 21:38:49,836 | INFO     | Downloaded 1,600/26,361
+2026-11-13 21:39:29,077 | INFO     | Downloaded 1,700/26,361
+2026-11-13 21:40:04,009 | INFO     | Downloaded 1,800/26,361
+2026-11-13 21:40:41,641 | INFO     | Downloaded 1,900/26,361
+2026-11-13 21:41:23,978 | INFO     | Downloaded 2,000/26,361
+2026-11-13 21:42:02,455 | INFO     | Downloaded 2,100/26,361
+2026-11-13 21:42:45,138 | INFO     | Downloaded 2,200/26,361
+2026-11-13 21:43:17,663 | INFO     | Downloaded 2,300/26,361
+2026-11-13 21:44:02,837 | INFO     | Downloaded 2,400/26,361
+2026-11-13 21:44:42,569 | INFO     | Downloaded 2,500/26,361
+2026-11-13 21:45:26,168 | INFO     | Downloaded 2,600/26,361
+2026-11-13 21:46:03,968 | INFO     | Downloaded 2,700/26,361
+2026-11-13 21:46:43,576 | INFO     | Downloaded 2,800/26,361
+2026-11-13 21:47:12,156 | INFO     | Downloaded 2,900/26,361
+2026-11-13 21:47:50,306 | INFO     | Downloaded 3,000/26,361
+2026-11-13 21:48:29,271 | INFO     | Downloaded 3,100/26,361
+2026-11-13 21:49:08,491 | INFO     | Downloaded 3,200/26,361
+2026-11-13 21:49:51,592 | INFO     | Downloaded 3,300/26,361
+2026-11-13 21:50:31,111 | INFO     | Downloaded 3,400/26,361
+2026-11-13 21:51:08,715 | INFO     | Downloaded 3,500/26,361
+2026-11-13 21:51:49,915 | INFO     | Downloaded 3,600/26,361
+2026-11-13 21:52:32,585 | INFO     | Downloaded 3,700/26,361
+2026-11-13 21:53:11,317 | INFO     | Downloaded 3,800/26,361
+2026-11-13 21:53:53,404 | INFO     | Downloaded 3,900/26,361
+2026-11-13 21:54:30,663 | INFO     | Downloaded 4,000/26,361
+2026-11-13 21:55:12,606 | INFO     | Downloaded 4,100/26,361
+2026-11-13 21:55:49,919 | INFO     | Downloaded 4,200/26,361
+2026-11-13 21:56:23,789 | INFO     | Downloaded 4,300/26,361
+2026-11-13 21:57:10,561 | INFO     | Downloaded 4,400/26,361
+2026-11-13 21:57:22,748 | INFO     | No extract returned: International Bird Rescue
+2026-11-13 21:57:47,555 | INFO     | Downloaded 4,500/26,361
+2026-11-13 21:58:26,674 | INFO     | Downloaded 4,600/26,361
+2026-11-13 21:59:05,552 | INFO     | Downloaded 4,700/26,361
+2026-11-13 21:59:45,278 | INFO     | Downloaded 4,800/26,361
+2026-11-13 22:00:34,757 | INFO     | Downloaded 4,900/26,361
+2026-11-13 22:01:20,274 | INFO     | Downloaded 5,000/26,361
+2026-11-13 22:02:21,734 | INFO     | Downloaded 5,100/26,361
+2026-11-13 22:03:02,044 | INFO     | Downloaded 5,200/26,361
+2026-11-13 22:03:35,224 | INFO     | Downloaded 5,300/26,361
+2026-11-13 22:04:11,805 | INFO     | Downloaded 5,400/26,361
+2026-11-13 22:04:52,219 | INFO     | Downloaded 5,500/26,361
+2026-11-13 22:05:34,559 | INFO     | Downloaded 5,600/26,361
+2026-11-13 22:06:15,263 | INFO     | Downloaded 5,700/26,361
+2026-11-13 22:06:50,128 | INFO     | Downloaded 5,800/26,361
+2026-11-13 22:07:28,992 | INFO     | Downloaded 5,900/26,361
+2026-11-13 22:08:08,088 | INFO     | Downloaded 6,000/26,361
+2026-11-13 22:08:40,958 | INFO     | Downloaded 6,100/26,361
+2026-11-13 22:09:17,395 | INFO     | Downloaded 6,200/26,361
+2026-11-13 22:09:50,759 | INFO     | Downloaded 6,300/26,361
+2026-11-13 22:10:31,161 | INFO     | Downloaded 6,400/26,361
+2026-11-13 22:11:15,582 | INFO     | Downloaded 6,500/26,361
+2026-11-13 22:11:47,860 | INFO     | Downloaded 6,600/26,361
+2026-11-13 22:12:27,939 | INFO     | Downloaded 6,700/26,361
+2026-11-13 22:13:02,505 | INFO     | Downloaded 6,800/26,361
+2026-11-13 22:13:36,817 | INFO     | Downloaded 6,900/26,361
+2026-11-13 22:14:10,030 | INFO     | Downloaded 7,000/26,361
+2026-11-13 22:14:45,575 | INFO     | Downloaded 7,100/26,361
+2026-11-13 22:15:21,636 | INFO     | Downloaded 7,200/26,361
+2026-11-13 22:15:58,320 | INFO     | Downloaded 7,300/26,361
+2026-11-13 22:16:30,234 | INFO     | Downloaded 7,400/26,361
+2026-11-13 22:17:10,273 | INFO     | Downloaded 7,500/26,361
+2026-11-13 22:17:55,648 | INFO     | Downloaded 7,600/26,361
+2026-11-13 22:18:26,855 | INFO     | Downloaded 7,700/26,361
+2026-11-13 22:19:03,833 | INFO     | Downloaded 7,800/26,361
+2026-11-13 22:19:36,637 | INFO     | Downloaded 7,900/26,361
+2026-11-13 22:20:21,164 | INFO     | Downloaded 8,000/26,361
+2026-11-13 22:21:02,537 | INFO     | Downloaded 8,100/26,361
+2026-11-13 22:21:36,010 | INFO     | Downloaded 8,200/26,361
+2026-11-13 22:22:05,169 | INFO     | Downloaded 8,300/26,361
+2026-11-13 22:22:44,881 | INFO     | Downloaded 8,400/26,361
+2026-11-13 22:23:29,310 | INFO     | Downloaded 8,500/26,361
+2026-11-13 22:24:10,839 | INFO     | Downloaded 8,600/26,361
+2026-11-13 22:24:43,715 | INFO     | Downloaded 8,700/26,361
+2026-11-13 22:25:17,647 | INFO     | Downloaded 8,800/26,361
+2026-11-13 22:25:54,838 | INFO     | Downloaded 8,900/26,361
+2026-11-13 22:26:27,514 | INFO     | Downloaded 9,000/26,361
+2026-11-13 22:26:56,220 | INFO     | Downloaded 9,100/26,361
+2026-11-13 22:27:30,346 | INFO     | Downloaded 9,200/26,361
+2026-11-13 22:28:10,268 | INFO     | Downloaded 9,300/26,361
+2026-11-13 22:28:49,551 | INFO     | Downloaded 9,400/26,361
+2026-11-13 22:29:33,947 | INFO     | Downloaded 9,500/26,361
+2026-11-13 22:30:05,085 | INFO     | Downloaded 9,600/26,361
+2026-11-13 22:30:40,771 | INFO     | Downloaded 9,700/26,361
+2026-11-13 22:31:18,393 | INFO     | Downloaded 9,800/26,361
+2026-11-13 22:31:55,137 | INFO     | Downloaded 9,900/26,361
+2026-11-13 22:32:42,624 | INFO     | Downloaded 10,000/26,361
+2026-11-13 22:33:20,507 | INFO     | Downloaded 10,100/26,361
+2026-11-13 22:34:01,346 | INFO     | Downloaded 10,200/26,361
+2026-11-13 22:34:42,441 | INFO     | Downloaded 10,300/26,361
+2026-11-13 22:35:15,335 | INFO     | Downloaded 10,400/26,361
+2026-11-13 22:35:53,209 | INFO     | Downloaded 10,500/26,361
+2026-11-13 22:36:26,434 | INFO     | Downloaded 10,600/26,361
+2026-11-13 22:37:03,865 | INFO     | Downloaded 10,700/26,361
+2026-11-13 22:37:46,484 | INFO     | Downloaded 10,800/26,361
+2026-11-13 22:38:28,963 | INFO     | Downloaded 10,900/26,361
+2026-11-13 22:39:03,674 | INFO     | Downloaded 11,000/26,361
+2026-11-13 22:39:39,380 | INFO     | Downloaded 11,100/26,361
+2026-11-13 22:40:22,271 | INFO     | Downloaded 11,200/26,361
+2026-11-13 22:41:07,369 | INFO     | Downloaded 11,300/26,361
+2026-11-13 22:41:41,265 | INFO     | Downloaded 11,400/26,361
+2026-11-13 22:42:18,138 | INFO     | Downloaded 11,500/26,361
+2026-11-13 22:42:58,399 | INFO     | Downloaded 11,600/26,361
+2026-11-13 22:43:36,230 | INFO     | Downloaded 11,700/26,361
+2026-11-13 22:44:13,419 | INFO     | Downloaded 11,800/26,361
+2026-11-13 22:44:55,799 | INFO     | Downloaded 11,900/26,361
+2026-11-13 22:45:32,438 | INFO     | Downloaded 12,000/26,361
+2026-11-13 22:46:18,726 | INFO     | Downloaded 12,100/26,361
+2026-11-13 22:46:54,937 | INFO     | Downloaded 12,200/26,361
+2026-11-13 22:47:38,310 | INFO     | Downloaded 12,300/26,361
+2026-11-13 22:48:18,732 | INFO     | Downloaded 12,400/26,361
+2026-11-13 22:48:53,833 | INFO     | Downloaded 12,500/26,361
+2026-11-13 22:49:29,753 | INFO     | Downloaded 12,600/26,361
+2026-11-13 22:50:12,472 | INFO     | Downloaded 12,700/26,361
+2026-11-13 22:50:47,080 | INFO     | Downloaded 12,800/26,361
+2026-11-13 22:51:32,960 | INFO     | Downloaded 12,900/26,361
+2026-11-13 22:52:23,661 | INFO     | Downloaded 13,000/26,361
+2026-11-13 22:52:59,619 | INFO     | Downloaded 13,100/26,361
+2026-11-13 22:53:33,045 | INFO     | Downloaded 13,200/26,361
+2026-11-13 22:54:13,859 | INFO     | Downloaded 13,300/26,361
+2026-11-13 22:54:50,720 | INFO     | Downloaded 13,400/26,361
+2026-11-13 22:55:21,465 | INFO     | Downloaded 13,500/26,361
+2026-11-13 22:55:56,337 | INFO     | Downloaded 13,600/26,361
+2026-11-13 22:56:32,550 | INFO     | Downloaded 13,700/26,361
+2026-11-13 22:57:05,229 | INFO     | Downloaded 13,800/26,361
+2026-11-13 22:57:48,553 | INFO     | Downloaded 13,900/26,361
+2026-11-13 22:58:27,711 | INFO     | Downloaded 14,000/26,361
+2026-11-13 22:59:03,695 | INFO     | Downloaded 14,100/26,361
+2026-11-13 22:59:43,807 | INFO     | Downloaded 14,200/26,361
+2026-11-13 23:00:19,771 | INFO     | Downloaded 14,300/26,361
+2026-11-13 23:00:57,810 | INFO     | Downloaded 14,400/26,361
+2026-11-13 23:01:50,340 | INFO     | Downloaded 14,500/26,361
+2026-11-13 23:02:21,711 | INFO     | Downloaded 14,600/26,361
+2026-11-13 23:02:57,414 | INFO     | Downloaded 14,700/26,361
+2026-11-13 23:03:31,605 | INFO     | Downloaded 14,800/26,361
+2026-11-13 23:04:09,663 | INFO     | Downloaded 14,900/26,361
+2026-11-13 23:04:47,656 | INFO     | Downloaded 15,000/26,361
+2026-11-13 23:05:21,488 | INFO     | Downloaded 15,100/26,361
+2026-11-13 23:05:55,571 | INFO     | Downloaded 15,200/26,361
+2026-11-13 23:06:27,502 | INFO     | Downloaded 15,300/26,361
+2026-11-13 23:07:02,686 | INFO     | Downloaded 15,400/26,361
+2026-11-13 23:07:38,816 | INFO     | Downloaded 15,500/26,361
+2026-11-13 23:08:20,068 | INFO     | Downloaded 15,600/26,361
+2026-11-13 23:08:52,505 | INFO     | Downloaded 15,700/26,361
+2026-11-13 23:09:22,981 | INFO     | Downloaded 15,800/26,361
+2026-11-13 23:09:59,263 | INFO     | Downloaded 15,900/26,361
+2026-11-13 23:10:35,845 | INFO     | Downloaded 16,000/26,361
+2026-11-13 23:11:07,465 | INFO     | Downloaded 16,100/26,361
+2026-11-13 23:11:42,977 | INFO     | Downloaded 16,200/26,361
+2026-11-13 23:12:17,986 | INFO     | Downloaded 16,300/26,361
+2026-11-13 23:12:51,707 | INFO     | Downloaded 16,400/26,361
+2026-11-13 23:13:23,677 | INFO     | Downloaded 16,500/26,361
+2026-11-13 23:14:05,147 | INFO     | Downloaded 16,600/26,361
+2026-11-13 23:14:39,934 | INFO     | Downloaded 16,700/26,361
+2026-11-13 23:15:14,150 | INFO     | Downloaded 16,800/26,361
+2026-11-13 23:15:54,925 | INFO     | Downloaded 16,900/26,361
+2026-11-13 23:16:33,125 | INFO     | Downloaded 17,000/26,361
+2026-11-13 23:17:06,440 | INFO     | Downloaded 17,100/26,361
+2026-11-13 23:17:46,793 | INFO     | Downloaded 17,200/26,361
+2026-11-13 23:18:22,257 | INFO     | Downloaded 17,300/26,361
+2026-11-13 23:18:53,977 | INFO     | Downloaded 17,400/26,361
+2026-11-13 23:19:35,783 | INFO     | Downloaded 17,500/26,361
+2026-11-13 23:20:11,986 | INFO     | Downloaded 17,600/26,361
+2026-11-13 23:20:50,129 | INFO     | Downloaded 17,700/26,361
+2026-11-13 23:21:23,069 | INFO     | Downloaded 17,800/26,361
+2026-11-13 23:21:55,299 | INFO     | Downloaded 17,900/26,361
+2026-11-13 23:22:32,779 | INFO     | Downloaded 18,000/26,361
+2026-11-13 23:23:14,416 | INFO     | Downloaded 18,100/26,361
+2026-11-13 23:23:49,984 | INFO     | Downloaded 18,200/26,361
+2026-11-13 23:24:37,753 | INFO     | Downloaded 18,300/26,361
+2026-11-13 23:25:11,184 | INFO     | Downloaded 18,400/26,361
+2026-11-13 23:25:47,739 | INFO     | Downloaded 18,500/26,361
+2026-11-13 23:26:21,999 | INFO     | Downloaded 18,600/26,361
+2026-11-13 23:26:59,245 | INFO     | Downloaded 18,700/26,361
+2026-11-13 23:27:31,018 | INFO     | Downloaded 18,800/26,361
+2026-11-13 23:28:04,214 | INFO     | Downloaded 18,900/26,361
+2026-11-13 23:28:37,694 | INFO     | Downloaded 19,000/26,361
+2026-11-13 23:29:17,200 | INFO     | Downloaded 19,100/26,361
+2026-11-13 23:29:52,572 | INFO     | Downloaded 19,200/26,361
+2026-11-13 23:30:21,679 | INFO     | Downloaded 19,300/26,361
+2026-11-13 23:30:53,708 | INFO     | Downloaded 19,400/26,361
+2026-11-13 23:31:29,826 | INFO     | Downloaded 19,500/26,361
+2026-11-13 23:32:05,513 | INFO     | Downloaded 19,600/26,361
+2026-11-13 23:32:41,382 | INFO     | Downloaded 19,700/26,361
+2026-11-13 23:33:09,312 | INFO     | Downloaded 19,800/26,361
+2026-11-13 23:33:51,901 | INFO     | Downloaded 19,900/26,361
+2026-11-13 23:34:30,338 | INFO     | Downloaded 20,000/26,361
+2026-11-13 23:35:02,803 | INFO     | Downloaded 20,100/26,361
+2026-11-13 23:35:36,855 | INFO     | Downloaded 20,200/26,361
+2026-11-13 23:36:10,910 | INFO     | Downloaded 20,300/26,361
+2026-11-13 23:36:44,939 | INFO     | Downloaded 20,400/26,361
+2026-11-13 23:37:19,842 | INFO     | Downloaded 20,500/26,361
+2026-11-13 23:37:52,216 | INFO     | Downloaded 20,600/26,361
+2026-11-13 23:38:21,340 | INFO     | Downloaded 20,700/26,361
+2026-11-13 23:38:58,085 | INFO     | Downloaded 20,800/26,361
+2026-11-13 23:39:25,803 | INFO     | Downloaded 20,900/26,361
+2026-11-13 23:39:57,450 | INFO     | Downloaded 21,000/26,361
+2026-11-13 23:40:33,548 | INFO     | Downloaded 21,100/26,361
+2026-11-13 23:41:08,202 | INFO     | Downloaded 21,200/26,361
+2026-11-13 23:41:50,994 | INFO     | Downloaded 21,300/26,361
+2026-11-13 23:42:23,830 | INFO     | Downloaded 21,400/26,361
+2026-11-13 23:43:01,093 | INFO     | Downloaded 21,500/26,361
+2026-11-13 23:43:33,126 | INFO     | Downloaded 21,600/26,361
+2026-11-13 23:44:05,946 | INFO     | Downloaded 21,700/26,361
+2026-11-13 23:44:34,564 | INFO     | Downloaded 21,800/26,361
+2026-11-13 23:45:16,377 | INFO     | Downloaded 21,900/26,361
+2026-11-13 23:45:51,568 | INFO     | Downloaded 22,000/26,361
+2026-11-13 23:46:28,412 | INFO     | Downloaded 22,100/26,361
+2026-11-13 23:47:05,869 | INFO     | Downloaded 22,200/26,361
+2026-11-13 23:47:38,772 | INFO     | Downloaded 22,300/26,361
+2026-11-13 23:48:17,499 | INFO     | Downloaded 22,400/26,361
+2026-11-13 23:48:52,735 | INFO     | Downloaded 22,500/26,361
+2026-11-13 23:49:27,074 | INFO     | Downloaded 22,600/26,361
+2026-11-13 23:49:59,809 | INFO     | Downloaded 22,700/26,361
+2026-11-13 23:50:30,862 | INFO     | Downloaded 22,800/26,361
+2026-11-13 23:51:07,663 | INFO     | Downloaded 22,900/26,361
+2026-11-13 23:51:43,153 | INFO     | Downloaded 23,000/26,361
+2026-11-13 23:52:22,730 | INFO     | Downloaded 23,100/26,361
+2026-11-13 23:52:58,743 | INFO     | Downloaded 23,200/26,361
+2026-11-13 23:53:36,706 | INFO     | Downloaded 23,300/26,361
+2026-11-13 23:54:11,394 | INFO     | Downloaded 23,400/26,361
+2026-11-13 23:54:47,373 | INFO     | Downloaded 23,500/26,361
+2026-11-13 23:55:19,874 | INFO     | Downloaded 23,600/26,361
+2026-11-13 23:55:57,994 | INFO     | Downloaded 23,700/26,361
+2026-11-13 23:56:37,520 | INFO     | Downloaded 23,800/26,361
+2026-11-13 23:57:14,278 | INFO     | Downloaded 23,900/26,361
+2026-11-13 23:57:50,018 | INFO     | Downloaded 24,000/26,361
+2026-11-13 23:58:30,781 | INFO     | Downloaded 24,100/26,361
+2026-11-13 23:59:01,860 | INFO     | Downloaded 24,200/26,361
+2026-11-13 23:59:34,630 | INFO     | Downloaded 24,300/26,361
+2026-11-14 00:00:15,744 | INFO     | Downloaded 24,400/26,361
+2026-11-14 00:00:50,510 | INFO     | Downloaded 24,500/26,361
+2026-11-14 00:01:26,744 | INFO     | Downloaded 24,600/26,361
+2026-11-14 00:02:00,315 | INFO     | Downloaded 24,700/26,361
+2026-11-14 00:02:34,160 | INFO     | Downloaded 24,800/26,361
+2026-11-14 00:03:09,949 | INFO     | Downloaded 24,900/26,361
+2026-11-14 00:03:38,958 | INFO     | Downloaded 25,000/26,361
+2026-11-14 00:04:12,069 | INFO     | Downloaded 25,100/26,361
+2026-11-14 00:04:45,460 | INFO     | Downloaded 25,200/26,361
+2026-11-14 00:05:20,119 | INFO     | Downloaded 25,300/26,361
+2026-11-14 00:05:53,014 | INFO     | Downloaded 25,400/26,361
+2026-11-14 00:06:30,803 | INFO     | Downloaded 25,500/26,361
+2026-11-14 00:07:04,776 | INFO     | Downloaded 25,600/26,361
+2026-11-14 00:07:36,652 | INFO     | Downloaded 25,700/26,361
+2026-11-14 00:08:12,213 | INFO     | Downloaded 25,800/26,361
+2026-11-14 00:08:43,400 | INFO     | Downloaded 25,900/26,361
+2026-11-14 00:09:16,152 | INFO     | Downloaded 26,000/26,361
+2026-11-14 00:09:50,250 | INFO     | Downloaded 26,100/26,361
+2026-11-14 00:10:29,562 | INFO     | Downloaded 26,200/26,361
+2026-11-14 00:10:59,712 | INFO     | Downloaded 26,300/26,361
+2026-11-14 00:11:20,484 | INFO     | Downloaded text for 26,360 of 26,361 articles
+2026-11-14 00:11:20,484 | INFO     | Failed downloads: 1
+2026-11-14 00:11:23,648 | INFO     | Text collection completed in 2:43:13
+2026-11-14 00:11:23,808 | INFO     | Removed 237 duplicates
+2026-11-14 00:11:23,809 | INFO     | Long precision: 1936/5361 (36.1%)
+2026-11-14 00:11:23,809 | INFO     | Actual long articles available: 2103/3000
+2026-11-14 00:11:23,810 | WARNING  | Need 897 more long articles. Retrying...
+2026-11-14 00:11:23,810 | INFO     | 
+=== Collection Pass 3/10 ===
+2026-11-14 00:11:23,810 | INFO     | Retry candidate limit: 89700
+2026-11-14 00:11:23,810 | INFO     | Collecting candidates...
+2026-11-14 00:43:48,335 | INFO     | Candidate collection completed in 0:32:25
+2026-11-14 00:43:48,341 | INFO     | Short articles available: 48,828
+2026-11-14 00:43:48,341 | INFO     | Medium articles available: 19,716
+2026-11-14 00:43:48,341 | INFO     | Long articles available: 1,780
+2026-11-14 00:43:48,341 | INFO     | Sampling 9000 short articles
+2026-11-14 00:43:48,341 | INFO     | Sampling 12000 medium articles
+2026-11-14 00:43:48,342 | INFO     | Sampling 1780 long articles
+2026-11-14 00:43:48,348 | INFO     | Final sample size: 22,780
+2026-11-14 00:43:48,348 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-14 00:43:48,348 | INFO     | Downloading article text...
+2026-11-14 00:44:20,034 | INFO     | Downloaded 100/22,780
+2026-11-14 00:44:54,604 | INFO     | Downloaded 200/22,780
+2026-11-14 00:45:24,718 | INFO     | Downloaded 300/22,780
+2026-11-14 00:45:56,318 | INFO     | Downloaded 400/22,780
+2026-11-14 00:46:32,051 | INFO     | Downloaded 500/22,780
+2026-11-14 00:47:09,513 | INFO     | Downloaded 600/22,780
+2026-11-14 00:47:45,405 | INFO     | Downloaded 700/22,780
+2026-11-14 00:48:18,019 | INFO     | Downloaded 800/22,780
+2026-11-14 00:48:51,184 | INFO     | Downloaded 900/22,780
+2026-11-14 00:49:18,536 | INFO     | Downloaded 1,000/22,780
+2026-11-14 00:49:54,170 | INFO     | Downloaded 1,100/22,780
+2026-11-14 00:50:23,741 | INFO     | Downloaded 1,200/22,780
+2026-11-14 00:50:56,830 | INFO     | Downloaded 1,300/22,780
+2026-11-14 00:51:28,395 | INFO     | Downloaded 1,400/22,780
+2026-11-14 00:51:58,302 | INFO     | Downloaded 1,500/22,780
+2026-11-14 00:52:38,181 | INFO     | Downloaded 1,600/22,780
+2026-11-14 00:53:15,078 | INFO     | Downloaded 1,700/22,780
+2026-11-14 00:53:50,830 | INFO     | Downloaded 1,800/22,780
+2026-11-14 00:54:23,269 | INFO     | Downloaded 1,900/22,780
+2026-11-14 00:54:56,880 | INFO     | Downloaded 2,000/22,780
+2026-11-14 00:55:29,261 | INFO     | Downloaded 2,100/22,780
+2026-11-14 00:56:04,757 | INFO     | Downloaded 2,200/22,780
+2026-11-14 00:56:41,845 | INFO     | Downloaded 2,300/22,780
+2026-11-14 00:57:17,489 | INFO     | Downloaded 2,400/22,780
+2026-11-14 00:57:50,198 | INFO     | Downloaded 2,500/22,780
+2026-11-14 00:58:23,756 | INFO     | Downloaded 2,600/22,780
+2026-11-14 00:58:55,518 | INFO     | Downloaded 2,700/22,780
+2026-11-14 00:59:31,989 | INFO     | Downloaded 2,800/22,780
+2026-11-14 01:00:07,474 | INFO     | Downloaded 2,900/22,780
+2026-11-14 01:00:35,171 | INFO     | Downloaded 3,000/22,780
+2026-11-14 01:01:09,402 | INFO     | Downloaded 3,100/22,780
+2026-11-14 01:01:50,156 | INFO     | Downloaded 3,200/22,780
+2026-11-14 01:02:19,480 | INFO     | Downloaded 3,300/22,780
+2026-11-14 01:02:49,778 | INFO     | Downloaded 3,400/22,780
+2026-11-14 01:03:22,576 | INFO     | Downloaded 3,500/22,780
+2026-11-14 01:03:56,190 | INFO     | Downloaded 3,600/22,780
+2026-11-14 01:04:33,287 | INFO     | Downloaded 3,700/22,780
+2026-11-14 01:05:07,051 | INFO     | Downloaded 3,800/22,780
+2026-11-14 01:05:42,378 | INFO     | Downloaded 3,900/22,780
+2026-11-14 01:06:13,062 | INFO     | Downloaded 4,000/22,780
+2026-11-14 01:06:45,805 | INFO     | Downloaded 4,100/22,780
+2026-11-14 01:07:18,006 | INFO     | Downloaded 4,200/22,780
+2026-11-14 01:07:49,138 | INFO     | Downloaded 4,300/22,780
+2026-11-14 01:08:20,871 | INFO     | Downloaded 4,400/22,780
+2026-11-14 01:08:51,360 | INFO     | Downloaded 4,500/22,780
+2026-11-14 01:09:26,731 | INFO     | Downloaded 4,600/22,780
+2026-11-14 01:10:00,696 | INFO     | Downloaded 4,700/22,780
+2026-11-14 01:10:29,685 | INFO     | Downloaded 4,800/22,780
+2026-11-14 01:11:03,513 | INFO     | Downloaded 4,900/22,780
+2026-11-14 01:11:37,296 | INFO     | Downloaded 5,000/22,780
+2026-11-14 01:12:12,002 | INFO     | Downloaded 5,100/22,780
+2026-11-14 01:12:48,744 | INFO     | Downloaded 5,200/22,780
+2026-11-14 01:13:20,136 | INFO     | Downloaded 5,300/22,780
+2026-11-14 01:13:50,237 | INFO     | Downloaded 5,400/22,780
+2026-11-14 01:14:18,748 | INFO     | Downloaded 5,500/22,780
+2026-11-14 01:14:58,567 | INFO     | Downloaded 5,600/22,780
+2026-11-14 01:15:31,052 | INFO     | Downloaded 5,700/22,780
+2026-11-14 01:16:04,254 | INFO     | Downloaded 5,800/22,780
+2026-11-14 01:16:40,870 | INFO     | Downloaded 5,900/22,780
+2026-11-14 01:17:15,924 | INFO     | Downloaded 6,000/22,780
+2026-11-14 01:17:45,668 | INFO     | Downloaded 6,100/22,780
+2026-11-14 01:18:19,843 | INFO     | Downloaded 6,200/22,780
+2026-11-14 01:18:51,113 | INFO     | Downloaded 6,300/22,780
+2026-11-14 01:19:23,267 | INFO     | Downloaded 6,400/22,780
+2026-11-14 01:19:55,476 | INFO     | Downloaded 6,500/22,780
+2026-11-14 01:20:25,402 | INFO     | Downloaded 6,600/22,780
+2026-11-14 01:20:56,670 | INFO     | Downloaded 6,700/22,780
+2026-11-14 01:20:59,462 | INFO     | Rate limited for Alwyn MacArchill. Waiting 1s
+2026-11-14 01:21:28,946 | INFO     | Downloaded 6,800/22,780
+2026-11-14 01:22:00,811 | INFO     | Downloaded 6,900/22,780
+2026-11-14 01:22:32,970 | INFO     | Downloaded 7,000/22,780
+2026-11-14 01:23:05,988 | INFO     | Downloaded 7,100/22,780
+2026-11-14 01:23:37,387 | INFO     | Downloaded 7,200/22,780
+2026-11-14 01:24:09,371 | INFO     | Downloaded 7,300/22,780
+2026-11-14 01:24:48,676 | INFO     | Downloaded 7,400/22,780
+2026-11-14 01:25:16,154 | INFO     | Downloaded 7,500/22,780
+2026-11-14 01:25:46,504 | INFO     | Downloaded 7,600/22,780
+2026-11-14 01:26:20,090 | INFO     | Downloaded 7,700/22,780
+2026-11-14 01:26:48,573 | INFO     | Downloaded 7,800/22,780
+2026-11-14 01:27:21,374 | INFO     | Downloaded 7,900/22,780
+2026-11-14 01:27:51,111 | INFO     | Downloaded 8,000/22,780
+2026-11-14 01:28:19,649 | INFO     | Downloaded 8,100/22,780
+2026-11-14 01:28:51,746 | INFO     | Downloaded 8,200/22,780
+2026-11-14 01:29:25,327 | INFO     | Downloaded 8,300/22,780
+2026-11-14 01:29:57,679 | INFO     | Downloaded 8,400/22,780
+2026-11-14 01:30:28,910 | INFO     | Downloaded 8,500/22,780
+2026-11-14 01:30:58,549 | INFO     | Downloaded 8,600/22,780
+2026-11-14 01:31:29,413 | INFO     | Downloaded 8,700/22,780
+2026-11-14 01:32:03,481 | INFO     | Downloaded 8,800/22,780
+2026-11-14 01:32:33,822 | INFO     | Downloaded 8,900/22,780
+2026-11-14 01:33:06,887 | INFO     | Downloaded 9,000/22,780
+2026-11-14 01:33:46,900 | INFO     | Downloaded 9,100/22,780
+2026-11-14 01:34:19,045 | INFO     | Downloaded 9,200/22,780
+2026-11-14 01:34:51,946 | INFO     | Downloaded 9,300/22,780
+2026-11-14 01:35:20,739 | INFO     | Downloaded 9,400/22,780
+2026-11-14 01:35:52,666 | INFO     | Downloaded 9,500/22,780
+2026-11-14 01:36:28,496 | INFO     | Downloaded 9,600/22,780
+2026-11-14 01:37:04,384 | INFO     | Downloaded 9,700/22,780
+2026-11-14 01:37:40,838 | INFO     | Downloaded 9,800/22,780
+2026-11-14 01:38:11,391 | INFO     | Downloaded 9,900/22,780
+2026-11-14 01:38:45,448 | INFO     | Downloaded 10,000/22,780
+2026-11-14 01:39:22,719 | INFO     | Downloaded 10,100/22,780
+2026-11-14 01:39:47,177 | INFO     | Downloaded 10,200/22,780
+2026-11-14 01:39:57,870 | INFO     | Rate limited for Zymeworks. Waiting 3s
+2026-11-14 01:40:23,869 | INFO     | Downloaded 10,300/22,780
+2026-11-14 01:40:57,391 | INFO     | Downloaded 10,400/22,780
+2026-11-14 01:41:26,173 | INFO     | Downloaded 10,500/22,780
+2026-11-14 01:41:55,823 | INFO     | Downloaded 10,600/22,780
+2026-11-14 01:41:59,719 | INFO     | Rate limited for Ktrace. Waiting 1s
+2026-11-14 01:42:28,843 | INFO     | Downloaded 10,700/22,780
+2026-11-14 01:42:58,477 | INFO     | Downloaded 10,800/22,780
+2026-11-14 01:43:32,969 | INFO     | Downloaded 10,900/22,780
+2026-11-14 01:44:01,345 | INFO     | Downloaded 11,000/22,780
+2026-11-14 01:44:34,237 | INFO     | Downloaded 11,100/22,780
+2026-11-14 01:45:05,297 | INFO     | Downloaded 11,200/22,780
+2026-11-14 01:45:33,296 | INFO     | Downloaded 11,300/22,780
+2026-11-14 01:45:55,675 | INFO     | Rate limited for 1986 World Allround Speed Skating Championships. Waiting 5s
+2026-11-14 01:46:04,558 | INFO     | Downloaded 11,400/22,780
+2026-11-14 01:46:28,791 | INFO     | Downloaded 11,500/22,780
+2026-11-14 01:46:57,733 | INFO     | Rate limited for Proximus Skynet. Waiting 3s
+2026-11-14 01:47:06,058 | INFO     | Downloaded 11,600/22,780
+2026-11-14 01:47:34,720 | INFO     | Downloaded 11,700/22,780
+2026-11-14 01:48:03,852 | INFO     | Downloaded 11,800/22,780
+2026-11-14 01:48:34,616 | INFO     | Downloaded 11,900/22,780
+2026-11-14 01:49:04,618 | INFO     | Downloaded 12,000/22,780
+2026-11-14 01:49:38,430 | INFO     | Downloaded 12,100/22,780
+2026-11-14 01:50:09,577 | INFO     | Downloaded 12,200/22,780
+2026-11-14 01:50:39,709 | INFO     | Downloaded 12,300/22,780
+2026-11-14 01:50:57,570 | INFO     | Rate limited for Danny and the Counts. Waiting 3s
+2026-11-14 01:51:11,389 | INFO     | Downloaded 12,400/22,780
+2026-11-14 01:51:47,934 | INFO     | Downloaded 12,500/22,780
+2026-11-14 01:52:19,865 | INFO     | Downloaded 12,600/22,780
+2026-11-14 01:52:47,841 | INFO     | Downloaded 12,700/22,780
+2026-11-14 01:52:59,835 | INFO     | Rate limited for Granham's Moor Quarry. Waiting 1s
+2026-11-14 01:53:18,583 | INFO     | Downloaded 12,800/22,780
+2026-11-14 01:53:46,814 | INFO     | Downloaded 12,900/22,780
+2026-11-14 01:53:56,331 | INFO     | Rate limited for NuTech Digital. Waiting 4s
+2026-11-14 01:54:19,247 | INFO     | Downloaded 13,000/22,780
+2026-11-14 01:54:48,609 | INFO     | Downloaded 13,100/22,780
+2026-11-14 01:54:58,992 | INFO     | Rate limited for AIFV. Waiting 2s
+2026-11-14 01:55:22,213 | INFO     | Downloaded 13,200/22,780
+2026-11-14 01:55:55,241 | INFO     | Downloaded 13,300/22,780
+2026-11-14 01:56:27,369 | INFO     | Downloaded 13,400/22,780
+2026-11-14 01:56:56,814 | INFO     | Downloaded 13,500/22,780
+2026-11-14 01:57:33,921 | INFO     | Downloaded 13,600/22,780
+2026-11-14 01:58:05,817 | INFO     | Downloaded 13,700/22,780
+2026-11-14 01:58:33,146 | INFO     | Downloaded 13,800/22,780
+2026-11-14 01:59:05,334 | INFO     | Downloaded 13,900/22,780
+2026-11-14 01:59:35,134 | INFO     | Downloaded 14,000/22,780
+2026-11-14 02:00:06,867 | INFO     | Downloaded 14,100/22,780
+2026-11-14 02:00:48,216 | INFO     | Downloaded 14,200/22,780
+2026-11-14 02:01:24,376 | INFO     | Downloaded 14,300/22,780
+2026-11-14 02:01:55,042 | INFO     | Downloaded 14,400/22,780
+2026-11-14 02:02:24,661 | INFO     | Downloaded 14,500/22,780
+2026-11-14 02:02:57,289 | INFO     | Downloaded 14,600/22,780
+2026-11-14 02:03:23,630 | INFO     | Downloaded 14,700/22,780
+2026-11-14 02:03:59,018 | INFO     | Downloaded 14,800/22,780
+2026-11-14 02:04:39,889 | INFO     | Downloaded 14,900/22,780
+2026-11-14 02:05:26,993 | INFO     | Downloaded 15,000/22,780
+2026-11-14 02:06:10,073 | INFO     | Downloaded 15,100/22,780
+2026-11-14 02:06:57,092 | INFO     | Downloaded 15,200/22,780
+2026-11-14 02:07:47,056 | INFO     | Downloaded 15,300/22,780
+2026-11-14 02:08:25,102 | INFO     | Downloaded 15,400/22,780
+2026-11-14 02:09:08,237 | INFO     | Downloaded 15,500/22,780
+2026-11-14 02:09:51,119 | INFO     | Downloaded 15,600/22,780
+2026-11-14 02:10:41,502 | INFO     | Downloaded 15,700/22,780
+2026-11-14 02:11:30,305 | INFO     | Downloaded 15,800/22,780
+2026-11-14 02:12:17,676 | INFO     | Downloaded 15,900/22,780
+2026-11-14 02:12:59,066 | INFO     | Downloaded 16,000/22,780
+2026-11-14 02:13:42,070 | INFO     | Downloaded 16,100/22,780
+2026-11-14 02:14:28,187 | INFO     | Downloaded 16,200/22,780
+2026-11-14 02:15:12,821 | INFO     | Downloaded 16,300/22,780
+2026-11-14 02:16:06,046 | INFO     | Downloaded 16,400/22,780
+2026-11-14 02:16:55,941 | INFO     | Downloaded 16,500/22,780
+2026-11-14 02:17:50,567 | INFO     | Downloaded 16,600/22,780
+2026-11-14 02:18:41,011 | INFO     | Downloaded 16,700/22,780
+2026-11-14 02:19:36,618 | INFO     | Downloaded 16,800/22,780
+2026-11-14 02:20:30,345 | INFO     | Downloaded 16,900/22,780
+2026-11-14 02:21:19,449 | INFO     | Downloaded 17,000/22,780
+2026-11-14 02:22:10,183 | INFO     | Downloaded 17,100/22,780
+2026-11-14 02:23:07,480 | INFO     | Downloaded 17,200/22,780
+2026-11-14 02:23:59,893 | INFO     | Downloaded 17,300/22,780
+2026-11-14 02:24:53,585 | INFO     | Downloaded 17,400/22,780
+2026-11-14 02:25:50,693 | INFO     | Downloaded 17,500/22,780
+2026-11-14 02:26:43,337 | INFO     | Downloaded 17,600/22,780
+2026-11-14 02:27:47,123 | INFO     | Downloaded 17,700/22,780
+2026-11-14 02:28:42,448 | INFO     | Downloaded 17,800/22,780
+2026-11-14 02:29:43,112 | INFO     | Downloaded 17,900/22,780
+2026-11-14 02:30:45,106 | INFO     | Downloaded 18,000/22,780
+2026-11-14 02:31:49,799 | INFO     | Downloaded 18,100/22,780
+2026-11-14 02:32:50,745 | INFO     | Downloaded 18,200/22,780
+2026-11-14 02:34:02,741 | INFO     | Downloaded 18,300/22,780
+2026-11-14 02:35:08,997 | INFO     | Downloaded 18,400/22,780
+2026-11-14 02:36:10,029 | INFO     | Downloaded 18,500/22,780
+2026-11-14 02:37:17,653 | INFO     | Downloaded 18,600/22,780
+2026-11-14 02:38:16,598 | INFO     | Downloaded 18,700/22,780
+2026-11-14 02:39:10,435 | INFO     | Downloaded 18,800/22,780
+2026-11-14 02:40:20,492 | INFO     | Downloaded 18,900/22,780
+2026-11-14 02:41:19,607 | INFO     | Downloaded 19,000/22,780
+2026-11-14 02:42:28,874 | INFO     | Downloaded 19,100/22,780
+2026-11-14 02:43:40,981 | INFO     | Downloaded 19,200/22,780
+2026-11-14 02:44:45,205 | INFO     | Downloaded 19,300/22,780
+2026-11-14 02:45:52,530 | INFO     | Downloaded 19,400/22,780
+2026-11-14 02:46:56,249 | INFO     | Downloaded 19,500/22,780
+2026-11-14 02:48:00,639 | INFO     | Downloaded 19,600/22,780
+2026-11-14 02:49:07,115 | INFO     | Downloaded 19,700/22,780
+2026-11-14 02:50:21,438 | INFO     | Downloaded 19,800/22,780
+2026-11-14 02:51:33,108 | INFO     | Downloaded 19,900/22,780
+2026-11-14 02:52:45,272 | INFO     | Downloaded 20,000/22,780
+2026-11-14 02:53:48,001 | INFO     | Downloaded 20,100/22,780
+2026-11-14 02:54:49,673 | INFO     | Downloaded 20,200/22,780
+2026-11-14 02:55:59,184 | INFO     | Downloaded 20,300/22,780
+2026-11-14 02:57:05,413 | INFO     | Downloaded 20,400/22,780
+2026-11-14 02:58:01,304 | INFO     | Downloaded 20,500/22,780
+2026-11-14 02:59:04,660 | INFO     | Downloaded 20,600/22,780
+2026-11-14 03:00:05,196 | INFO     | Downloaded 20,700/22,780
+2026-11-14 03:01:05,118 | INFO     | Downloaded 20,800/22,780
+2026-11-14 03:02:05,370 | INFO     | Downloaded 20,900/22,780
+2026-11-14 03:03:01,968 | INFO     | Downloaded 21,000/22,780
+2026-11-14 03:04:05,718 | INFO     | Downloaded 21,100/22,780
+2026-11-14 03:05:14,520 | INFO     | Downloaded 21,200/22,780
+2026-11-14 03:06:24,048 | INFO     | Downloaded 21,300/22,780
+2026-11-14 03:07:25,049 | INFO     | Downloaded 21,400/22,780
+2026-11-14 03:08:21,879 | INFO     | Downloaded 21,500/22,780
+2026-11-14 03:09:22,830 | INFO     | Downloaded 21,600/22,780
+2026-11-14 03:10:18,055 | INFO     | Downloaded 21,700/22,780
+2026-11-14 03:11:22,919 | INFO     | Downloaded 21,800/22,780
+2026-11-14 03:12:20,899 | INFO     | Downloaded 21,900/22,780
+2026-11-14 03:13:19,783 | INFO     | Downloaded 22,000/22,780
+2026-11-14 03:14:24,241 | INFO     | Downloaded 22,100/22,780
+2026-11-14 03:15:24,358 | INFO     | Downloaded 22,200/22,780
+2026-11-14 03:16:27,160 | INFO     | Downloaded 22,300/22,780
+2026-11-14 03:17:32,756 | INFO     | Downloaded 22,400/22,780
+2026-11-14 03:18:30,800 | INFO     | Downloaded 22,500/22,780
+2026-11-14 03:19:32,146 | INFO     | Downloaded 22,600/22,780
+2026-11-14 03:20:25,814 | INFO     | Downloaded 22,700/22,780
+2026-11-14 03:21:10,994 | INFO     | Downloaded text for 22,780 of 22,780 articles
+2026-11-14 03:21:10,994 | INFO     | Failed downloads: 0
+2026-11-14 03:21:12,626 | INFO     | Text collection completed in 2:37:24
+2026-11-14 03:21:12,776 | INFO     | Removed 336 duplicates
+2026-11-14 03:21:12,777 | INFO     | Long precision: 690/1780 (38.8%)
+2026-11-14 03:21:12,777 | INFO     | Actual long articles available: 2759/3000
+2026-11-14 03:21:12,777 | WARNING  | Need 241 more long articles. Retrying...
+2026-11-14 03:21:12,777 | INFO     | 
+=== Collection Pass 4/10 ===
+2026-11-14 03:21:12,777 | INFO     | Retry candidate limit: 24100
+2026-11-14 03:21:12,777 | INFO     | Collecting candidates...
+2026-11-14 03:29:55,110 | INFO     | Candidate collection completed in 0:08:42
+2026-11-14 03:29:55,112 | INFO     | Short articles available: 13,132
+2026-11-14 03:29:55,112 | INFO     | Medium articles available: 5,304
+2026-11-14 03:29:55,112 | INFO     | Long articles available: 443
+2026-11-14 03:29:55,112 | INFO     | Sampling 9000 short articles
+2026-11-14 03:29:55,113 | INFO     | Sampling 5304 medium articles
+2026-11-14 03:29:55,113 | INFO     | Sampling 443 long articles
+2026-11-14 03:29:55,116 | INFO     | Final sample size: 14,747
+2026-11-14 03:29:55,116 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-14 03:29:55,117 | INFO     | Downloading article text...
+2026-11-14 03:30:49,181 | INFO     | Downloaded 100/14,747
+2026-11-14 03:31:43,335 | INFO     | Downloaded 200/14,747
+2026-11-14 03:32:38,398 | INFO     | Downloaded 300/14,747
+2026-11-14 03:33:33,957 | INFO     | Downloaded 400/14,747
+2026-11-14 03:34:27,930 | INFO     | Downloaded 500/14,747
+2026-11-14 03:35:21,814 | INFO     | Downloaded 600/14,747
+2026-11-14 03:36:17,265 | INFO     | Downloaded 700/14,747
+2026-11-14 03:37:21,122 | INFO     | Downloaded 800/14,747
+2026-11-14 03:38:22,413 | INFO     | Downloaded 900/14,747
+2026-11-14 03:39:27,938 | INFO     | Downloaded 1,000/14,747
+2026-11-14 03:40:26,431 | INFO     | Downloaded 1,100/14,747
+2026-11-14 03:41:22,713 | INFO     | Downloaded 1,200/14,747
+2026-11-14 03:42:14,823 | INFO     | Downloaded 1,300/14,747
+2026-11-14 03:43:10,568 | INFO     | Downloaded 1,400/14,747
+2026-11-14 03:44:08,452 | INFO     | Downloaded 1,500/14,747
+2026-11-14 03:45:01,635 | INFO     | Downloaded 1,600/14,747
+2026-11-14 03:45:49,455 | INFO     | Downloaded 1,700/14,747
+2026-11-14 03:46:45,956 | INFO     | Downloaded 1,800/14,747
+2026-11-14 03:47:39,601 | INFO     | Downloaded 1,900/14,747
+2026-11-14 03:48:35,808 | INFO     | Downloaded 2,000/14,747
+2026-11-14 03:49:31,750 | INFO     | Downloaded 2,100/14,747
+2026-11-14 03:50:27,076 | INFO     | Downloaded 2,200/14,747
+2026-11-14 03:51:22,571 | INFO     | Downloaded 2,300/14,747
+2026-11-14 03:52:20,930 | INFO     | Downloaded 2,400/14,747
+2026-11-14 03:53:15,783 | INFO     | Downloaded 2,500/14,747
+2026-11-14 03:54:07,765 | INFO     | Downloaded 2,600/14,747
+2026-11-14 03:55:08,251 | INFO     | Downloaded 2,700/14,747
+2026-11-14 03:56:02,640 | INFO     | Downloaded 2,800/14,747
+2026-11-14 03:56:57,759 | INFO     | Downloaded 2,900/14,747
+2026-11-14 03:57:59,862 | INFO     | Downloaded 3,000/14,747
+2026-11-14 03:58:53,400 | INFO     | Downloaded 3,100/14,747
+2026-11-14 03:59:44,223 | INFO     | Downloaded 3,200/14,747
+2026-11-14 04:00:39,239 | INFO     | Downloaded 3,300/14,747
+2026-11-14 04:01:32,750 | INFO     | Downloaded 3,400/14,747
+2026-11-14 04:02:28,347 | INFO     | Downloaded 3,500/14,747
+2026-11-14 04:03:20,376 | INFO     | Downloaded 3,600/14,747
+2026-11-14 04:04:14,598 | INFO     | Downloaded 3,700/14,747
+2026-11-14 04:05:08,647 | INFO     | Downloaded 3,800/14,747
+2026-11-14 04:05:56,267 | INFO     | Downloaded 3,900/14,747
+2026-11-14 04:06:50,976 | INFO     | Downloaded 4,000/14,747
+2026-11-14 04:07:45,198 | INFO     | Downloaded 4,100/14,747
+2026-11-14 04:08:36,964 | INFO     | Downloaded 4,200/14,747
+2026-11-14 04:09:30,063 | INFO     | Downloaded 4,300/14,747
+2026-11-14 04:10:22,987 | INFO     | Downloaded 4,400/14,747
+2026-11-14 04:11:15,719 | INFO     | Downloaded 4,500/14,747
+2026-11-14 04:12:07,648 | INFO     | Downloaded 4,600/14,747
+2026-11-14 04:13:00,252 | INFO     | Downloaded 4,700/14,747
+2026-11-14 04:13:49,647 | INFO     | Downloaded 4,800/14,747
+2026-11-14 04:14:36,895 | INFO     | Downloaded 4,900/14,747
+2026-11-14 04:15:27,017 | INFO     | Downloaded 5,000/14,747
+2026-11-14 04:16:17,036 | INFO     | Downloaded 5,100/14,747
+2026-11-14 04:17:13,641 | INFO     | Downloaded 5,200/14,747
+2026-11-14 04:18:02,984 | INFO     | Downloaded 5,300/14,747
+2026-11-14 04:18:56,398 | INFO     | Downloaded 5,400/14,747
+2026-11-14 04:19:48,841 | INFO     | Downloaded 5,500/14,747
+2026-11-14 04:20:46,049 | INFO     | Downloaded 5,600/14,747
+2026-11-14 04:21:31,975 | INFO     | Downloaded 5,700/14,747
+2026-11-14 04:22:27,654 | INFO     | Downloaded 5,800/14,747
+2026-11-14 04:23:20,809 | INFO     | Downloaded 5,900/14,747
+2026-11-14 04:24:08,505 | INFO     | Downloaded 6,000/14,747
+2026-11-14 04:25:04,027 | INFO     | Downloaded 6,100/14,747
+2026-11-14 04:25:55,183 | INFO     | Downloaded 6,200/14,747
+2026-11-14 04:26:50,780 | INFO     | Downloaded 6,300/14,747
+2026-11-14 04:27:40,163 | INFO     | Downloaded 6,400/14,747
+2026-11-14 04:28:29,283 | INFO     | Downloaded 6,500/14,747
+2026-11-14 04:29:24,874 | INFO     | Downloaded 6,600/14,747
+2026-11-14 04:30:12,761 | INFO     | Downloaded 6,700/14,747
+2026-11-14 04:31:06,790 | INFO     | Downloaded 6,800/14,747
+2026-11-14 04:32:03,381 | INFO     | Downloaded 6,900/14,747
+2026-11-14 04:32:47,824 | INFO     | Downloaded 7,000/14,747
+2026-11-14 04:33:47,334 | INFO     | Downloaded 7,100/14,747
+2026-11-14 04:34:37,336 | INFO     | Downloaded 7,200/14,747
+2026-11-14 04:35:20,850 | INFO     | Downloaded 7,300/14,747
+2026-11-14 04:36:16,337 | INFO     | Downloaded 7,400/14,747
+2026-11-14 04:37:07,950 | INFO     | Downloaded 7,500/14,747
+2026-11-14 04:37:58,255 | INFO     | Downloaded 7,600/14,747
+2026-11-14 04:38:57,057 | INFO     | Downloaded 7,700/14,747
+2026-11-14 04:39:42,825 | INFO     | Downloaded 7,800/14,747
+2026-11-14 04:40:34,510 | INFO     | Downloaded 7,900/14,747
+2026-11-14 04:41:24,757 | INFO     | Downloaded 8,000/14,747
+2026-11-14 04:42:04,887 | INFO     | Downloaded 8,100/14,747
+2026-11-14 04:42:58,287 | INFO     | Downloaded 8,200/14,747
+2026-11-14 04:43:43,411 | INFO     | Downloaded 8,300/14,747
+2026-11-14 04:44:33,526 | INFO     | Downloaded 8,400/14,747
+2026-11-14 04:45:19,918 | INFO     | Downloaded 8,500/14,747
+2026-11-14 04:46:10,482 | INFO     | Downloaded 8,600/14,747
+2026-11-14 04:46:58,419 | INFO     | Downloaded 8,700/14,747
+2026-11-14 04:47:50,958 | INFO     | Downloaded 8,800/14,747
+2026-11-14 04:48:41,254 | INFO     | Downloaded 8,900/14,747
+2026-11-14 04:49:33,070 | INFO     | Downloaded 9,000/14,747
+2026-11-14 04:50:21,854 | INFO     | Downloaded 9,100/14,747
+2026-11-14 04:51:14,462 | INFO     | Downloaded 9,200/14,747
+2026-11-14 04:51:58,124 | INFO     | Downloaded 9,300/14,747
+2026-11-14 04:52:44,070 | INFO     | Downloaded 9,400/14,747
+2026-11-14 04:53:33,417 | INFO     | Downloaded 9,500/14,747
+2026-11-14 04:54:22,596 | INFO     | Downloaded 9,600/14,747
+2026-11-14 04:55:11,043 | INFO     | Downloaded 9,700/14,747
+2026-11-14 04:56:02,500 | INFO     | Downloaded 9,800/14,747
+2026-11-14 04:56:53,771 | INFO     | Downloaded 9,900/14,747
+2026-11-14 04:57:41,743 | INFO     | Downloaded 10,000/14,747
+2026-11-14 04:58:33,362 | INFO     | Downloaded 10,100/14,747
+2026-11-14 04:59:22,818 | INFO     | Downloaded 10,200/14,747
+2026-11-14 05:00:10,970 | INFO     | Downloaded 10,300/14,747
+2026-11-14 05:01:00,933 | INFO     | Downloaded 10,400/14,747
+2026-11-14 05:01:48,872 | INFO     | Downloaded 10,500/14,747
+2026-11-14 05:02:44,525 | INFO     | Downloaded 10,600/14,747
+2026-11-14 05:03:39,380 | INFO     | Downloaded 10,700/14,747
+2026-11-14 05:04:27,087 | INFO     | Downloaded 10,800/14,747
+2026-11-14 05:05:19,880 | INFO     | Downloaded 10,900/14,747
+2026-11-14 05:06:11,275 | INFO     | Downloaded 11,000/14,747
+2026-11-14 05:07:03,646 | INFO     | Downloaded 11,100/14,747
+2026-11-14 05:07:53,151 | INFO     | Downloaded 11,200/14,747
+2026-11-14 05:08:44,515 | INFO     | Downloaded 11,300/14,747
+2026-11-14 05:09:32,946 | INFO     | Downloaded 11,400/14,747
+2026-11-14 05:10:18,091 | INFO     | Downloaded 11,500/14,747
+2026-11-14 05:11:11,581 | INFO     | Downloaded 11,600/14,747
+2026-11-14 05:12:00,273 | INFO     | Downloaded 11,700/14,747
+2026-11-14 05:12:54,682 | INFO     | Downloaded 11,800/14,747
+2026-11-14 05:13:45,200 | INFO     | Downloaded 11,900/14,747
+2026-11-14 05:14:35,756 | INFO     | Downloaded 12,000/14,747
+2026-11-14 05:15:21,995 | INFO     | Downloaded 12,100/14,747
+2026-11-14 05:16:11,636 | INFO     | Downloaded 12,200/14,747
+2026-11-14 05:17:02,687 | INFO     | Downloaded 12,300/14,747
+2026-11-14 05:17:48,704 | INFO     | Downloaded 12,400/14,747
+2026-11-14 05:18:37,221 | INFO     | Downloaded 12,500/14,747
+2026-11-14 05:19:24,108 | INFO     | Downloaded 12,600/14,747
+2026-11-14 05:20:18,246 | INFO     | Downloaded 12,700/14,747
+2026-11-14 05:21:14,361 | INFO     | Downloaded 12,800/14,747
+2026-11-14 05:22:02,858 | INFO     | Downloaded 12,900/14,747
+2026-11-14 05:22:48,450 | INFO     | Downloaded 13,000/14,747
+2026-11-14 05:23:36,348 | INFO     | Downloaded 13,100/14,747
+2026-11-14 05:24:21,869 | INFO     | Downloaded 13,200/14,747
+2026-11-14 05:25:00,863 | INFO     | Downloaded 13,300/14,747
+2026-11-14 05:25:42,729 | INFO     | Downloaded 13,400/14,747
+2026-11-14 05:26:25,357 | INFO     | Downloaded 13,500/14,747
+2026-11-14 05:27:14,028 | INFO     | Downloaded 13,600/14,747
+2026-11-14 05:27:59,547 | INFO     | Downloaded 13,700/14,747
+2026-11-14 05:28:48,536 | INFO     | Downloaded 13,800/14,747
+2026-11-14 05:29:37,297 | INFO     | Downloaded 13,900/14,747
+2026-11-14 05:30:24,875 | INFO     | Downloaded 14,000/14,747
+2026-11-14 05:31:14,593 | INFO     | Downloaded 14,100/14,747
+2026-11-14 05:32:04,396 | INFO     | Downloaded 14,200/14,747
+2026-11-14 05:32:56,409 | INFO     | Downloaded 14,300/14,747
+2026-11-14 05:33:37,183 | INFO     | Downloaded 14,400/14,747
+2026-11-14 05:34:22,679 | INFO     | Downloaded 14,500/14,747
+2026-11-14 05:35:07,047 | INFO     | Downloaded 14,600/14,747
+2026-11-14 05:35:52,393 | INFO     | Downloaded 14,700/14,747
+2026-11-14 05:36:10,310 | INFO     | Downloaded text for 14,747 of 14,747 articles
+2026-11-14 05:36:10,311 | INFO     | Failed downloads: 0
+2026-11-14 05:36:10,972 | INFO     | Text collection completed in 2:06:16
+2026-11-14 05:36:11,130 | INFO     | Removed 248 duplicates
+2026-11-14 05:36:11,131 | INFO     | Long precision: 171/443 (38.6%)
+2026-11-14 05:36:11,131 | INFO     | Actual long articles available: 2913/3000
+2026-11-14 05:36:11,131 | WARNING  | Need 87 more long articles. Retrying...
+2026-11-14 05:36:11,131 | INFO     | 
+=== Collection Pass 5/10 ===
+2026-11-14 05:36:11,131 | INFO     | Retry candidate limit: 8700
+2026-11-14 05:36:11,131 | INFO     | Collecting candidates...
+2026-11-14 05:39:20,383 | INFO     | Candidate collection completed in 0:03:09
+2026-11-14 05:39:20,386 | INFO     | Short articles available: 4,673
+2026-11-14 05:39:20,386 | INFO     | Medium articles available: 1,978
+2026-11-14 05:39:20,386 | INFO     | Long articles available: 196
+2026-11-14 05:39:20,386 | INFO     | Sampling 4673 short articles
+2026-11-14 05:39:20,386 | INFO     | Sampling 1978 medium articles
+2026-11-14 05:39:20,386 | INFO     | Sampling 196 long articles
+2026-11-14 05:39:20,389 | INFO     | Final sample size: 6,847
+2026-11-14 05:39:20,389 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-14 05:39:20,389 | INFO     | Downloading article text...
+2026-11-14 05:40:07,071 | INFO     | Downloaded 100/6,847
+2026-11-14 05:40:50,337 | INFO     | Downloaded 200/6,847
+2026-11-14 05:41:29,802 | INFO     | Downloaded 300/6,847
+2026-11-14 05:42:16,531 | INFO     | Downloaded 400/6,847
+2026-11-14 05:43:08,088 | INFO     | Downloaded 500/6,847
+2026-11-14 05:43:56,650 | INFO     | Downloaded 600/6,847
+2026-11-14 05:44:47,052 | INFO     | Downloaded 700/6,847
+2026-11-14 05:45:34,007 | INFO     | Downloaded 800/6,847
+2026-11-14 05:46:16,024 | INFO     | Downloaded 900/6,847
+2026-11-14 05:47:01,413 | INFO     | Downloaded 1,000/6,847
+2026-11-14 05:47:44,633 | INFO     | Downloaded 1,100/6,847
+2026-11-14 05:48:31,827 | INFO     | Downloaded 1,200/6,847
+2026-11-14 05:49:19,493 | INFO     | Downloaded 1,300/6,847
+2026-11-14 05:50:08,126 | INFO     | Downloaded 1,400/6,847
+2026-11-14 05:50:52,964 | INFO     | Downloaded 1,500/6,847
+2026-11-14 05:51:41,217 | INFO     | Downloaded 1,600/6,847
+2026-11-14 05:52:34,132 | INFO     | Downloaded 1,700/6,847
+2026-11-14 05:53:22,216 | INFO     | Downloaded 1,800/6,847
+2026-11-14 05:54:11,354 | INFO     | Downloaded 1,900/6,847
+2026-11-14 05:54:57,511 | INFO     | Downloaded 2,000/6,847
+2026-11-14 05:55:51,139 | INFO     | Downloaded 2,100/6,847
+2026-11-14 05:56:33,805 | INFO     | Downloaded 2,200/6,847
+2026-11-14 05:57:23,450 | INFO     | Downloaded 2,300/6,847
+2026-11-14 05:58:11,404 | INFO     | Downloaded 2,400/6,847
+2026-11-14 05:58:52,919 | INFO     | Downloaded 2,500/6,847
+2026-11-14 05:59:41,999 | INFO     | Downloaded 2,600/6,847
+2026-11-14 06:00:27,264 | INFO     | Downloaded 2,700/6,847
+2026-11-14 06:01:09,694 | INFO     | Downloaded 2,800/6,847
+2026-11-14 06:01:47,402 | INFO     | Downloaded 2,900/6,847
+2026-11-14 06:02:37,142 | INFO     | Downloaded 3,000/6,847
+2026-11-14 06:03:26,127 | INFO     | Downloaded 3,100/6,847
+2026-11-14 06:04:13,509 | INFO     | Downloaded 3,200/6,847
+2026-11-14 06:04:58,515 | INFO     | Downloaded 3,300/6,847
+2026-11-14 06:05:44,033 | INFO     | Downloaded 3,400/6,847
+2026-11-14 06:06:26,344 | INFO     | Downloaded 3,500/6,847
+2026-11-14 06:07:10,329 | INFO     | Downloaded 3,600/6,847
+2026-11-14 06:08:00,830 | INFO     | Downloaded 3,700/6,847
+2026-11-14 06:08:47,233 | INFO     | Downloaded 3,800/6,847
+2026-11-14 06:09:28,665 | INFO     | Downloaded 3,900/6,847
+2026-11-14 06:10:16,408 | INFO     | Downloaded 4,000/6,847
+2026-11-14 06:11:01,353 | INFO     | Downloaded 4,100/6,847
+2026-11-14 06:11:48,666 | INFO     | Downloaded 4,200/6,847
+2026-11-14 06:12:31,690 | INFO     | Downloaded 4,300/6,847
+2026-11-14 06:13:16,572 | INFO     | Downloaded 4,400/6,847
+2026-11-14 06:14:05,925 | INFO     | Downloaded 4,500/6,847
+2026-11-14 06:14:47,515 | INFO     | Downloaded 4,600/6,847
+2026-11-14 06:15:33,860 | INFO     | Downloaded 4,700/6,847
+2026-11-14 06:16:17,249 | INFO     | Downloaded 4,800/6,847
+2026-11-14 06:17:07,595 | INFO     | Downloaded 4,900/6,847
+2026-11-14 06:17:52,058 | INFO     | Downloaded 5,000/6,847
+2026-11-14 06:18:36,501 | INFO     | Downloaded 5,100/6,847
+2026-11-14 06:19:22,049 | INFO     | Downloaded 5,200/6,847
+2026-11-14 06:20:12,714 | INFO     | Downloaded 5,300/6,847
+2026-11-14 06:21:08,185 | INFO     | Downloaded 5,400/6,847
+2026-11-14 06:21:57,315 | INFO     | Downloaded 5,500/6,847
+2026-11-14 06:22:43,740 | INFO     | Downloaded 5,600/6,847
+2026-11-14 06:23:25,761 | INFO     | Downloaded 5,700/6,847
+2026-11-14 06:24:14,507 | INFO     | Downloaded 5,800/6,847
+2026-11-14 06:25:00,845 | INFO     | Downloaded 5,900/6,847
+2026-11-14 06:25:49,068 | INFO     | Downloaded 6,000/6,847
+2026-11-14 06:26:30,885 | INFO     | Downloaded 6,100/6,847
+2026-11-14 06:27:12,539 | INFO     | Downloaded 6,200/6,847
+2026-11-14 06:27:53,821 | INFO     | Downloaded 6,300/6,847
+2026-11-14 06:28:39,288 | INFO     | Downloaded 6,400/6,847
+2026-11-14 06:29:21,731 | INFO     | Downloaded 6,500/6,847
+2026-11-14 06:30:12,593 | INFO     | Downloaded 6,600/6,847
+2026-11-14 06:30:56,808 | INFO     | Downloaded 6,700/6,847
+2026-11-14 06:31:46,078 | INFO     | Downloaded 6,800/6,847
+2026-11-14 06:32:07,577 | INFO     | Downloaded text for 6,847 of 6,847 articles
+2026-11-14 06:32:07,577 | INFO     | Failed downloads: 0
+2026-11-14 06:32:07,845 | INFO     | Text collection completed in 0:52:47
+2026-11-14 06:32:08,004 | INFO     | Removed 52 duplicates
+2026-11-14 06:32:08,005 | INFO     | Long precision: 79/196 (40.3%)
+2026-11-14 06:32:08,005 | INFO     | Actual long articles available: 2990/3000
+2026-11-14 06:32:08,005 | WARNING  | Need 10 more long articles. Retrying...
+2026-11-14 06:32:08,005 | INFO     | 
+=== Collection Pass 6/10 ===
+2026-11-14 06:32:08,006 | INFO     | Retry candidate limit: 1000
+2026-11-14 06:32:08,006 | INFO     | Collecting candidates...
+2026-11-14 06:32:29,709 | INFO     | Candidate collection completed in 0:00:22
+2026-11-14 06:32:29,710 | INFO     | Short articles available: 530
+2026-11-14 06:32:29,710 | INFO     | Medium articles available: 215
+2026-11-14 06:32:29,710 | INFO     | Long articles available: 22
+2026-11-14 06:32:29,710 | INFO     | Sampling 530 short articles
+2026-11-14 06:32:29,710 | INFO     | Sampling 215 medium articles
+2026-11-14 06:32:29,710 | INFO     | Sampling 22 long articles
+2026-11-14 06:32:29,711 | INFO     | Final sample size: 767
+2026-11-14 06:32:29,712 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-14 06:32:29,712 | INFO     | Downloading article text...
+2026-11-14 06:33:05,399 | INFO     | Downloaded 100/767
+2026-11-14 06:33:46,368 | INFO     | Downloaded 200/767
+2026-11-14 06:34:30,447 | INFO     | Downloaded 300/767
+2026-11-14 06:35:10,498 | INFO     | Downloaded 400/767
+2026-11-14 06:35:57,185 | INFO     | Downloaded 500/767
+2026-11-14 06:36:36,747 | INFO     | Downloaded 600/767
+2026-11-14 06:37:20,107 | INFO     | Downloaded 700/767
+2026-11-14 06:37:47,275 | INFO     | Downloaded text for 767 of 767 articles
+2026-11-14 06:37:47,275 | INFO     | Failed downloads: 0
+2026-11-14 06:37:47,360 | INFO     | Text collection completed in 0:05:18
+2026-11-14 06:37:47,666 | INFO     | Removed 22 duplicates
+2026-11-14 06:37:47,667 | INFO     | Long precision: 9/22 (40.9%)
+2026-11-14 06:37:47,667 | INFO     | Actual long articles available: 2999/3000
+2026-11-14 06:37:47,667 | WARNING  | Need 1 more long articles. Retrying...
+2026-11-14 06:37:47,667 | INFO     | 
+=== Collection Pass 7/10 ===
+2026-11-14 06:37:47,667 | INFO     | Retry candidate limit: 100
+2026-11-14 06:37:47,668 | INFO     | Collecting candidates...
+2026-11-14 06:37:50,126 | INFO     | Candidate collection completed in 0:00:02
+2026-11-14 06:37:50,128 | INFO     | Short articles available: 48
+2026-11-14 06:37:50,128 | INFO     | Medium articles available: 29
+2026-11-14 06:37:50,128 | INFO     | Long articles available: 2
+2026-11-14 06:37:50,128 | INFO     | Sampling 48 short articles
+2026-11-14 06:37:50,128 | INFO     | Sampling 29 medium articles
+2026-11-14 06:37:50,129 | INFO     | Sampling 2 long articles
+2026-11-14 06:37:50,130 | INFO     | Final sample size: 79
+2026-11-14 06:37:50,130 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-14 06:37:50,130 | INFO     | Downloading article text...
+2026-11-14 06:38:26,222 | INFO     | Downloaded text for 79 of 79 articles
+2026-11-14 06:38:26,222 | INFO     | Failed downloads: 0
+2026-11-14 06:38:26,227 | INFO     | Text collection completed in 0:00:36
+2026-11-14 06:38:26,360 | INFO     | Removed 5 duplicates
+2026-11-14 06:38:26,361 | INFO     | Long precision: 2/2 (100.0%)
+2026-11-14 06:38:26,361 | INFO     | Actual long articles available: 2999/3000
+2026-11-14 06:38:26,361 | WARNING  | Need 1 more long articles. Retrying...
+2026-11-14 06:38:26,361 | INFO     | 
+=== Collection Pass 8/10 ===
+2026-11-14 06:38:26,361 | INFO     | Retry candidate limit: 100
+2026-11-14 06:38:26,361 | INFO     | Collecting candidates...
+2026-11-14 06:38:28,575 | INFO     | Candidate collection completed in 0:00:02
+2026-11-14 06:38:28,576 | INFO     | Short articles available: 59
+2026-11-14 06:38:28,576 | INFO     | Medium articles available: 13
+2026-11-14 06:38:28,576 | INFO     | Long articles available: 1
+2026-11-14 06:38:28,576 | INFO     | Sampling 59 short articles
+2026-11-14 06:38:28,577 | INFO     | Sampling 13 medium articles
+2026-11-14 06:38:28,577 | INFO     | Sampling 1 long articles
+2026-11-14 06:38:28,630 | INFO     | Final sample size: 73
+2026-11-14 06:38:28,631 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-14 06:38:28,631 | INFO     | Downloading article text...
+2026-11-14 06:38:55,347 | INFO     | Downloaded text for 73 of 73 articles
+2026-11-14 06:38:55,347 | INFO     | Failed downloads: 0
+2026-11-14 06:38:55,350 | INFO     | Text collection completed in 0:00:27
+2026-11-14 06:38:55,353 | INFO     | Long precision: 0/1 (0.0%)
+2026-11-14 06:38:55,353 | INFO     | Actual long articles available: 2999/3000
+2026-11-14 06:38:55,353 | WARNING  | Need 1 more long articles. Retrying...
+2026-11-14 06:38:55,353 | INFO     | 
+=== Collection Pass 9/10 ===
+2026-11-14 06:38:55,353 | INFO     | Retry candidate limit: 100
+2026-11-14 06:38:55,353 | INFO     | Collecting candidates...
+2026-11-14 06:38:57,563 | INFO     | Candidate collection completed in 0:00:02
+2026-11-14 06:38:57,565 | INFO     | Short articles available: 56
+2026-11-14 06:38:57,565 | INFO     | Medium articles available: 20
+2026-11-14 06:38:57,565 | INFO     | Long articles available: 1
+2026-11-14 06:38:57,565 | INFO     | Sampling 56 short articles
+2026-11-14 06:38:57,565 | INFO     | Sampling 20 medium articles
+2026-11-14 06:38:57,565 | INFO     | Sampling 1 long articles
+2026-11-14 06:38:57,566 | INFO     | Final sample size: 77
+2026-11-14 06:38:57,566 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-14 06:38:57,566 | INFO     | Downloading article text...
+2026-11-14 06:39:27,558 | INFO     | Downloaded text for 77 of 77 articles
+2026-11-14 06:39:27,558 | INFO     | Failed downloads: 0
+2026-11-14 06:39:27,562 | INFO     | Text collection completed in 0:00:30
+2026-11-14 06:39:27,565 | INFO     | Long precision: 0/1 (0.0%)
+2026-11-14 06:39:27,565 | INFO     | Actual long articles available: 2999/3000
+2026-11-14 06:39:27,565 | WARNING  | Need 1 more long articles. Retrying...
+2026-11-14 06:39:27,565 | INFO     | 
+=== Collection Pass 10/10 ===
+2026-11-14 06:39:27,565 | INFO     | Retry candidate limit: 100
+2026-11-14 06:39:27,565 | INFO     | Collecting candidates...
+2026-11-14 06:39:29,795 | INFO     | Candidate collection completed in 0:00:02
+2026-11-14 06:39:29,796 | INFO     | Short articles available: 51
+2026-11-14 06:39:29,796 | INFO     | Medium articles available: 26
+2026-11-14 06:39:29,796 | INFO     | Long articles available: 4
+2026-11-14 06:39:29,796 | INFO     | Sampling 51 short articles
+2026-11-14 06:39:29,796 | INFO     | Sampling 26 medium articles
+2026-11-14 06:39:29,796 | INFO     | Sampling 4 long articles
+2026-11-14 06:39:29,797 | INFO     | Final sample size: 81
+2026-11-14 06:39:29,797 | INFO     | Estimated stratification completed in 0:00:00
+2026-11-14 06:39:29,797 | INFO     | Downloading article text...
+2026-11-14 06:40:01,331 | INFO     | Downloaded text for 81 of 81 articles
+2026-11-14 06:40:01,332 | INFO     | Failed downloads: 0
+2026-11-14 06:40:01,338 | INFO     | Text collection completed in 0:00:32
+2026-11-14 06:40:01,340 | INFO     | Long precision: 2/4 (50.0%)
+2026-11-14 06:40:01,340 | INFO     | Actual long articles available: 3001/3000
+2026-11-14 06:40:01,341 | INFO     | Long-article target reached.
+2026-11-14 06:40:01,341 | INFO     | 
+Re-stratifying using actual word counts...
+2026-11-14 06:40:01,341 | INFO     | 
+Accumulated pool summary
+2026-11-14 06:40:01,341 | INFO     | Total articles: 87,080
+2026-11-14 06:40:01,341 | INFO     | Short candidates: 41,971
+2026-11-14 06:40:01,342 | INFO     | Medium candidates: 7,892
+2026-11-14 06:40:01,342 | INFO     | Long candidates: 3,001
+2026-11-14 06:40:01,543 | INFO     | Actual short articles: 41971
+2026-11-14 06:40:01,543 | INFO     | Actual medium articles: 7892
+2026-11-14 06:40:01,543 | INFO     | Actual long articles: 3001
+2026-11-14 06:40:01,629 | INFO     | Final sample size: 10000
+2026-11-14 06:40:01,630 | INFO     | Actual stratification completed in 0:00:00
+2026-11-14 06:40:26,999 | INFO     | Rate limited. Sleeping 34s
+2026-11-14 06:41:26,612 | INFO     | Rate limited. Sleeping 34s
+2026-11-14 06:42:28,376 | INFO     | Rate limited. Sleeping 32s
+2026-11-14 06:43:27,835 | INFO     | Rate limited. Sleeping 33s
+2026-11-14 06:44:26,978 | INFO     | Rate limited. Sleeping 34s
+2026-11-14 06:45:29,805 | INFO     | Rate limited. Sleeping 31s
+2026-11-14 06:46:26,457 | INFO     | Rate limited. Sleeping 34s
+2026-11-14 06:47:28,665 | INFO     | Rate limited. Sleeping 32s
+2026-11-14 06:48:25,991 | INFO     | Rate limited. Sleeping 35s
+2026-11-14 06:49:28,168 | INFO     | Rate limited. Sleeping 32s
+2026-11-14 06:50:26,027 | INFO     | Rate limited. Sleeping 34s
+2026-11-14 06:51:26,208 | INFO     | Rate limited. Sleeping 34s
+2026-11-14 06:52:26,064 | INFO     | Rate limited. Sleeping 34s
+2026-11-14 06:53:25,934 | INFO     | Rate limited. Sleeping 35s
+2026-11-14 06:54:28,754 | INFO     | Rate limited. Sleeping 32s
+2026-11-14 06:55:26,079 | INFO     | Rate limited. Sleeping 34s
+2026-11-14 06:56:26,438 | INFO     | Rate limited. Sleeping 34s
+2026-11-14 06:57:28,300 | INFO     | Rate limited. Sleeping 32s
+2026-11-14 06:58:28,889 | INFO     | Rate limited. Sleeping 32s
+2026-11-14 06:59:26,820 | INFO     | Rate limited. Sleeping 34s
+2026-11-14 07:00:27,281 | INFO     | Rate limited. Sleeping 33s
+2026-11-14 07:01:26,812 | INFO     | Rate limited. Sleeping 34s
+2026-11-14 07:02:25,913 | INFO     | Rate limited. Sleeping 35s
+2026-11-14 07:03:24,440 | INFO     | Rate limited. Sleeping 36s
+2026-11-14 07:04:27,227 | INFO     | Rate limited. Sleeping 33s
+2026-11-14 07:05:24,445 | INFO     | Rate limited. Sleeping 36s
+2026-11-14 07:06:28,683 | INFO     | Rate limited. Sleeping 32s
+2026-11-14 07:07:28,204 | INFO     | Rate limited. Sleeping 32s
+2026-11-14 07:08:26,712 | INFO     | Rate limited. Sleeping 34s
+2026-11-14 07:09:27,340 | INFO     | Rate limited. Sleeping 33s
+2026-11-14 07:10:27,635 | INFO     | Rate limited. Sleeping 33s
+2026-11-14 07:11:27,713 | INFO     | Rate limited. Sleeping 33s
+2026-11-14 07:12:28,562 | INFO     | Rate limited. Sleeping 32s
+2026-11-14 07:13:27,085 | INFO     | Rate limited. Sleeping 33s
+2026-11-14 07:14:26,182 | INFO     | Rate limited. Sleeping 34s
+2026-11-14 07:15:27,668 | INFO     | Rate limited. Sleeping 33s
+2026-11-14 07:16:26,177 | INFO     | Rate limited. Sleeping 34s
+2026-11-14 07:17:25,144 | INFO     | Rate limited. Sleeping 35s
+2026-11-14 07:18:26,245 | INFO     | Rate limited. Sleeping 34s
+2026-11-14 07:19:25,951 | INFO     | Rate limited. Sleeping 35s
+2026-11-14 07:20:27,709 | INFO     | Rate limited. Sleeping 33s
+2026-11-14 07:21:27,443 | INFO     | Rate limited. Sleeping 33s
+2026-11-14 07:22:26,233 | INFO     | Rate limited. Sleeping 34s
+2026-11-14 07:23:28,078 | INFO     | Rate limited. Sleeping 32s
+2026-11-14 07:24:27,458 | INFO     | Rate limited. Sleeping 33s
+2026-11-14 07:25:27,101 | INFO     | Rate limited. Sleeping 33s
+2026-11-14 07:26:25,409 | INFO     | Rate limited. Sleeping 35s
+2026-11-14 07:27:27,837 | INFO     | Rate limited. Sleeping 33s
+2026-11-14 07:28:27,660 | INFO     | Rate limited. Sleeping 33s
+2026-11-14 07:29:26,643 | INFO     | Rate limited. Sleeping 34s
+2026-11-14 07:30:25,688 | INFO     | Rate limited. Sleeping 35s
+2026-11-14 07:31:27,083 | INFO     | Rate limited. Sleeping 33s
+2026-11-14 07:32:26,097 | INFO     | Rate limited. Sleeping 34s
+2026-11-14 07:33:26,796 | INFO     | Rate limited. Sleeping 34s
+2026-11-14 07:34:27,054 | INFO     | Rate limited. Sleeping 33s
+2026-11-14 07:35:25,779 | INFO     | Rate limited. Sleeping 35s
+2026-11-14 07:36:26,481 | INFO     | Rate limited. Sleeping 34s
+2026-11-14 07:37:25,670 | INFO     | Rate limited. Sleeping 35s
+2026-11-14 07:38:24,813 | INFO     | Rate limited. Sleeping 36s
+2026-11-14 07:39:27,592 | INFO     | Rate limited. Sleeping 33s
+2026-11-14 07:40:27,451 | INFO     | Rate limited. Sleeping 33s
+2026-11-14 07:41:27,145 | INFO     | Rate limited. Sleeping 33s
+2026-11-14 07:42:27,504 | INFO     | Rate limited. Sleeping 33s
+2026-11-14 07:43:26,988 | INFO     | Rate limited. Sleeping 34s
+2026-11-14 07:44:26,871 | INFO     | Rate limited. Sleeping 34s
+2026-11-14 07:45:24,724 | INFO     | Rate limited. Sleeping 36s
+2026-11-14 07:46:27,068 | INFO     | Rate limited. Sleeping 33s
+2026-11-14 07:47:25,227 | INFO     | Rate limited. Sleeping 35s
+2026-11-14 07:48:27,693 | INFO     | Rate limited. Sleeping 33s
+2026-11-14 07:49:27,197 | INFO     | Rate limited. Sleeping 33s
+2026-11-14 07:50:27,854 | INFO     | Rate limited. Sleeping 33s
+2026-11-14 07:51:25,607 | INFO     | Rate limited. Sleeping 35s
+2026-11-14 07:52:27,496 | INFO     | Rate limited. Sleeping 33s
+2026-11-14 07:53:26,624 | INFO     | Rate limited. Sleeping 34s
+2026-11-14 07:54:27,988 | INFO     | Rate limited. Sleeping 33s
+2026-11-14 07:55:25,882 | INFO     | Rate limited. Sleeping 35s
+2026-11-14 07:56:27,253 | INFO     | Rate limited. Sleeping 33s
+2026-11-14 07:57:25,198 | INFO     | Rate limited. Sleeping 35s
+2026-11-14 07:58:26,239 | INFO     | Rate limited. Sleeping 34s
+2026-11-14 07:59:25,968 | INFO     | Rate limited. Sleeping 35s
+2026-11-14 08:00:27,982 | INFO     | Rate limited. Sleeping 33s
+2026-11-14 08:01:28,557 | INFO     | Rate limited. Sleeping 32s
+2026-11-14 08:02:27,190 | INFO     | Rate limited. Sleeping 33s
+2026-11-14 08:03:26,970 | INFO     | Rate limited. Sleeping 34s
+2026-11-14 08:04:26,784 | INFO     | Rate limited. Sleeping 34s
+2026-11-14 08:05:25,644 | INFO     | Rate limited. Sleeping 35s
+2026-11-14 08:06:25,926 | INFO     | Rate limited. Sleeping 35s
+2026-11-14 08:07:27,398 | INFO     | Rate limited. Sleeping 33s
+2026-11-14 08:08:25,130 | INFO     | Rate limited. Sleeping 35s
+2026-11-14 08:09:26,611 | INFO     | Rate limited. Sleeping 34s
+2026-11-14 08:10:26,693 | INFO     | Rate limited. Sleeping 34s
+2026-11-14 08:11:26,901 | INFO     | Rate limited. Sleeping 34s
+2026-11-14 08:12:27,976 | INFO     | Rate limited. Sleeping 33s
+2026-11-14 08:13:26,304 | INFO     | Rate limited. Sleeping 34s
+2026-11-14 08:14:28,135 | INFO     | Rate limited. Sleeping 32s
+2026-11-14 08:15:25,865 | INFO     | Rate limited. Sleeping 35s
+2026-11-14 08:16:27,306 | INFO     | Rate limited. Sleeping 33s
+2026-11-14 08:17:27,296 | INFO     | Rate limited. Sleeping 33s
+2026-11-14 08:18:26,576 | INFO     | Rate limited. Sleeping 34s
+2026-11-14 08:19:27,673 | INFO     | Rate limited. Sleeping 33s
+2026-11-14 08:20:01,082 | INFO     | Metadata progress: 10000/10000
+2026-11-14 08:20:02,154 | INFO     | Metadata collection completed in 1:40:01
+2026-11-14 08:20:02,159 | INFO     | Unique coordinates to geocode: 1303
+2026-11-14 09:52:39,230 | INFO     | Pageview collection completed in 0:49:55
+2026-11-14 09:52:39,231 | INFO     | Beginning NLP processing
+2026-11-14 10:26:18,041 | INFO     | Readability processing: 94.48s
+2026-11-14 10:26:18,042 | INFO     | Entity extraction: 1917.25s
+2026-11-14 10:26:18,042 | INFO     | NLP loop total: 2011.73s
+2026-11-14 10:26:18,042 | INFO     | Average NLP time/article: 0.20s
+2026-11-14 10:26:18,042 | INFO     | NLP tasks completed in 0:33:39
+2026-11-14 10:26:18,486 | INFO     | Initial Article Collection completed in 16:17:13
+2026-11-14 10:26:18,486 | INFO     | Export rows: 10000
+2026-11-14 10:26:18,486 | INFO     | Columns: 27
+2026-11-14 10:26:18,487 | INFO     | Missing coordinates: 8696
+2026-11-14 10:26:18,488 | INFO     | Articles with locations: 1273

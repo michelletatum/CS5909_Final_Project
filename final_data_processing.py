@@ -22,7 +22,7 @@ async def main():
     # get topic text from 3 csv files and process. create combined parquet output
     # drop any rows with missing topic text
 
-    sample = pd.read_csv("data/processed/wikipedia_analytics_1200.csv",encoding="utf-8")
+    sample = pd.read_csv("data/processed/wikipedia_analytics_15k.csv",encoding="utf-8")
     # print(sample.head())
 
     documents = (
