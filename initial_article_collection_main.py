@@ -258,7 +258,7 @@ async def main():
     # ------------------------------------
     # Readability + lexical diversity
     # ------------------------------------
-    # TODO - add kincaid and fog indicies
+    
     for i, text in enumerate(
         sample["article_text"],
         start=1):
