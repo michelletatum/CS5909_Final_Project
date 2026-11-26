@@ -86,9 +86,7 @@ async def main():
         actual_long_count = (all_articles["word_count"]>= LONG_MIN).sum()
         estimated_long = (sample["article_size"] >= LONG_SIZE_THRESHOLD).sum()
         actual_long = (sample["word_count"] >= LONG_MIN).sum()
-        
-        # TODO - avoid redownloading articles if short and medium article amounts are met
-        
+            
         logger.info(f"Long precision: "f"{actual_long}/{estimated_long} "f"({actual_long / estimated_long:.1%})")
         logger.info(f"Actual long articles available: "f"{actual_long_count}/{LONG_TARGET}")
 
@@ -96,8 +94,6 @@ async def main():
         if actual_long_count >= LONG_TARGET:
             logger.info("Long-article target reached.")
             break
-
-        
 
         # Failure condition
         if attempt >= MAX_RETRIES:
@@ -110,13 +106,11 @@ async def main():
                 f"{LONG_TARGET}.")
 
         deficit = (LONG_TARGET - actual_long_count)
-
         logger.warning(f"Need {deficit} more long "f"articles. Retrying...")
 
     logger.info("\nRe-stratifying using actual ""word counts...")
 
     start = time.perf_counter()
-
     logger.info("\nAccumulated pool summary")
     logger.info(f"Total articles: "f"{len(all_articles):,}")
     logger.info(f"Short candidates: "f"{((all_articles['word_count'] >= SHORT_MIN) &(all_articles['word_count'] < SHORT_MAX)).sum():,}")
@@ -137,7 +131,6 @@ async def main():
     sample = await collect_metadata(sample)
     logger.info(f"Metadata collection completed in "f"{elapsed(start)}")
 
-    
     # geolocation stage
     location_map = {}
     unique_coords = (
@@ -145,23 +138,20 @@ async def main():
             ["latitude", "longitude"]
         ]
         .dropna()
-        .drop_duplicates()
-    )
+        .drop_duplicates())
+    
     logger.info("Unique coordinates to geocode: %s",len(unique_coords))
+    
     for _, row in unique_coords.iterrows():
-
         lat = row["latitude"]
         lon = row["longitude"]
-
         key = (
             round(lat, 4),
-            round(lon, 4)
-        )
+            round(lon, 4))
 
         location_map[key] = get_location_info(
             lat,
-            lon
-        )
+            lon)
     def lookup_location(row):
 
         lat = row["latitude"]
@@ -170,19 +160,16 @@ async def main():
         if (
             pd.isna(lat)
             or
-            pd.isna(lon)
-        ):
+            pd.isna(lon)):
             return pd.Series({
                 "country": None,
                 "state": None,
                 "county": None,
-                "city": None
-            })
+                "city": None})
 
         key = (
             round(lat, 4),
-            round(lon, 4)
-        )
+            round(lon, 4))
 
         loc = location_map.get(
             key,
@@ -190,9 +177,7 @@ async def main():
                 "country": None,
                 "state": None,
                 "county": None,
-                "city": None
-            }
-        )
+                "city": None})
 
         return pd.Series({
             "country": loc["country"],
@@ -206,38 +191,19 @@ async def main():
             "country",
             "state",
             "county",
-            "city"
-        ]
-    ] = sample.apply(
-        lookup_location,
-        axis=1
-    )
+            "city"]] = sample.apply(lookup_location,axis=1)
 
     sample["continent"] = (
         sample["country"]
-        .map(country_to_continent)
-    )
+        .map(country_to_continent))
     
-    
- 
     # pageviews stage
     start = time.perf_counter()
     sample = await collect_pageviews(sample)
-    logger.info(
-    f"Pageview collection completed in "
-    f"{elapsed(start)}"
-    )
+    logger.info(f"Pageview collection completed in "f"{elapsed(start)}")
     
-    
-    
-
     # NLP stage
-    # ------------------------------------
-    # NLP Stage
-    # ------------------------------------
-
     logger.info("Beginning NLP processing")
-
     start = time.perf_counter()
     readability_time = 0
 
@@ -250,15 +216,10 @@ async def main():
     # Prepare shortened texts for NER
     ner_texts = [
         " ".join(
-            text.split()[:NER_WORD_LIMIT]
-        )
-        for text in sample["article_text"]
-    ]
+            text.split()[:NER_WORD_LIMIT])
+        for text in sample["article_text"]]
 
-    # ------------------------------------
-    # Readability + lexical diversity
-    # ------------------------------------
-    
+    # Readability 
     for i, text in enumerate(
         sample["article_text"],
         start=1):
@@ -278,23 +239,12 @@ async def main():
         lexical_scores.append(
             lexical_diversity(text))
 
-
-    # ------------------------------------
     # Batch NER
-    # ------------------------------------
-
     t0 = time.perf_counter()
+    entities = extract_entities_batch(ner_texts)
+    entity_time = (time.perf_counter() - t0)
 
-    entities = extract_entities_batch(
-        ner_texts)
-
-    entity_time = (
-        time.perf_counter() - t0)
-
-    # ------------------------------------
     # NER results
-    # ------------------------------------
-
     persons = [
         e["persons"]
         for e in entities]
@@ -305,19 +255,13 @@ async def main():
 
     locations = [
         e["locations"]
-        for e in entities
-    ]
-
+        for e in entities]
 
     events = [
         e["events"]
-        for e in entities
-    ]
+        for e in entities]
 
-    # ------------------------------------
     # Store results
-    # ------------------------------------
-
     sample["flesch_score"] = flesch
     sample["smog_score"] = smog
     sample["lexical_diversity"] = lexical_scores
@@ -329,33 +273,26 @@ async def main():
 
     sample["num_persons"] = (
         sample["persons"]
-        .apply(len)
-    )
+        .apply(len))
 
     sample["num_organizations"] = (
         sample["organizations"]
-        .apply(len)
-    )
+        .apply(len))
 
     sample["num_locations"] = (
         sample["locations"]
-        .apply(len)
-    )
+        .apply(len))
 
     sample["num_events"] = (
         sample["events"]
-        .apply(len)
-    )
+        .apply(len))
     sample["total_entities"] = (
         sample["num_persons"]
         + sample["num_organizations"]
         + sample["num_locations"]
         + sample["num_events"])
 
-    # ------------------------------------
-    # Topic text
-    # ------------------------------------
-
+    # Topic text for bertopic
     sample["topic_text"] = (
         sample["article_text"]
         .apply(
@@ -363,38 +300,13 @@ async def main():
             " ".join(
                 x.split()[:250])))
 
-    # ------------------------------------
     # Logging
-    # ------------------------------------
+    logger.info("Readability processing: %.2fs",readability_time)
+    logger.info("Entity extraction: %.2fs",entity_time)
+    logger.info("NLP loop total: %.2fs",readability_time+ entity_time)
+    logger.info("Average NLP time/article: %.2fs",(readability_time + entity_time)/ len(sample))
+    logger.info("NLP tasks completed in %s",elapsed(start))
 
-    logger.info(
-        "Readability processing: %.2fs",
-        readability_time
-    )
-
-    logger.info(
-        "Entity extraction: %.2fs",
-        entity_time
-    )
-
-    logger.info(
-        "NLP loop total: %.2fs",
-        readability_time
-        + entity_time
-    )
-
-    logger.info(
-        "Average NLP time/article: %.2fs",
-        (readability_time + entity_time)
-        / len(sample)
-    )
-
-    logger.info(
-        "NLP tasks completed in %s",
-        elapsed(start)
-    )
-
-    
     # final export dataframe
     final_df = sample.drop(
             columns=[
@@ -402,9 +314,7 @@ async def main():
                 "article_size",
                 "estimated_words",
             ],
-            errors="ignore"
-        )
-        
+            errors="ignore")  
 
     final_df.to_csv(
     "data/processed/"
@@ -412,19 +322,13 @@ async def main():
     index=False,
     encoding="utf-8-sig")
     
-    logger.info(
-            f"Initial Article Collection completed in "
-            f"{elapsed(pipeline_start)}"
-            )
-    
+    logger.info(f"Initial Article Collection completed in "f"{elapsed(pipeline_start)}")
     logger.info("Export rows: %s",len(final_df))
     logger.info("Columns: %s",len(final_df.columns))
     logger.info("Missing coordinates: %s",sample["latitude"].isna().sum())
     logger.info("Articles with locations: %s",sample["country"].notna().sum())
-
     return final_df
 
 if __name__ == "__main__":
-
     asyncio.run(main())
     

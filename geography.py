@@ -7,43 +7,31 @@ from geopy.exc import (GeocoderTimedOut,GeocoderServiceError)
 import pandas as pd
 from geopy.extra.rate_limiter import RateLimiter
 
-geolocator = Nominatim(
-    user_agent="cs5909_wikipedia_project",
-    timeout=10)
+geolocator = Nominatim(user_agent="cs5909_wikipedia_project",timeout=10)
 
-reverse = RateLimiter(
-    geolocator.reverse,
-    min_delay_seconds=2,
-    swallow_exceptions=False)
+reverse = RateLimiter(geolocator.reverse,min_delay_seconds=2,swallow_exceptions=False)
 
 logger = logging.getLogger(__name__)
 
 CACHE_DIR = Path("data/cache")
-CACHE_DIR.mkdir(
-    parents=True,
-    exist_ok=True)
+CACHE_DIR.mkdir(parents=True, exist_ok=True)
 
 DB_PATH = CACHE_DIR / "geocache.db"
 CONTINENT_CACHE = {}
 CACHE_HITS = 0
 CACHE_MISSES = 0
 
-def get_location_info(
-    latitude,
-    longitude
-):
+def get_location_info(latitude, longitude):
 
     if (
         pd.isna(latitude)
         or
-        pd.isna(longitude)
-    ):
+        pd.isna(longitude)):
         return {
             "country": None,
             "state": None,
             "county": None,
-            "city": None
-        }
+            "city": None}
 
     # Round coordinates
     latitude = round(latitude, 4)
