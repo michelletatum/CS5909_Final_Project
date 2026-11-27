@@ -3,16 +3,16 @@ import pandas as pd
 from pathlib import Path
 import time
 from datetime import timedelta
-from collect_articles import (collect_candidates, stratify_estimated, stratify_actual, collect_text)
+from collect_articles import (collect_candidates, stratify_estimated, stratify_actual, collect_text,
+                              collect_pageviews, collect_metadata)
 from config import ( 
         LONG_SIZE_THRESHOLD, OVERSAMPLE_FACTOR_LONG, SHORT_MIN, SHORT_MAX, MEDIUM_MIN, MEDIUM_MAX, 
         LONG_MIN, SHORT_TARGET, MEDIUM_TARGET, LONG_TARGET, OVERSAMPLE_FACTOR, CANDIDATE_LIMIT)
-from collect_pageviews import collect_pageviews
+# from collect_pageviews import collect_pageviews
 from nlp_processing import (readability, lexical_diversity, extract_entities_batch)
-from collect_metadata import (collect_metadata)
+# from collect_metadata import (collect_metadata)
 from geography import(get_location_info, country_to_continent)
 import logging
-from pathlib import Path
 
 #Logging
 Path("logs").mkdir(exist_ok=True)
