@@ -3,7 +3,8 @@ import asyncio
 from pathlib import Path
 import time
 from datetime import timedelta
-from bert_modeling_test import (run_bertopic)
+from bertopic_modeling import (run_bertopic)
+import numpy as np
 
 # run once
 # manually label topic_review.csv
@@ -29,9 +30,7 @@ async def main():
         for d in documents
         if d.strip()]
 
-    print(
-        f"Documents for BERTopic: "
-        f"{len(documents)}")
+    print(f"Documents for BERTopic: "f"{len(documents)}")
 
     sample = run_bertopic(sample)
     sample.to_csv(
@@ -42,6 +41,9 @@ async def main():
     print(
     f"\nTOTAL BERT TIME: "
     f"{elapsed(bert_start)}")
+    
+    # save data
+    sample.to_parquet("wikipedia_final_dataset_umap.parquet",index=False)
     
 if __name__ == "__main__":
     asyncio.run(main())

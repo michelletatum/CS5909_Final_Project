@@ -1,24 +1,31 @@
 import spacy
 import textstat
 import pandas as pd
+from nltk.tokenize import word_tokenize
+import nltk
+
+
 
 nlp = spacy.load(
     "en_core_web_md"
 )
 
 def readability(text):
+    """_summary_
 
+    Args:
+        text (_type_): _description_
+
+    Returns:
+        _type_: _description_
+    """
     return {
         "flesch":
             textstat.flesch_reading_ease(
-                text
-            ),
-
+                text),
         "smog":
             textstat.smog_index(
-                text
-            )
-    }
+                text)}
     
 
 def extract_entities_batch(texts):
@@ -66,14 +73,24 @@ def extract_entities_batch(texts):
 
     return results
 
-def lexical_diversity(text):
 
-    tokens = text.lower().split()
+
+def lexical_diversity(text):
+    """
+    Calculate lexical diversity (type-token ratio).
+
+    Args:
+        text (str): Input text.
+
+    Returns:
+        float: Ratio of unique tokens to total tokens.
+    """
+    tokens = [
+        token
+        for token in word_tokenize(text.lower())
+        if token.isalnum()]
 
     if not tokens:
-        return 0
+        return 0.0
 
-    return (
-        len(set(tokens))
-        / len(tokens)
-    )
+    return len(set(tokens)) / len(tokens)

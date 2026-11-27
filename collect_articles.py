@@ -12,6 +12,17 @@ from config import HEADERS
 logger = logging.getLogger(__name__)
 
 async def get_random_pages(session):
+    """
+    Collects 50 random pages using
+    the Wikipedia Action API.
+
+    Args:
+        session (ClientSession): Action API session
+
+    Returns:
+        json with random articles
+        return none if status not 200 (success)
+    """
     params = {
         "action": "query",
         "generator": "random",
@@ -32,56 +43,49 @@ async def get_random_pages(session):
         return await r.json()
 
 async def collect_candidates(limit=CANDIDATE_LIMIT):
+    """
+    While limit has not been reached, collect random articles with Wikimedia Action API. 
+    If data is unavailable or returns empty, move on. Retain article ID, name, length (bytes).
+    Wait 1 second between accessing API call to avoid rate limiting.
+    Append pages to dataframe and assign new column "estimate words", using bytes / 6. 
+
+    Args:
+        limit (int): num articles to collect. Defaults to CANDIDATE_LIMIT.
+
+    Returns:
+        dataframe: dataframe containing random articles up to article limit
+    """
     pages = []
-    # headers = HEADERS
     
-    async with aiohttp.ClientSession(
-        headers=HEADERS
-    ) as session:
-
+    async with aiohttp.ClientSession(headers=HEADERS) as session:
         while len(pages) < limit:
-
-            data = await get_random_pages(
-                session
-            )
+            data = await get_random_pages(session)
 
             if not data:
                 continue
-
             if "query" not in data:
                 continue
 
-            query_pages = (
-                data["query"]["pages"]
-            )
+            query_pages = (data["query"]["pages"])
 
             for p in query_pages:
-
                 if "length" not in p:
                     continue
 
                 pages.append({
                     "article_id":
                         p["pageid"],
-
                     "title":
                         p["title"],
-
                     "article_size":
-                        p["length"]
-                })
+                        p["length"]})
 
                 if len(pages) >= limit:
                     break
-
             await asyncio.sleep(1)
 
     df = pd.DataFrame(pages)
-
-    df["estimated_words"] = (
-        df["article_size"] / 6
-    ).astype(int)
-
+    df["estimated_words"] = (df["article_size"] / 6).astype(int)
     return df
 
 def stratify_estimated(

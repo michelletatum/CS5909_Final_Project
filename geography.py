@@ -15,13 +15,25 @@ logger = logging.getLogger(__name__)
 
 CACHE_DIR = Path("data/cache")
 CACHE_DIR.mkdir(parents=True, exist_ok=True)
-
 DB_PATH = CACHE_DIR / "geocache.db"
 CONTINENT_CACHE = {}
 CACHE_HITS = 0
 CACHE_MISSES = 0
 
 def get_location_info(latitude, longitude):
+    """
+    Given latitude and longitude, generate
+    country, state, county, city, if available.
+    If data is cached, use cached data to avoid
+    additional lookups on Nominatim. 
+
+    Args:
+        latitude (float): latitude
+        longitude (float): longitude
+
+    Returns:
+        dict: dict with loc data
+    """
 
     if (
         pd.isna(latitude)
@@ -101,6 +113,15 @@ def get_location_info(latitude, longitude):
             "city": None}
 
 def country_to_continent(country_name):
+    """
+    Given country code, convert to continent
+
+    Args:
+        country_name (str): country name
+
+    Returns:
+        str: continent name of given country
+    """
     
     if not country_name:
         return None
@@ -134,6 +155,9 @@ def country_to_continent(country_name):
         return None
     
 def initialize_cache():
+    """
+    initialize cache db sqlite3 for coord storage
+    """
     conn = sqlite3.connect(DB_PATH)
     conn.execute("""
         CREATE TABLE IF NOT EXISTS geocache (
@@ -149,7 +173,6 @@ def initialize_cache():
             )
         )
     """)
-
     conn.commit()
     conn.close()
 
@@ -158,7 +181,7 @@ initialize_cache()
 def get_cached_location(
     latitude,
     longitude):
-
+    """check if data is cached to avoid multiple lookups"""
     conn = sqlite3.connect(DB_PATH)
     cursor = conn.execute(
         """
@@ -187,7 +210,7 @@ def save_cached_location(
     latitude,
     longitude,
     location_data):
-
+    """Save cached data to avoid many lookups"""
     conn = sqlite3.connect(DB_PATH)
     conn.execute(
         """

@@ -24,9 +24,10 @@ df = df.drop_duplicates(subset="article_id")
 total_rows_pre = df.shape[0]
 
 # remove outliers
-df = df[(df["flesch_score"] >= 0) & (df["flesch_score"] <= 100)].copy()
-df = df[(df["smog_score"] > 5) &(df["smog_score"] < 30)].copy()
-df = df[(df["lexical_diversity"] > 0) &(df["lexical_diversity"] <= 1)].copy()
+df = df[(df["flesch_score"] >= -100) & (df["flesch_score"] <= 121)].copy() # negative outliers are valid but huge num neg values skews data
+df = df[(df["smog_score"] > 5) &(df["smog_score"] < 150)].copy() # less than 30 sentences is not valid, but did not account for this
+df = df[(df["lexical_diversity"] > 0) &(df["lexical_diversity"] <= 1)].copy() # should be between 0 and 1
+
 
 # Fix only the title column
 df["title"] = df["title"].apply(fix_encoding)
@@ -47,6 +48,7 @@ output_df = pd.DataFrame({
     "lexical_diversity": sample_df["lexical_diversity"],
     "num_persons": sample_df["num_persons"],
     "num_organizations": sample_df["num_organizations"],
+    "num_locations": sample_df["num_locations"],
     "num_events": sample_df["num_events"],
     "total_entities": sample_df["total_entities"],
     "bertopic_label": sample_df["bertopic_label"],

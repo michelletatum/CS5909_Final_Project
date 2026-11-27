@@ -30,10 +30,26 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 def elapsed(start_time):
+    """_summary_
+
+    Args:
+        start_time (_type_): _description_
+
+    Returns:
+        _type_: _description_
+    """
     seconds = time.perf_counter() - start_time
     return str(timedelta(seconds=round(seconds)))
 
 async def main():
+    """_summary_
+
+    Raises:
+        RuntimeError: _description_
+
+    Returns:
+        _type_: _description_
+    """
     pipeline_start = time.perf_counter()
     MAX_RETRIES = 10
     all_articles = pd.DataFrame()
@@ -128,31 +144,34 @@ async def main():
     sample["article_text"] = (sample["article_text"].astype(str))
     sample = sample[sample["article_text"].str.len() > 0]
     
+    # collect metadata
     sample = await collect_metadata(sample)
     logger.info(f"Metadata collection completed in "f"{elapsed(start)}")
 
     # geolocation stage
     location_map = {}
-    unique_coords = (
-        sample[
-            ["latitude", "longitude"]
-        ]
-        .dropna()
-        .drop_duplicates())
+    unique_coords = (sample[["latitude", "longitude"]].dropna().drop_duplicates())
     
     logger.info("Unique coordinates to geocode: %s",len(unique_coords))
     
     for _, row in unique_coords.iterrows():
         lat = row["latitude"]
         lon = row["longitude"]
-        key = (
-            round(lat, 4),
-            round(lon, 4))
+        key = (round(lat, 4),round(lon, 4))
 
-        location_map[key] = get_location_info(
-            lat,
-            lon)
+        location_map[key] = get_location_info(lat,lon)
+    
     def lookup_location(row):
+        """
+            Generates real-world location
+            given lat and long
+            
+        Args:
+            row (dict): contains lat and long
+
+        Returns:
+            Series: series to append location data to main dataframe
+        """
 
         lat = row["latitude"]
         lon = row["longitude"]
@@ -167,14 +186,9 @@ async def main():
                 "county": None,
                 "city": None})
 
-        key = (
-            round(lat, 4),
-            round(lon, 4))
-
+        key = (round(lat, 4),round(lon, 4))
         loc = location_map.get(
-            key,
-            {
-                "country": None,
+            key,{"country": None,
                 "state": None,
                 "county": None,
                 "city": None})
@@ -183,19 +197,10 @@ async def main():
             "country": loc["country"],
             "state": loc["state"],
             "county": loc["county"],
-            "city": loc["city"]
-        })
+            "city": loc["city"]})
 
-    sample[
-        [
-            "country",
-            "state",
-            "county",
-            "city"]] = sample.apply(lookup_location,axis=1)
-
-    sample["continent"] = (
-        sample["country"]
-        .map(country_to_continent))
+    sample[["country","state","county","city"]] = sample.apply(lookup_location,axis=1)
+    sample["continent"] = (sample["country"].map(country_to_continent))
     
     # pageviews stage
     start = time.perf_counter()
@@ -213,7 +218,7 @@ async def main():
 
     NER_WORD_LIMIT = 1500
 
-    # Prepare shortened texts for NER
+    # Prepare shortened texts for NER and TTR
     ner_texts = [
         " ".join(
             text.split()[:NER_WORD_LIMIT])
@@ -237,7 +242,7 @@ async def main():
             r["smog"])
 
         lexical_scores.append(
-            lexical_diversity(text))
+            lexical_diversity(ner_texts))
 
     # Batch NER
     t0 = time.perf_counter()

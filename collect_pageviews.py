@@ -3,14 +3,19 @@ import asyncio
 from config import HEADERS
 from urllib.parse import quote
 
-async def get_total_views(
-    session,
-    title):
+async def get_total_views(session,title):
+    """
+    Use REST API to access total views for given
+    article between 2015 and 2025. 
 
-    encoded_title = quote(
-        title.replace(" ", "_"),
-        safe="")
+    Args:
+        session (REST API): REST API session
+        title (str): article title string
 
+    Returns:
+        int: total views for given article in listed timeframe
+    """
+    encoded_title = quote(title.replace(" ", "_"),safe="")
     url = (
         "https://wikimedia.org/api/rest_v1/"
         "metrics/pageviews/per-article/"
@@ -47,11 +52,19 @@ async def get_total_views(
         return None
     
 async def collect_pageviews(df):
+    """
+    Using REST API, collect pageviews for articles in given
+    dataframe. Append to dataframe as total views between 2015
+    and 2025. 
 
-    connector = aiohttp.TCPConnector(
-        limit=1
-    )
+    Args:
+        df (dataframe): article set dataframe
 
+    Returns:
+        dataframe: dataframe with pageview data appended
+    """
+
+    connector = aiohttp.TCPConnector(limit=1)
     async with aiohttp.ClientSession(
         headers=HEADERS,
         connector=connector) as session:
@@ -68,7 +81,6 @@ async def collect_pageviews(df):
             await asyncio.sleep(0.1)
 
     df = df.copy()
-
     df["total_views_2015_2025"] = views
 
     return df
