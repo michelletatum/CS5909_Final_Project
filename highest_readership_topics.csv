@@ -1,0 +1,11 @@
+Topic,Article Count,Median Word Count,Median Age-Adjusted Readership,Median Flesch Score,Median SMOG Score,Median Lexical Diversity,Median Overall Score
+Comic Books,72,5759.0,2.51,48.39,13.4,0.4,0.305
+Chemistry,29,2279.0,2.07,28.91,15.82,0.399,-0.811
+Military Aviation,65,2606.0,2.04,45.48,13.87,0.417,0.075
+Indian History & Society,28,5217.0,2.04,48.18,13.5,0.391,0.273
+Indian Cinema,80,1707.0,1.99,53.11,12.56,0.429,0.443
+Automotive Engineering,98,3224.0,1.93,50.22,13.15,0.384,0.442
+Hinduism & Buddhism,32,5572.0,1.85,41.0,14.61,0.394,-0.144
+Film & Theater,381,1670.0,1.83,51.38,13.1,0.437,0.358
+Gender & Society,103,5743.0,1.69,35.35,15.39,0.405,-0.426
+Crime,114,2786.0,1.6,47.46,13.77,0.404,0.221

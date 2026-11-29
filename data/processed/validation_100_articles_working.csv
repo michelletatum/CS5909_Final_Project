@@ -1,8 +1,8 @@
 ﻿article_title,article_url,word_count,flesch,smog,lexical_diversity,num_persons,num_organizations,num_locations,num_events,total_entities,bertopic_label,manual_word_count,manual_flesch,manual_smog,manual_lexical_diversity,manual_num_persons,manual_num_organizations,manual_num_locations,manual_num_events,manual_total_entities,manual_BERTopic_topic
 Juan Perón,https://en.wikipedia.org/wiki/Juan_Per%C3%B3n,17974,31.25,16.4,0.3125,31,30,26,0,87," Government, Legislatures & Elections",18636,34.7,14.57,0.44,15,16,16,3,50,Political Figure
 Serbia,https://en.wikipedia.org/wiki/Serbia,15229,26.41,16.77,0.3176,23,23,49,2,97,Other,15784,28.6,14.56,0.24,10,32,9,7,58,Country
-Translation,https://en.wikipedia.org/wiki/Translation,14909,37.73,14.97,0.3366,18,10,11,0,39,Other,12116,36.6,13.72,0.42,14,6,11,3,0,
-List of aircraft shootdowns,https://en.wikipedia.org/wiki/List_of_aircraft_shootdowns,14771,52.31,12.78,0.2207,39,35,38,7,119,Other,,,,,,,,,0,
+Translation,https://en.wikipedia.org/wiki/Translation,14909,37.73,14.97,0.3366,18,10,11,0,39,Other,12116,36.6,13.72,0.42,14,6,11,3,34,
+List of aircraft shootdowns,https://en.wikipedia.org/wiki/List_of_aircraft_shootdowns,14771,52.31,12.78,0.2207,39,35,38,7,119,Other,16074,59.5,10.65,0.4,53,26,27,14,120,
 T.I.,https://en.wikipedia.org/wiki/T.I.,12382,63.97,10.61,0.2833,30,34,13,1,78,Music & Entertainment,,,,,,,,,0,
 U.S. national anthem kneeling protests,https://en.wikipedia.org/wiki/U.S._national_anthem_kneeling_protests,10268,50.58,12.83,0.2788,16,13,14,4,47,Other,10287,56.1,10.88,0.4,17,14,4,7,42,Politics
 Epoca (Romania),https://en.wikipedia.org/wiki/Epoca_(Romania),10234,33.46,16.03,0.3472,46,32,12,1,91,Other,,,,,,,,,0,
