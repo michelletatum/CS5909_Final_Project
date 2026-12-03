@@ -1,0 +1,5 @@
+venv/
+archive/
+data_collection/
+results/
+logs/

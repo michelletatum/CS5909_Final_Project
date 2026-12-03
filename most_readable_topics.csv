@@ -1,0 +1,11 @@
+Topic,Article Count,Median Word Count,Median Age-Adjusted Readership,Median Flesch Score,Median SMOG Score,Median Lexical Diversity,Median Overall Score
+Professional Baseball Players,64,1646.0,-0.06,62.91,11.12,0.366,1.223
+Horse Racing,32,1537.0,-1.98,59.68,11.74,0.369,1.018
+NFL Team Seasons,62,5103.0,1.44,59.11,11.89,0.355,0.976
+Professional Basketball (NBA),64,1614.0,0.64,59.51,11.81,0.37,0.96
+Soap Operas,49,4208.0,-0.07,57.37,11.67,0.388,0.912
+American Football (NFL),84,934.0,0.31,58.08,11.85,0.388,0.878
+Cricket,59,2273.0,-0.37,57.57,11.86,0.391,0.813
+Roads & Transportation,83,1753.0,-1.65,55.89,12.52,0.324,0.782
+Motorsports,130,2562.0,0.56,55.51,12.43,0.359,0.765
+Ice Hockey,78,2390.0,-0.17,55.66,12.5,0.36,0.728
