@@ -1,5 +1,7 @@
 venv/
+_pycache__/
 archive/
 data_collection/
 results/
 logs/
+extension/
