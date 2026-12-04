@@ -2,9 +2,6 @@ import spacy
 import textstat
 import pandas as pd
 from nltk.tokenize import word_tokenize
-import nltk
-
-
 
 nlp = spacy.load(
     "en_core_web_md"
@@ -57,9 +54,6 @@ def extract_entities_batch(texts):
             ]:
                 locs.add(ent.text)
 
-            # elif ent.label_ == "PRODUCT":
-            #     products.add(ent.text)
-
             elif ent.label_ == "EVENT":
                 events.add(ent.text)
 
@@ -67,7 +61,6 @@ def extract_entities_batch(texts):
             "persons": list(persons),
             "organizations": list(orgs),
             "locations": list(locs),
-            # "products": list(products),
             "events": list(events)
         })
 
